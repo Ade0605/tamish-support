@@ -1,0 +1,785 @@
+{
+  "code": "FR",
+  "name": "France",
+  "currency": "EUR",
+  "tabLabel": "Family benefits",
+  "incomeBands": [
+    { "id": "b1", "label": "Under €28,956 a year", "minMinor": 0, "maxMinor": 2895600 },
+    { "id": "b2", "label": "€28,956 to €41,055", "minMinor": 2895600, "maxMinor": 4105500 },
+    { "id": "b3", "label": "€41,055 to €54,075", "minMinor": 4105500, "maxMinor": 5407500 },
+    { "id": "b4", "label": "€54,075 to €79,980", "minMinor": 5407500, "maxMinor": 7998000 },
+    { "id": "b5", "label": "€79,980 to €106,604", "minMinor": 7998000, "maxMinor": 10660400 },
+    { "id": "b6", "label": "€106,604 to €150,000", "minMinor": 10660400, "maxMinor": 15000000 },
+    { "id": "b7", "label": "€150,000 or more", "minMinor": 15000000, "maxMinor": null }
+  ],
+  "regionNote": "Amounts here are for mainland France. The overseas departments and Mayotte have different rules and amounts.",
+  "portalURL": "https://www.caf.fr/",
+  "verifiedOn": "2026-12-21",
+  "schemes": [
+    {
+      "id": "fr-allocations-familiales",
+      "category": "cashPerChild",
+      "name": "Allocations familiales",
+      "summary": "Allocations familiales are a monthly payment for families with two or more dependent children under 20. Income decides the amount. For 2 children it is €152.25 a month at most, falling to about €38 at high incomes.",
+      "value": {
+        "text": "2 children: €152.25 a month (income up to €79,980), about €76 (up to €106,604) or about €38 above that. 3 children: €347.32, about €174 or about €87. Age supplements are extra.",
+        "annualMinorUnitsLow": 45684,
+        "annualMinorUnitsHigh": 182700
+      },
+      "whoQualifies": [
+        "You have at least 2 dependent children under 20.",
+        "You live in France (main home, or more than 9 months a year) and your child lives in France too. Extra conditions apply to foreign nationals and in the overseas departments.",
+        "Income does not decide whether you get it, only how much. For 2026 the income counted is your net categorical income from 2024.",
+        "An age supplement starts at the child's 14th birthday for a child born before 1 March 2012, or at the 18th birthday for a child born after that date. With only 2 children, the oldest gets no supplement.",
+        "Large families (3 or more children) get a flat-rate allowance for a child who turns 20, until the month before the 21st birthday, if the child still lives at home and earns no more than €1,144.21."
+      ],
+      "rules": [
+        {
+          "attribute": "childCount",
+          "comparison": "atLeast",
+          "number": 2,
+          "label": "You have at least 2 dependent children"
+        }
+      ],
+      "howToApply": [
+        "If you already get Caf benefits, the Caf pays automatically once it knows about your second child. Declare the birth with a copy of the livret de famille or the birth certificate.",
+        "If you are new to the Caf, send cerfa forms n°11423 and n°10397 to your Caf.",
+        "Farm families deal with the MSA, which also pays automatically for existing members. New members register on the MSA website."
+      ],
+      "documents": [
+        "Livret de famille or the child's birth certificate",
+        "Cerfa n°11423 and n°10397 if you are new to the Caf"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13213",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13213",
+      "lastChecked": "2026-11-06",
+      "regionNote": "The overseas departments have different rules.",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "fr-complement-familial",
+      "category": "cashPerChild",
+      "name": "Complément familial",
+      "summary": "Complément familial is a monthly payment for families with at least 3 children aged 3 to under 21 and a limited income. It is €297.27 at lower incomes or €198.16 under the higher ceilings.",
+      "value": {
+        "text": "€297.27 a month at lower incomes, €198.16 a month at middle incomes",
+        "annualMinorUnitsLow": 237792,
+        "annualMinorUnitsHigh": 356724
+      },
+      "whoQualifies": [
+        "You have at least 3 dependent children, all aged over 3 and under 21.",
+        "It is paid from the 3rd birthday of the youngest child.",
+        "For 3 children the higher amount (€297.27) is paid up to an income of €27,367 (couple with two incomes, or single parent) or €22,372 (couple with one income). The lower amount (€198.16) is paid up to €54,724 or €44,735.",
+        "For 4 children the higher amount is paid up to €31,096 (two incomes or single parent) or €26,101 (one income). The lower amount is paid up to €62,180 or €52,191. Each extra child adds €7,456.",
+        "A couple counts as having 2 incomes if each partner earns at least €6,306 from work (2024 figure). The income used for 2026 is from 2024.",
+        "If your income is just above the ceiling, a smaller differential allowance can be paid."
+      ],
+      "rules": [
+        {
+          "attribute": "childCount",
+          "comparison": "atLeast",
+          "number": 3,
+          "label": "You have at least 3 dependent children"
+        }
+      ],
+      "howToApply": [
+        "No application is needed. The tax offices pass your details to the Caf or MSA automatically.",
+        "Only declare your situation yourself if this transfer did not happen.",
+        "Report changes such as a birth, a new partner, a separation or unemployment to your Caf or MSA promptly."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 36,
+          "daysBefore": 30,
+          "title": "Complément familial",
+          "message": "For families with 3 or more children, the complément familial can start from the youngest child's 3rd birthday."
+        }
+      ],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13214",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13214",
+      "lastChecked": "2026-11-06",
+      "regionNote": "The overseas departments have different conditions and amounts.",
+      "interactionNote": "You cannot get the complément familial together with the Paje allocation de base.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "fr-allocation-rentree-scolaire",
+      "category": "cashPerChild",
+      "name": "Allocation de rentrée scolaire (ARS)",
+      "summary": "The allocation de rentrée scolaire is a yearly payment towards school costs for children aged 6 to 18 in school, for families under an income ceiling. It is paid once a year in August.",
+      "value": {
+        "text": "For 2026: €426.87 (age 6 to 10), €450.41 (age 11 to 14) or €466.02 (age 15 to 18) per child",
+        "annualMinorUnitsLow": 42687,
+        "annualMinorUnitsHigh": 46602
+      },
+      "whoQualifies": [
+        "You have a child in school aged 6 to 18 (for 2026, born between 16 September 2008 and 31 December 2020). The amount depends on the child's age band: 6 to 10, 11 to 14 or 15 to 18.",
+        "The child is enrolled in school or with the Cned. Children taught at home do not qualify. Apprentices qualify only if their pay is below a set ceiling.",
+        "For 2026 the ceiling uses your net taxable income from 2024: €28,956 for 1 child, €35,638 for 2 children, €42,320 for 3 children plus €6,682 for each extra child.",
+        "A family slightly above the ceiling may get a reduced 'allocation différentielle'."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "between",
+          "number": 72,
+          "upper": 227,
+          "label": "You have a child aged 6 to 18 in school"
+        }
+      ],
+      "howToApply": [
+        "Already a Caf or MSA beneficiary with a child under 16: no application, as long as you have filed your 2025 tax return and your 2024 declaration with the Caf or MSA.",
+        "Already a beneficiary with a child born between 16 September 2008 and 31 December 2010: from mid-July confirm on your Caf or MSA website that the child will still be in school or an apprenticeship.",
+        "Not a beneficiary: file a 'déclaration de situation des prestations familiales et logement' and a 2024 'déclaration de ressources'. If a child under 6 is in CP, also send the school certificate."
+      ],
+      "documents": [
+        "Déclaration de situation des prestations familiales et logement (if not a beneficiary)",
+        "Déclaration de ressources for 2024 (if not a beneficiary)",
+        "School certificate if a child under 6 is in CP"
+      ],
+      "keyDates": [
+        {
+          "label": "Allocation de rentrée scolaire paid from 18 August in 2026",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [
+        {
+          "months": 72,
+          "daysBefore": 90,
+          "title": "Allocation de rentrée scolaire",
+          "message": "The allocation de rentrée scolaire is paid for children aged 6 to 18 in school."
+        }
+      ],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1878",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1878",
+      "lastChecked": "2026-11-06",
+      "regionNote": "These amounts are for mainland France. Réunion and Mayotte have different dates and amounts.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2",
+        "b3"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "fr-allocation-de-base",
+      "category": "cashPerChild",
+      "name": "Allocation de base de la Paje",
+      "summary": "The allocation de base is a monthly payment towards the costs of a child under 3. It is income-tested, with a full rate of €198.16 and a partial rate of about half that. It is part of the Paje.",
+      "value": {
+        "text": "€198.16 a month (full rate) or €99.08 (partial rate), until the month before the child's 3rd birthday",
+        "annualMinorUnitsLow": 118896,
+        "annualMinorUnitsHigh": 237792
+      },
+      "whoQualifies": [
+        "You have a dependent child under 3. Payment starts the first day of the month after the birth.",
+        "Full rate (€198.16): couple with one income under €31,066 (1 child), €37,279 (2) or €44,735 (3). Couple with two incomes or single parent under €41,055 (1 child), €47,268 (2) or €54,724 (3).",
+        "Partial rate (€99.08): up to €37,118 (1 child), €44,542 (2) or €53,450 (3) for a couple with one income; up to €49,054, €56,478 or €65,386 for a couple with two incomes or a single parent. Each extra child adds €8,908.",
+        "A couple has two incomes if each partner earned at least €6,306 from work in 2024. The income used for 2026 is from 2024.",
+        "It is paid monthly until the month before the child's 3rd birthday. For multiple births from the same delivery you get one allowance per child."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to your Caf (general scheme) or MSA (agricultural scheme).",
+        "Send a legible copy of the livret de famille pages and a copy of the child's birth certificate.",
+        "Report changes such as a birth, moving in with a partner, a separation or unemployment promptly."
+      ],
+      "documents": [
+        "Copy of the livret de famille pages",
+        "Extract or full copy of the child's birth certificate"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2552",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2552",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You cannot get it together with the complément familial, or with an allocation de base for another child under 3.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "fr-prime-naissance",
+      "category": "cashPerChild",
+      "name": "Prime à la naissance de la Paje",
+      "summary": "The prime à la naissance is a one-off payment of €1,093.11 to help with the first costs of a baby. It is income-tested and part of the Paje.",
+      "value": {
+        "text": "€1,093.11 (net) once for each child expected",
+        "annualMinorUnitsLow": 109311,
+        "annualMinorUnitsHigh": 109311
+      },
+      "whoQualifies": [
+        "You are expecting a child, you had the 1st prenatal medical exam and you declared the pregnancy before the end of the 3rd month.",
+        "You stay in France more than 9 months in the calendar year.",
+        "For 2026 your 2024 net categorical income must be under the ceiling. For 1 child: €49,054 (couple with two incomes, or single parent) or €37,118 (couple with one income). For 2 children: €56,478 or €44,542. For 3: €65,386 or €53,450. Each extra child adds €8,908.",
+        "Your situation is judged on the first day of the month after the 5th month of pregnancy. The unborn child counts as a dependent child.",
+        "For multiple births you get one prime per child expected, with a medical certificate showing the number."
+      ],
+      "rules": [
+        {
+          "attribute": "expecting",
+          "comparison": "isTrue",
+          "number": null,
+          "upper": null,
+          "text": null,
+          "label": "You are expecting a child"
+        }
+      ],
+      "howToApply": [
+        "Declare your pregnancy first.",
+        "Apply online to your Caf or MSA. The request is looked at during the 6th month of pregnancy.",
+        "Caf: use the prime à la naissance form (new claimant or existing allocataire form). MSA: create an MSA account, or use the allocataire form."
+      ],
+      "documents": [
+        "Proof that the pregnancy was declared",
+        "Medical certificate showing the number of children, for a multiple birth"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2550",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2550",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "fr-allocation-soutien-familial",
+      "category": "housingHardship",
+      "name": "Allocation de soutien familial (ASF)",
+      "summary": "The ASF is a monthly payment for a parent raising a child alone when the other parent does not support the child. The full amount is €200.78 a month per child.",
+      "value": {
+        "text": "€200.78 a month per child (or the gap between that and the maintenance you receive)"
+      },
+      "whoQualifies": [
+        "You live alone. The ASF ends if you live as a couple.",
+        "You live in France.",
+        "You have at least one child whom the other parent has not supported for at least 1 month, or who receives maintenance (pension alimentaire) below €200.78.",
+        "If maintenance is set by a court or a notarised divorce agreement but not paid, the ASF is paid as an advance.",
+        "If no maintenance has been set, the ASF is paid for 4 months only. In that time you must ask the juge aux affaires familiales to set or revise maintenance to keep it.",
+        "The differential ASF is not paid if the difference is under €15, and is paid once every 3 months."
+      ],
+      "rules": [
+        {
+          "attribute": "singleParent",
+          "comparison": "isTrue",
+          "number": null,
+          "upper": null,
+          "text": null,
+          "label": "You raise the child alone"
+        }
+      ],
+      "howToApply": [
+        "Caf: send cerfa n°12038 (ASF request) with cerfa n°11423 (situation declaration) and the supporting documents listed on the form.",
+        "MSA: send the MSA ASF request form with the situation declaration form and the documents listed on page 4 of the form.",
+        "Report changes such as a new partner or a new child to your Caf or MSA promptly."
+      ],
+      "documents": [
+        "Cerfa n°12038 and n°11423 (Caf)",
+        "The supporting documents listed on the form"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F815",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F815",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": true
+    },
+    {
+      "id": "fr-aeeh",
+      "category": "housingHardship",
+      "name": "Allocation d'éducation de l'enfant handicapé (AEEH)",
+      "summary": "The AEEH helps parents with the costs of bringing up a child under 20 who has a disability. It has a base amount of €153.01 a month and complements that depend on costs and care needs.",
+      "value": {
+        "text": "Base amount €153.01 a month. Complements depend on category (1 to 6); the total can reach €1,963.08 a month with the single-parent supplement."
+      },
+      "whoQualifies": [
+        "Your child is under 20.",
+        "The child's disability rate is at least 80%. A rate of 50% to under 80% is enough if the CDAPH recommends a medico-social service, adapted schooling or care.",
+        "The child does not earn more than 55% of the monthly gross Smic (€1,026.86).",
+        "You live in France permanently.",
+        "The child is not in a boarding place where all costs are covered.",
+        "Complements depend on the category of disability (1 to 6) and on your costs, hiring help or cutting back your work."
+      ],
+      "rules": [
+        {
+          "attribute": "disabilityInFamily",
+          "comparison": "isTrue",
+          "number": null,
+          "upper": null,
+          "text": null,
+          "label": "Your child has a disability"
+        },
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 239,
+          "label": "You have a child under 20"
+        }
+      ],
+      "howToApply": [
+        "Apply to the MDPH of your home area, online if it offers this, or with the paper form (cerfa R19993).",
+        "Attach the documents requested and send them to the MDPH.",
+        "The CDAPH answers within 4 months. No answer means the request is refused.",
+        "The award lasts 3 to 5 years for a rate of 80% or more, or 2 to 5 years for 50% to under 80%. It can be given without time limit until age 20 if the condition cannot improve."
+      ],
+      "documents": [
+        "Cerfa R19993 application form",
+        "The supporting documents requested by the MDPH"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14809",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14809",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "fr-ajpp",
+      "category": "housingHardship",
+      "name": "Allocation journalière de présence parentale (AJPP)",
+      "summary": "The AJPP is a daily allowance for a parent who stops work for a while to care for a child under 20 with a serious illness, disability or accident. It is paid for up to 310 days over 3 years.",
+      "value": {
+        "text": "€66.64 a day (€33.32 a half-day), up to 310 days in 3 years. A monthly supplement of €129.36 for costs is possible."
+      },
+      "whoQualifies": [
+        "Your child is under 20 and needs your constant presence and demanding care after an illness, disability or accident of particular seriousness. A treating doctor must certify this.",
+        "You have a qualifying work status, such as an employee on congé de présence parentale, a self-employed worker, a domestic employee, a paid trainee, or a jobseeker receiving France Travail benefits.",
+        "You can take up to 310 daily allowances over a maximum of 3 years, and no more than 22 days a month. Half-days are allowed.",
+        "The supplement of €129.36 a month is for health costs not covered by Social Security or a mutual insurer that exceed €129.36 a month, when household income is below a ceiling (for a single parent with 1 child: €41,055)."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 239,
+          "label": "You have a child under 20"
+        }
+      ],
+      "howToApply": [
+        "Caf: fill in cerfa n°12666 with the treating doctor and send it with the sealed medical certificate to your Caf.",
+        "MSA: use the same cerfa n°12666 and send it with the sealed certificate to your MSA.",
+        "The Caf or MSA passes the certificate to the health insurance medical service."
+      ],
+      "documents": [
+        "Cerfa n°12666",
+        "Sealed medical certificate from the treating doctor"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15132",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15132",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Mayotte has different daily amounts.",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "fr-cmg-emploi-direct",
+      "category": "childcare",
+      "name": "Complément de libre choix du mode de garde (CMG) – emploi direct",
+      "summary": "The CMG helps working parents pay a childminder (assistante maternelle) or a home carer they employ directly. Since September 2025 the amount depends on income, children, hours of care and the hourly cost.",
+      "value": {
+        "text": "Depends on income, number of children, hours of care and hourly cost. Social contributions are covered at 100% for an approved childminder and 50% for a home carer, up to a monthly ceiling."
+      },
+      "whoQualifies": [
+        "You directly employ an assistant maternel or a garde à domicile.",
+        "The child is under 6. A single parent can get the CMG until the child is 12.",
+        "Couples and single parents must generally work. Exceptions include students, civic service, people getting the AAH, and some people getting the RSA or ASS.",
+        "Sick, maternity, adoption, paternity or work-accident daily allowances, paid unemployment benefits and paid training count as work.",
+        "Self-employed parents must be up to date with old-age contributions (attestation from the Urssaf).",
+        "Since 1 December 2025, in shared residence, the CMG can be paid to each parent as a separate aid for each."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Register with Pajemploi as an employer and declare the pay for the care every month.",
+        "If you are not yet a Caf beneficiary, create a Caf account, then apply. MSA families follow the MSA process.",
+        "People already getting the CMG on 31 August 2025 need no new application.",
+        "The CMG starts from the month before your request if the conditions are met."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39152",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39152",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Childcare costs covered by the CMG must be taken off what you claim for the childcare tax credit.",
+      "incomeTest": "none",
+      "oftenMissed": true
+    },
+    {
+      "id": "fr-cmg-structure",
+      "category": "childcare",
+      "name": "CMG – micro-crèche, authorised organisation or crèche familiale",
+      "summary": "The CMG 'structure' pays part of the cost of a micro-crèche, an authorised organisation or a crèche familiale for a child under 6. It covers up to 85% of the costs and the maximum depends on income.",
+      "value": {
+        "text": "Up to 85% of costs. Couple, 1 child under 3: up to €992.12 a month (income up to €24,333), €855.25 (up to €54,075) or €718.41 above. Single parent, 1 child under 3: €1,289.77, €1,111.82 or €933.94."
+      },
+      "whoQualifies": [
+        "The child is under 6. Amounts for ages 3 to 6 are half those for under 3.",
+        "Micro-crèche: a facility with at most 12 places that charges no more than €10 an hour. Organisme: a body authorised by the préfet that employs people who care for your child at home. Crèche familiale follows the organisme rules.",
+        "Couples and single parents: at least one parent must work, with exceptions such as students, civic service, the AAH, and the RSA or ASS with job-seeking.",
+        "Increases: +10% for atypical hours (10pm to 6am Monday to Saturday, Sundays and public holidays, at least 25 hours a month), +30% if you or your partner get the AAH, +30% if your child gets the AEEH. The 85% cap still applies.",
+        "If you combine the CMG with part-time PreParE: working 50% or less halves the CMG, and working 50% to 80% pays it in full.",
+        "The page has tables for 1, 2, 3 and 4 children. The crèche familiale section on the page uses older figures."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Check whether you are under the Caf or the MSA.",
+        "Not yet a Caf beneficiary: create a Caf account, then use the Caf CMG request form. MSA: use the MSA CMG request form, in the first month of care.",
+        "For a micro-crèche, each month send the Caf or MSA the CMG attestation they send you, or the paid invoice with your allocataire number added.",
+        "An official simulator is linked on the page."
+      ],
+      "documents": [
+        "For a micro-crèche: the monthly CMG attestation, or the paid invoice with your allocataire number"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F345",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F345",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "The CMG can be combined with part-time PreParE. Aid received counts against what you can claim for the childcare tax credit.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "fr-credit-impot-garde",
+      "category": "taxRelief",
+      "name": "Crédit d'impôt pour frais de garde d'enfant de moins de 6 ans",
+      "summary": "A tax credit for childcare outside your home for a child under 6: 50% of eligible costs, up to €3,500 per child a year. If the credit is more than your tax, the difference is paid to you.",
+      "value": {
+        "text": "50% of eligible costs, up to €3,500 per child a year (a credit of up to €1,750 per child). Half of that in shared custody."
+      },
+      "whoQualifies": [
+        "The child is under 6 on 1 January of the tax year. For 2025 income (declared in 2026) the child was born on or after 1 January 2019.",
+        "The child is dependent on you. A grandparent can claim for dependent grandchildren if the adult child is part of the grandparent's tax household.",
+        "The child is cared for by an approved childminder (assistante maternelle agréée) or in a facility for children under 6, such as a crèche, halte-garderie, school daycare or leisure centre.",
+        "Food is not counted, and aid received, such as the CMG and employer contributions, is taken off the costs."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Enter the eligible amounts on your income tax return. You do not attach receipts, but you must provide them if the tax office asks.",
+        "For an approved childminder, get the Pajemploi tax statement from your online account. Cash payments are not accepted as proof."
+      ],
+      "documents": [
+        "Receipts or invoices (kept in case the tax office asks)",
+        "Pajemploi tax statement, for a childminder"
+      ],
+      "keyDates": [
+        {
+          "label": "60% advance paid in January, balance in summer",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F8",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F8",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Aid such as the CMG must be taken off the costs you claim.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "fr-conge-maternite",
+      "category": "parentalLeave",
+      "name": "Congé de maternité",
+      "summary": "Congé de maternité is paid leave around a birth for employees. It is 16 weeks for a first or second child, 26 weeks from the third child, 34 weeks for twins and 46 weeks for triplets or more.",
+      "value": {
+        "text": "Daily allowance from the CPAM of €11.12 to €104.02 a day (a salary-based amount with a flat 21% taken off)"
+      },
+      "whoQualifies": [
+        "Length: 1st or 2nd child 6 weeks before plus 10 weeks after (16 in total). 3rd child or more 8 plus 18 (26). Twins 12 plus 22 (34). Triplets or more 24 plus 22 (46).",
+        "You qualify for the daily allowance with at least one of these: affiliated to Social Security as an employee for at least 6 months, at least 150 hours worked in the 3 months before leave, at least 600 hours in the 12 months before leave, at least €12,058.20 earned in the 6 months before leave, at least €24,989.30 earned in the 12 months before leave, or stopping work for at least 8 weeks including 6 after the birth.",
+        "Other thresholds apply to seasonal or intermittent workers.",
+        "The allowance is based on your last 3 gross salaries (up to €4,005 a month in 2026), divided by 91.25, with 21% taken off."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer by registered letter with acknowledgment of receipt, or by hand against a receipt. Include the expected start and end dates and a medical certificate showing the pregnancy and due date.",
+        "Declare the pregnancy to your CPAM and to the Caf (or the MSA) within the first 14 weeks of pregnancy."
+      ],
+      "documents": [
+        "Medical certificate showing the pregnancy and due date"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2265",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2265",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "fr-conge-paternite",
+      "category": "parentalLeave",
+      "name": "Congé de paternité et d'accueil de l'enfant",
+      "summary": "Congé de paternité is paid leave for the other parent after a birth: 25 calendar days for one child or 32 for multiple births. It follows the 3 working days of congé de naissance.",
+      "value": {
+        "text": "Daily allowance from the CPAM of €11.12 to €104.02 a day"
+      },
+      "whoQualifies": [
+        "The child's father, or the partner (spouse, Pacs partner or concubin) living as a couple with the mother. In an early joint recognition, the mother who did not give birth in a couple of women.",
+        "No length of service is needed, and the type of contract does not matter (permanent, fixed-term, temporary, apprentice, trainee, jobseeker).",
+        "Length: 25 days for one child, 32 for several children. The first 4 calendar days are compulsory. The rest (21 or 28 days) can be taken in one go or in at most 2 blocks of at least 5 days.",
+        "The leave must be taken within 6 months of the birth.",
+        "To be paid you need a social security number for at least 6 months, and either 150 hours worked in the last 3 months or contributions on a salary of at least €12,058.20 over the last 6 months."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer at least 1 month before the leave starts, giving the start date and the length.",
+        "Send the CPAM a full copy of the birth certificate or the updated livret de famille. If you live as a couple with the mother, also send proof of the link (marriage extract, Pacs copy, a certificate of living together under a year old, or a sworn statement signed by the mother too)."
+      ],
+      "documents": [
+        "Full copy of the birth certificate or updated livret de famille",
+        "Proof of the link with the mother, if you are not married"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3156",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3156",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "fr-conge-supplementaire-naissance",
+      "category": "parentalLeave",
+      "name": "Congé supplémentaire de naissance",
+      "summary": "An extra 1 or 2 months of paid leave for each parent after a birth or adoption, available since 1 July 2026. It comes on top of maternity, paternity and adoption leave and does not replace them.",
+      "value": {
+        "text": "70% of your net salary in the first month and 60% in the second, up to €72.81 and €62.41 a day in 2026"
+      },
+      "whoQualifies": [
+        "Your child was born or arrived from 1 January 2026, or was born early but due from that date.",
+        "Both parents can take it, together or in turn. Each can take 1 or 2 months, in one go or as two separate months.",
+        "Employees must first take all of their maternity, paternity or adoption leave.",
+        "Employees need 6 months with Social Security, and either 150 hours worked in the last 3 calendar months or enough contributions over the last 6 months.",
+        "Self-employed people, artist-authors, public servants and jobseekers can also get it, with their own rules.",
+        "For a child born or arrived from 1 January to 30 June 2026, take it by 31 March 2027. For a child born or arrived from 1 July 2026, take it within 9 months."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer by registered letter, or by hand against a receipt, at least 1 month before the leave starts. Say whether you want 1 or 2 months and if you will split them.",
+        "Employees do not need to contact their CPAM. The employer sends the information."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Last day to take the leave for a child born from 1 January to 30 June 2026",
+          "date": "2027-03-31"
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39685",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39685",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": "You cannot get it at the same time as the CMG for the same child, the PreParE, the AJPP or unemployment benefit.",
+      "incomeTest": "none",
+      "oftenMissed": true
+    },
+    {
+      "id": "fr-prepare",
+      "category": "parentalLeave",
+      "name": "Prestation partagée d'éducation de l'enfant (PreParE)",
+      "summary": "The PreParE is a monthly payment for a parent who stops or reduces work to look after a child under 3. A fully stopped job pays €459.70 a month. Time can be shared between two parents.",
+      "value": {
+        "text": "€459.70 a month if work stops fully, €297.17 for part-time up to 50%, €171.42 for 50% to 80%. PreParE majorée: €751.40 a month.",
+        "annualMinorUnitsLow": 205704,
+        "annualMinorUnitsHigh": 551640
+      },
+      "whoQualifies": [
+        "You have at least one child under 3 and you stop or reduce work.",
+        "You have at least 8 quarters of pension contributions in a set period: 2 years for 1 child, 4 years for 2 children, 5 years for 3 or more.",
+        "Duration: a couple with 1 child gets 6 months each, within the 1st birthday. A couple with 2 or more children gets up to 24 months each, until the youngest child's 3rd birthday. A single parent gets it until the 1st birthday (1 child) or the 3rd birthday (2 or more).",
+        "PreParE majorée: you have at least 3 dependent children, you stop work fully, and you have 8 quarters in the 5 years before. It lasts up to 8 months each for a couple, within the youngest child's 1st birthday. A single parent gets it until the youngest child's 1st birthday.",
+        "Two parents in a couple can get a PreParE at the same time, but the total cannot exceed €459.70."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Caf: if you do not get Caf benefits yet, send cerfa n°11423 and cerfa n°12324 (PreParE request). If you do, update your online space and send only cerfa n°12324.",
+        "MSA: the steps are the same.",
+        "If you are on maternity, paternity, adoption or sick leave, wait until that benefit ends before applying."
+      ],
+      "documents": [
+        "Cerfa n°11423 (if not yet a Caf beneficiary)",
+        "Cerfa n°12324"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32485",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32485",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You apply after maternity, paternity, adoption or sick leave benefits end. Part-time PreParE can be combined with the CMG.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "fr-quotient-familial",
+      "category": "taxRelief",
+      "name": "Quotient familial (income tax parts for children)",
+      "summary": "The quotient familial gives your household extra tax 'parts' for dependent children, which lowers your income tax. Each of the first two children adds half a part and each further child adds a full part. The saving is capped.",
+      "value": {
+        "text": "Tax saving capped at €1,807 for each extra half-part (for income of 2025, declared in 2026)"
+      },
+      "whoQualifies": [
+        "Couples filing jointly with dependent children: 0.5 part for each of the first two children, then 1 full part from the third child. A couple with one child has 2.5 parts, two children 3 parts, three children 4 parts.",
+        "The tax saving from each extra half-part is capped at €1,807 (income of 2025).",
+        "The page covers couples who are married or in a Pacs. Other situations, such as single parents, have separate pages."
+      ],
+      "rules": [
+        {
+          "attribute": "childCount",
+          "comparison": "atLeast",
+          "number": 1,
+          "label": "You have at least one dependent child"
+        }
+      ],
+      "howToApply": [
+        "Declare your family situation and your dependent children on your income tax return."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2705",
+      "sourceURL": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2705",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "fr-maternite-assurance-maladie",
+      "category": "healthFood",
+      "name": "Prise en charge maternité (Assurance Maladie)",
+      "summary": "Assurance Maladie pays the mandatory pregnancy check-ups in full once you declare your pregnancy. From the 6th month until 12 days after delivery, all reimbursable medical costs are covered at 100%.",
+      "value": {
+        "text": "100% cover for mandatory pregnancy exams, and for all reimbursable care from the 6th month to 12 days after delivery"
+      },
+      "whoQualifies": [
+        "You declare your pregnancy before the end of the 3rd month. Your doctor or midwife can file it online, or you can use a paper form.",
+        "Mandatory exams from the start of pregnancy through the 5th month are covered at 100%. From the 6th month until 12 days after delivery all reimbursable medical costs are covered at 100%, linked to the pregnancy or not.",
+        "Mandatory exams: one prenatal consultation before the end of month 3, then one a month from month 4. One ultrasound per trimester: the first two (before the end of month 5) are covered at 70%, the third at 100%.",
+        "A free preventive dental check-up is covered in full, from month 4 until 6 months after birth.",
+        "Childbirth and parenting preparation sessions, and the early prenatal exam, are covered at 100%.",
+        "You are entitled to direct payment (tiers payant) for care covered at 100%. Extra fees (dépassements d'honoraires) are paid to the provider. Maternity insurance is exempt from the forfait and franchise charges."
+      ],
+      "rules": [
+        {
+          "attribute": "expecting",
+          "comparison": "isTrue",
+          "number": null,
+          "upper": null,
+          "text": null,
+          "label": "You are expecting a child"
+        }
+      ],
+      "howToApply": [
+        "Have the first prenatal exam. Your doctor or midwife then declares the pregnancy, online or on a paper form, before the end of the 3rd month."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.ameli.fr/assure/droits-demarches/famille/maternite-paternite-adoption/grossesse",
+      "sourceURL": "https://www.ameli.fr/assure/droits-demarches/famille/maternite-paternite-adoption/grossesse",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "fr-note-n2",
+        "topEarner": [],
+        "bandIDs": [
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "title": "France looks two years back",
+        "text": "Most 2026 payments use your net categorical income from 2024, not this year's."
+      },
+      {
+        "id": "fr-note-af",
+        "topEarner": [],
+        "bandIDs": [
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "title": "Family allowances reduce",
+        "text": "With two children they are paid at a lower rate above €79,980 and lower again above €106,604. The limits are higher with more children."
+      }
+    ]
+  }
+}

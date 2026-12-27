@@ -1,0 +1,164 @@
+{
+  "code": "PT",
+  "name": "Portugal",
+  "currency": "EUR",
+  "tabLabel": "Benefits",
+  "incomeBands": [
+    {
+      "id": "b1",
+      "label": "Under €10,000",
+      "minMinor": 0,
+      "maxMinor": 1000000
+    },
+    {
+      "id": "b2",
+      "label": "€10,000 to €15,000",
+      "minMinor": 1000000,
+      "maxMinor": 1500000
+    },
+    {
+      "id": "b3",
+      "label": "€15,000 to €22,000",
+      "minMinor": 1500000,
+      "maxMinor": 2200000
+    },
+    {
+      "id": "b4",
+      "label": "€22,000 to €30,000",
+      "minMinor": 2200000,
+      "maxMinor": 3000000
+    },
+    {
+      "id": "b5",
+      "label": "€30,000 to €45,000",
+      "minMinor": 3000000,
+      "maxMinor": 4500000
+    },
+    {
+      "id": "b6",
+      "label": "€45,000 to €70,000",
+      "minMinor": 4500000,
+      "maxMinor": 7000000
+    },
+    {
+      "id": "b7",
+      "label": "€70,000 or more",
+      "minMinor": 7000000,
+      "maxMinor": null
+    }
+  ],
+  "regionNote": "A short guide to some of the main national support, not all of it. Official pages are in Portuguese. Local help is not listed.",
+  "portalURL": "https://www.gov.pt/guias/apoio-a-familia/abono-de-familia",
+  "verifiedOn": "2026-11-29",
+  "schemes": [
+    {
+      "id": "pt-family-allowance",
+      "category": "cashPerChild",
+      "name": "Family allowance (abono de família)",
+      "summary": "A monthly payment for children, in income bands. Families above the bands do not get it.",
+      "value": {
+        "text": "In 2026, for a child up to 36 months: €190.98, €161.65, €132.07 or €88.43 a month by income band. Less for older children"
+      },
+      "whoQualifies": [
+        "The child lives in Portugal.",
+        "Your household's reference income falls in bands 1 to 4. It is worked out from income and number of children.",
+        "Bank savings and investments must be under a limit."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Social Security."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.pt/guias/apoio-a-familia/abono-de-familia",
+      "sourceURL": "https://files.diariodarepublica.pt/1s/2026/02/02500/0001600019.pdf",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": "Single-parent families can get 50% more.",
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ]
+    },
+    {
+      "id": "pt-prenatal-allowance",
+      "category": "cashPerChild",
+      "name": "Prenatal family allowance",
+      "summary": "A monthly payment during pregnancy for families in the lower income bands.",
+      "value": {
+        "text": "For one baby in 2026: €190.98 down to €88.43 a month, by income band"
+      },
+      "whoQualifies": [
+        "You are at least 13 weeks pregnant.",
+        "Your household is in income bands 1 to 4.",
+        "Pregnant women living alone can get 35% more."
+      ],
+      "rules": [],
+      "howToApply": [
+        "It can be automatic after your doctor issues the pregnancy certificate, or apply to Social Security."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.pt/servicos/requerer-o-abono-de-familia-pre-natal",
+      "sourceURL": "https://www.gov.pt/servicos/requerer-o-abono-de-familia-pre-natal",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ]
+    },
+    {
+      "id": "pt-parental-benefit",
+      "category": "parentalLeave",
+      "name": "Initial parental benefit",
+      "summary": "Pay during initial parental leave after a birth.",
+      "value": {
+        "text": "Up to 120 or 150 days, with 30 more days when parents share. The rate depends on the option chosen"
+      },
+      "whoQualifies": [
+        "You meet Social Security contribution conditions."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply on Segurança Social Direta within six months."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.pt/guias/ter-uma-crianca/licenca-parental",
+      "sourceURL": "https://www.gov.pt/guias/ter-uma-crianca/licenca-parental",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": []
+  }
+}

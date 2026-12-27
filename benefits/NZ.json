@@ -1,0 +1,762 @@
+{
+  "code": "NZ",
+  "name": "New Zealand",
+  "currency": "NZD",
+  "tabLabel": "Support",
+  "incomeBands": [
+    { "id": "b1", "label": "Under NZ$44,900", "minMinor": 0, "maxMinor": 4490000 },
+    { "id": "b2", "label": "NZ$44,900 to NZ$60,000", "minMinor": 4490000, "maxMinor": 6000000 },
+    { "id": "b3", "label": "NZ$60,000 to NZ$79,000", "minMinor": 6000000, "maxMinor": 7900000 },
+    { "id": "b4", "label": "NZ$79,000 to NZ$100,000", "minMinor": 7900000, "maxMinor": 10000000 },
+    { "id": "b5", "label": "NZ$100,000 to NZ$130,000", "minMinor": 10000000, "maxMinor": 13000000 },
+    { "id": "b6", "label": "NZ$130,000 to NZ$180,000", "minMinor": 13000000, "maxMinor": 18000000 },
+    { "id": "b7", "label": "NZ$180,000 or more", "minMinor": 18000000, "maxMinor": null }
+  ],
+  "regionNote": null,
+  "portalURL": "https://www.workandincome.govt.nz/eligibility/children",
+  "verifiedOn": "2026-11-28",
+  "schemes": [
+    {
+      "id": "nz-best-start-tax-credit",
+      "category": "cashPerChild",
+      "name": "Best Start",
+      "summary": "A Working for Families payment that gives extra support in the first 3 years of a child's life. For children born from 1 April 2026 it reduces when family income is over NZ$79,000.",
+      "value": {
+        "text": "Up to NZ$77 a week (up to NZ$4,041 a year). It reduces by 21 cents for each dollar of family income over NZ$79,000."
+      },
+      "whoQualifies": [
+        "You are registered for Working for Families, or you meet the requirements to be (you are 16 or over, care for a dependent child, are the principal caregiver and meet the residency requirements).",
+        "Your child is in the first 3 years of life. Payments run until the child's 3rd birthday.",
+        "Any type of income counts toward family income, including wages, self-employed income, a main benefit, NZ Super and a student allowance.",
+        "For children born before 1 April 2026, the first year is not income tested."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "label": "You have a child under 3",
+          "number": 35
+        }
+      ],
+      "howToApply": [
+        "If you already get Working for Families and have a baby, tell Inland Revenue you have a new child (update a child's details in myIR).",
+        "If you aren't registered for Working for Families, check if you can get it, then apply (register) with Inland Revenue.",
+        "If you get a Work and Income benefit, Work and Income pays your Best Start with your other payments."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Each 1 April a new tax year starts and the payment is recalculated from the income you expect in that year",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [
+        {
+          "months": 0,
+          "daysBefore": 0,
+          "title": "Best Start for your baby",
+          "message": "Best Start gives extra support in a child's first 3 years. If you get Working for Families, tell Inland Revenue about your new child. Otherwise check if you can register."
+        }
+      ],
+      "officialURL": "https://www.ird.govt.nz/working-for-families/types/best-start",
+      "sourceURL": "https://www.ird.govt.nz/working-for-families/types/best-start",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You can't get Best Start and paid parental leave for the same period. Best Start starts after your paid parental leave stops.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "nz-family-tax-credit",
+      "category": "taxRelief",
+      "name": "Family tax credit (Working for Families)",
+      "summary": "The main Working for Families payment for families caring for dependent children. It is paid by Inland Revenue, or by Work and Income if you get a benefit from them.",
+      "value": {
+        "text": "Up to NZ$7,921 a year for the eldest child and NZ$6,454 a year for each other child (about NZ$152 and NZ$124 a week). You get the full amount if family income is NZ$44,900 or less. It reduces by 27.5 cents for each dollar over that."
+      },
+      "whoQualifies": [
+        "You are 16 or over, care for a dependent child, are the principal caregiver and meet the residency requirements.",
+        "A dependent child has to live with you for at least a third of a 4-month period.",
+        "How much you get depends on your family income, the type of income, how many dependent children you have, and any shared care.",
+        "If the reduction is bigger than your family tax credit, you get none, and the leftover reduction comes off any in-work tax credit."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply (register) for Working for Families with Inland Revenue.",
+        "If you get a Work and Income benefit, you can ask Work and Income to pay your family tax credit with your other payments.",
+        "Use Inland Revenue's calculator or chart to estimate your entitlement."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Each 1 April a new tax year starts and your entitlement is recalculated",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.ird.govt.nz/working-for-families",
+      "sourceURL": "https://www.ird.govt.nz/working-for-families/types/family-tax-credit",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You can't get the Orphan's Benefit or Unsupported Child's Benefit at the same time as Working for Families tax credits for the same child, apart from the in-work tax credit.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "nz-in-work-tax-credit",
+      "category": "taxRelief",
+      "name": "In-work tax credit (Working for Families)",
+      "summary": "A Working for Families payment for families who get Working for Families and have income from paid work. It was temporarily increased from 1 April 2026.",
+      "value": {
+        "text": "Up to NZ$7,670 a year (NZ$147 a week) for 1 to 3 children, and NZ$780 more for each child after the third, from 1 April 2026. It may go back to NZ$97 a week (NZ$5,070 a year) if petrol drops below NZ$3 a litre for four weeks, and after 31 March 2027."
+      },
+      "whoQualifies": [
+        "You get Working for Families.",
+        "You earn income from paid work, such as a salary, wages or self-employed income. Passive income only (interest, dividends, rent, royalties) does not count.",
+        "You get the full credit if family income is NZ$44,900 or less. Above that it reduces by 27.5 cents for each dollar, after any reduction left over from the family tax credit.",
+        "You can keep getting it during an unpaid break from work of 2 weeks or less."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply (register) for Working for Families with Inland Revenue. The in-work tax credit is part of it.",
+        "Use Inland Revenue's calculator or chart to estimate your entitlement."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "The higher NZ$147 a week rate is due to end after 31 March 2027, when it returns to NZ$97 a week. It can end earlier if petrol stays below NZ$3 a litre for four weeks",
+          "date": "2027-03-31"
+        },
+        {
+          "label": "Each 1 April a new tax year starts and your entitlement is recalculated",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.ird.govt.nz/working-for-families/types/in-work-tax-credit",
+      "sourceURL": "https://www.ird.govt.nz/working-for-families/types/in-work-tax-credit",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "nz-minimum-family-tax-credit",
+      "category": "taxRelief",
+      "name": "Minimum family tax credit (Working for Families)",
+      "summary": "A Working for Families top-up for working families on low incomes, so the family keeps a minimum income each week after tax.",
+      "value": {
+        "text": "Tops your income up to NZ$703 a week after tax (NZ$36,604 a year). The amount doesn't change with the number of children."
+      },
+      "whoQualifies": [
+        "You get Working for Families and your net family income (after tax) for the year is under NZ$36,604.",
+        "A single parent works at least 20 hours a week. In a 2-parent family, one or both parents together work at least 30 hours a week.",
+        "Your work income is a salary or wage with tax taken out before you are paid. Self-employed, partnership and some shareholder income does not count.",
+        "Tell Inland Revenue straight away about changes, as small changes can cause an overpayment you must repay."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply (register) for Working for Families with Inland Revenue.",
+        "Tell Inland Revenue about changes to your family, income or working hours in myIR."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.ird.govt.nz/working-for-families/types/minimum-family-tax-credit",
+      "sourceURL": "https://www.ird.govt.nz/working-for-families/types/minimum-family-tax-credit",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [],
+      "oftenMissed": false
+    },
+    {
+      "id": "nz-20-hours-ece",
+      "category": "childcare",
+      "name": "20 Hours ECE",
+      "summary": "Government funding for up to 20 hours a week of early childhood education for children aged 3, 4 and 5. Your service can't charge fees for the hours you sign up for.",
+      "value": {
+        "text": "Up to 20 hours a week, and up to 6 hours a day, with no fees charged for those hours."
+      },
+      "whoQualifies": [
+        "Your child is 3, 4 or 5.",
+        "Your early learning service or Te Kōhanga Reo must offer 20 Hours ECE. Some services don't.",
+        "You can split the hours between more than one service, as long as it is no more than 6 hours a day and 20 hours a week in total.",
+        "Extra hours outside the 20 hours may be charged. Donations are voluntary."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "between",
+          "label": "You have a child aged 3, 4 or 5",
+          "number": 36,
+          "upper": 71
+        }
+      ],
+      "howToApply": [
+        "The funding goes to your early learning service and reduces the fees you pay.",
+        "When you fill in the enrolment form, say which hours will be covered by 20 Hours ECE.",
+        "If you change your child's hours, update your enrolment agreement with the service."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 36,
+          "daysBefore": 30,
+          "title": "20 Hours ECE starts at age 3",
+          "message": "Children aged 3, 4 and 5 can get up to 20 hours a week of funded early childhood education. Ask your early learning service about it when you enrol."
+        }
+      ],
+      "officialURL": "https://www.education.govt.nz/parents-and-caregivers/early-learning/available-assistance/20-hours-funding-early-childhood-education",
+      "sourceURL": "https://www.education.govt.nz/parents-and-caregivers/early-learning/available-assistance/20-hours-funding-early-childhood-education",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You can only get Childcare Subsidy for the same hours as 20 Hours ECE if your child is with a home-based educator who charges a top-up for those hours.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nz-childcare-subsidy",
+      "category": "childcare",
+      "name": "Childcare Subsidy",
+      "summary": "Work and Income help with the cost of pre-school childcare for low and middle income families. It is paid straight to the childcare provider.",
+      "value": {
+        "text": "Paid for up to 9 hours a week if you aren't working, studying or training. Up to 50 hours a week if you are working, studying or training, or in other listed situations. The amount depends on family size, income, hours of care and the fee."
+      },
+      "whoQualifies": [
+        "You are the principal caregiver of a dependent child, a New Zealand citizen or permanent resident, and your family is on a low or middle income.",
+        "The child is under 5, or over 5 and about to start a cohort entry school, or under 6 if you get Child Disability Allowance for them.",
+        "The child attends an approved early childhood education programme or service for 3 or more hours a week.",
+        "In most cases you can't get it for more than 9 hours a week if the child's other parent or caregiver can care for them.",
+        "You can't get it for optional charges and donations."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply at least 3 to 4 weeks before you need it to start. You can be paid from the date you first contact Work and Income, or the date care started if later, if you finish the application within 20 working days of that date.",
+        "Use Work and Income's 'Check what you might get' tool to see what you may qualify for."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.workandincome.govt.nz/products/a-z-benefits/childcare-subsidy.html",
+      "sourceURL": "https://www.workandincome.govt.nz/products/a-z-benefits/childcare-subsidy.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "nz-oscar-subsidy",
+      "category": "childcare",
+      "name": "Out of School Care and Recreation (OSCAR) Subsidy",
+      "summary": "Work and Income help with the cost of before and after school care and school holiday programmes for low and middle income working families.",
+      "value": {
+        "text": "Before and after school care for up to 20 hours a week, and school holiday programmes for up to 50 hours a week. The amount depends on family size, income and hours of care."
+      },
+      "whoQualifies": [
+        "You are the principal caregiver of a dependent child, a New Zealand citizen or permanent resident, and your family is on a low or middle income.",
+        "You are working, studying or training, doing an activity Work and Income asked you to do, a night shift worker, seriously ill or disabled, or caring for a child in hospital or a child you get Child Disability Allowance for.",
+        "The child is at school and under 14 (under 18 if you get Child Disability Allowance for them).",
+        "The child attends an approved OSCAR programme for at least 3 hours a week.",
+        "You can't get it if the child's other parent or caregiver can take care of the child."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Submit your application before your child's first day to be paid from that day. This is important for school holidays.",
+        "You and your partner complete the Childcare Assistance application form, and your childcare provider completes their section.",
+        "Apply at least 3 to 4 weeks before you need it to start."
+      ],
+      "documents": [
+        "The Childcare Assistance application form, with the provider's section completed"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.workandincome.govt.nz/products/a-z-benefits/oscar-subsidy.html",
+      "sourceURL": "https://www.workandincome.govt.nz/products/a-z-benefits/oscar-subsidy.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "nz-flexible-childcare-assistance",
+      "category": "childcare",
+      "name": "Flexible Childcare Assistance",
+      "summary": "Work and Income help with the cost of informal childcare, such as a babysitter, if you can't use formal childcare while you work or do employment-related study or training.",
+      "value": {
+        "text": "NZ$64.02 a week for one child and NZ$32.01 for each extra child, up to NZ$192.06 a week. It can be paid for up to 52 weeks."
+      },
+      "whoQualifies": [
+        "You are the principal caregiver, and have informal childcare costs because you can't access formal childcare.",
+        "You are in or starting paid work, or employment-related study or training, for at least 3 hours a week.",
+        "You are likely to need a benefit for a long time without this help.",
+        "You are a New Zealand citizen or permanent resident. Some people with a temporary work visa may also get it.",
+        "The child is 13 or younger, or 14 to 18 and can't be safely left home alone. There is no income or asset limit."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Call Work and Income on 0800 559 009 to book an appointment. You usually need a face-to-face appointment.",
+        "You pay the person caring for your child yourself."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.workandincome.govt.nz/products/a-z-benefits/flexible-childcare-assistance.html",
+      "sourceURL": "https://www.workandincome.govt.nz/products/a-z-benefits/flexible-childcare-assistance.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nz-paid-parental-leave",
+      "category": "parentalLeave",
+      "name": "Paid parental leave",
+      "summary": "Payments for up to 26 weeks while you take time off work to care for a new baby or a child under 6 who has come into your care. Employees and self-employed people can get it.",
+      "value": {
+        "text": "Up to NZ$811.05 a week before tax (1 July 2026 to 30 June 2027), for up to 26 weeks. Payments match your regular income up to that maximum."
+      },
+      "whoQualifies": [
+        "You are the child's primary carer: the person who gave birth, their partner in some cases, or someone else who permanently cares for a child under 6 (for example an adoptive parent or a grandparent with full-time care).",
+        "You worked an average of at least 10 hours a week for any 26 weeks in the 52 weeks before the baby's due date (or before you became the child's carer). Your work must have a sufficient connection to New Zealand.",
+        "You must stop work to get the payments. Payments stop if you return to work before the 26 weeks are up.",
+        "You can get payments for another child if at least 6 months have passed since your last paid parental leave payment period."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply in myIR before your baby's first birthday (or before you have cared for the child for 12 months, for other carers), and before you return to work.",
+        "If you are an employee, Inland Revenue works out your payments using information from your employer. If you are self-employed, you work out your payments yourself.",
+        "Payments are taxable and paid into your bank account every fortnight."
+      ],
+      "documents": [
+        "The evidence listed in the myIR application"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.ird.govt.nz/paid-parental-leave",
+      "sourceURL": "https://www.ird.govt.nz/paid-parental-leave/working-out-your-entitlement/employees",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You can't get Best Start and paid parental leave for the same period. Best Start starts after paid parental leave stops.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nz-community-services-card",
+      "category": "healthFood",
+      "name": "Community Services Card",
+      "summary": "A card that can lower the cost of doctor visits, prescriptions and public transport. You don't need to be on a benefit. It can be used for healthcare for your dependent children under 18.",
+      "value": {
+        "text": "Lower costs for health services, prescriptions and public transport fares."
+      },
+      "whoQualifies": [
+        "You are 16 or over, a New Zealand citizen, permanent resident or have applied for refugee or protection status, and normally live in New Zealand.",
+        "Your yearly income before tax is under a limit set by family size, for example NZ$67,791 for a family of 2, NZ$83,444 for 3, NZ$96,266 for 4, NZ$108,860 for 5 and NZ$122,724 for 6. It goes up NZ$12,440 for each extra person.",
+        "Single people living alone: under NZ$37,116. Single people living with others: under NZ$34,974.",
+        "A dependent child can only get a card if their parent or caregiver gets Orphan's Benefit, Unsupported Child's Benefit or Child Disability Allowance."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Follow the steps on the Work and Income Community Services Card page."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.workandincome.govt.nz/products/a-z-benefits/community-services-card.html",
+      "sourceURL": "https://www.workandincome.govt.nz/products/a-z-benefits/community-services-card.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "nz-accommodation-supplement",
+      "category": "housingHardship",
+      "name": "Accommodation Supplement",
+      "summary": "A weekly payment from Work and Income that helps with rent, board or the cost of owning a home. It depends on your income, assets, costs and where you live.",
+      "value": {
+        "text": "Up to NZ$305 a week in Area 1 for a couple with children, or a sole parent with 2 or more children, down to NZ$120 in Area 4. A sole parent with one child gets up to NZ$235 in Area 1, down to NZ$80 in Area 4. It is not taxed."
+      },
+      "whoQualifies": [
+        "You have accommodation costs above a minimum amount (the entry threshold).",
+        "You are 16 or over, a New Zealand citizen or permanent resident, and normally live in New Zealand.",
+        "You are not paying rent for a public (social) housing property.",
+        "Your assets are no more than NZ$8,100 if single, or NZ$16,200 for a couple or a sole parent. Your and your partner's income also matters."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online through MyMSD, or fill out an Extra Help application form.",
+        "You can be paid from the date you first contact Work and Income if you finish the application within 20 working days of that date."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.workandincome.govt.nz/products/a-z-benefits/accommodation-supplement.html",
+      "sourceURL": "https://www.workandincome.govt.nz/products/a-z-benefits/accommodation-supplement.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "nz-child-disability-allowance",
+      "category": "housingHardship",
+      "name": "Child Disability Allowance",
+      "summary": "A payment every 2 weeks to the main carer of a child with a serious disability, for the extra care and attention the child needs.",
+      "value": {
+        "text": "NZ$62.43 a week for each child who qualifies. It is a set amount and doesn't depend on your income, assets or costs.",
+        "annualMinorUnitsLow": 324636,
+        "annualMinorUnitsHigh": 324636
+      },
+      "whoQualifies": [
+        "You are the main carer of the child, and a New Zealand citizen or permanent resident.",
+        "The child has been assessed as needing constant care and attention for 12 months or more because of a serious disability, and is under 18.",
+        "You and the child should normally live in New Zealand and plan to stay.",
+        "You can't get it if the child is in the care of Oranga Tamariki, or already gets a benefit (unless it is the Orphan's Benefit or Unsupported Child's Benefit).",
+        "You may be able to get Child Disability Allowance and Disability Allowance for the same child."
+      ],
+      "rules": [
+        {
+          "attribute": "disabilityInFamily",
+          "comparison": "isTrue",
+          "label": "Your child has a serious disability and needs constant care and attention"
+        },
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "label": "You have a child under 18",
+          "number": 215
+        }
+      ],
+      "howToApply": [
+        "Contact Work and Income, then complete the application within 20 working days of first contacting them.",
+        "Complete the Child Disability Allowance application form. Your child's health practitioner completes the medical certificate inside it.",
+        "If it's your first time applying for a benefit or ongoing payment, bring your original government-issued ID to a service centre."
+      ],
+      "documents": [
+        "Child Disability Allowance application form with the medical certificate",
+        "Original government-issued ID (first-time applicants)"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.workandincome.govt.nz/products/a-z-benefits/child-disability-allowance.html",
+      "sourceURL": "https://www.workandincome.govt.nz/products/a-z-benefits/child-disability-allowance.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nz-sole-parent-support",
+      "category": "housingHardship",
+      "name": "Sole Parent Support",
+      "summary": "A weekly payment that helps single parents get ready for work or find part-time work. Only one parent or caregiver can get it.",
+      "value": {
+        "text": "Paid weekly. How much you get depends on your situation and how much you earn. You also get a Winter Energy Payment automatically."
+      },
+      "whoQualifies": [
+        "You are 20 or older. If you are 19 or younger you may get Young Parent Payment.",
+        "You are a single parent or caregiver with one or more dependent children under 14, not in a relationship, and without adequate financial support.",
+        "You are a New Zealand citizen, permanent resident or have a residence visa, and have lived in New Zealand continuously for at least 2 years since getting that status.",
+        "You are ordinarily resident in New Zealand when you apply. Shared care of your child could affect your payments."
+      ],
+      "rules": [
+        {
+          "attribute": "singleParent",
+          "comparison": "isTrue",
+          "label": "You are a single parent or caregiver, not in a relationship"
+        },
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "label": "You have a dependent child under 14",
+          "number": 167
+        }
+      ],
+      "howToApply": [
+        "Apply online through MyMSD. Work and Income also checks if you can get other help.",
+        "Then complete your next steps in MyMSD: a Jobseeker profile, agree to your obligations, provide documents, verify your identity and book an appointment.",
+        "If your application is approved you get a Community Services Card, and you may get a family tax credit."
+      ],
+      "documents": [
+        "Documents requested in MyMSD",
+        "Proof of identity"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.workandincome.govt.nz/products/a-z-benefits/sole-parent-support.html",
+      "sourceURL": "https://www.workandincome.govt.nz/products/a-z-benefits/sole-parent-support.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "nz-orphans-benefit",
+      "category": "housingHardship",
+      "name": "Orphan's Benefit",
+      "summary": "A weekly payment for carers looking after a child whose parents have died, can't be found, or can't look after them because of a serious long-term health condition or incapacity.",
+      "value": {
+        "text": "Paid weekly. The amount depends on the child's age and any income the child has. A Clothing Allowance is paid automatically."
+      },
+      "whoQualifies": [
+        "The child is 18 or younger, single and financially dependent on you.",
+        "You are 18 or older, the child's main carer with primary day-to-day responsibility, and not the child's natural or adoptive parent.",
+        "You are a New Zealand citizen or permanent resident and ordinarily resident in New Zealand.",
+        "The benefit is not based on your income. Other income the child gets, such as from a family trust or their parents' estate, can affect it."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Contact Work and Income to talk about your circumstances. They explain how to apply and what documents you need.",
+        "Complete the application within 20 working days of first contacting them. Payments can't be backdated, so apply as soon as you become the child's main caregiver."
+      ],
+      "documents": [
+        "The child's full birth certificate",
+        "A copy of the custody or guardianship agreement",
+        "Details of the child's income",
+        "The parents' death certificates, if this applies"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.workandincome.govt.nz/products/a-z-benefits/orphans-benefit.html",
+      "sourceURL": "https://www.workandincome.govt.nz/products/a-z-benefits/orphans-benefit.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You can't get the Orphan's Benefit at the same time as board payments from Oranga Tamariki or Working for Families tax credits for the same child, apart from the in-work tax credit.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nz-unsupported-childs-benefit",
+      "category": "housingHardship",
+      "name": "Unsupported Child's Benefit",
+      "summary": "A weekly payment for carers looking after a child whose parents can't care for them because of a family breakdown.",
+      "value": {
+        "text": "Paid weekly. The amount depends on the child's age and any income the child has. A Clothing Allowance is paid automatically."
+      },
+      "whoQualifies": [
+        "The child is 18 or younger, single, financially dependent on you, and can't be cared for by their parents.",
+        "You are 18 or older, the child's main carer with primary day-to-day responsibility, a New Zealand citizen or permanent resident, and not the child's natural or adoptive parent or step-parent.",
+        "You apply for Child Support from the child's parents, and go to a Family Meeting if you haven't had a Family Group Conference.",
+        "Other income the child gets, such as from a family trust or their parents' estate, can affect it."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Call Work and Income to talk about your circumstances. They explain how to apply and what documents you need."
+      ],
+      "documents": [
+        "The child's full birth certificate",
+        "A copy of the custody or guardianship agreement",
+        "Details of the child's income",
+        "Family Group Conference outcomes, Court orders or Court approved plans, if any"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.workandincome.govt.nz/products/a-z-benefits/unsupported-childs-benefit.html",
+      "sourceURL": "https://www.workandincome.govt.nz/products/a-z-benefits/unsupported-childs-benefit.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You can't get the Unsupported Child's Benefit at the same time as board payments from Oranga Tamariki or Working for Families tax credits for the same child, apart from the in-work tax credit.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nz-winter-energy-payment",
+      "category": "housingHardship",
+      "name": "Winter Energy Payment",
+      "summary": "An extra payment toward heating costs in winter. It is paid automatically with some Work and Income payments, including Sole Parent Support.",
+      "value": {
+        "text": "NZ$31.82 a week for couples and people with dependent children, or NZ$20.46 a week for single people with no dependent children. Paid from 1 May to 1 October. It is not taxed."
+      },
+      "whoQualifies": [
+        "You get a main benefit, pension or Jobseeker Support Student Hardship from Work and Income, such as Sole Parent Support, Jobseeker Support, Supported Living Payment, Young Parent Payment or NZ Super.",
+        "You are not getting Residential Care Subsidy or Residential Support Subsidy, and you are not living overseas.",
+        "It doesn't affect your other payments from Work and Income, or your Income Related Rent."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You don't need to apply. If you meet the rules it is paid automatically from 1 May to 1 October each year."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Paid from 1 May to 1 October each year",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.workandincome.govt.nz/products/a-z-benefits/winter-energy-payment.html",
+      "sourceURL": "https://www.workandincome.govt.nz/products/a-z-benefits/winter-energy-payment.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "nz-young-parent-payment",
+      "category": "housingHardship",
+      "name": "Young Parent Payment",
+      "summary": "A payment for parents aged 16 to 19 who are in education, training or work-based learning. Work and Income and a Youth Service provider help with money management.",
+      "value": null,
+      "whoQualifies": [
+        "You are 16 to 19 years old, with a dependent child or children.",
+        "You are a New Zealand citizen or permanent resident, and normally live in New Zealand.",
+        "You are in, or available for, full-time education, training or work-based learning toward NCEA level 2 or higher, and work with a Youth Service provider.",
+        "You enrol your child with a medical centre or doctor, register children under 5 with a WellChild provider such as Plunket, and have your child attend early childhood education when you study or work.",
+        "If you are single and 16 or 17, extra rules apply, such as a 'parental support gap'."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Use the Work and Income 'Check what you might get' tool, then talk to Work and Income or your Youth Service provider."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.workandincome.govt.nz/products/a-z-benefits/young-parent-payment.html",
+      "sourceURL": "https://www.workandincome.govt.nz/products/a-z-benefits/young-parent-payment.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": false
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "nz-note-wff",
+        "topEarner": [],
+        "bandIDs": [
+          "b2",
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "title": "Working for Families reduces",
+        "text": "For April 2026 to March 2027 it starts to reduce above NZ$44,900 of family income, at 27.5 cents in the dollar."
+      },
+      {
+        "id": "nz-note-beststart",
+        "topEarner": [],
+        "bandIDs": [
+          "b4",
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "title": "Best Start reduces",
+        "text": "For children born from 1 April 2026 it reduces above NZ$79,000 of family income."
+      }
+    ]
+  }
+}

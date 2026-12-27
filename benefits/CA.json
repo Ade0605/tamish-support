@@ -1,0 +1,1140 @@
+{
+  "code": "CA",
+  "name": "Canada",
+  "currency": "CAD",
+  "tabLabel": "Credits",
+  "incomeBands": [
+    { "id": "b1", "label": "Under $30,000", "minMinor": 0, "maxMinor": 3000000 },
+    { "id": "b2", "label": "$30,000 to $49,999", "minMinor": 3000000, "maxMinor": 5000000 },
+    { "id": "b3", "label": "$50,000 to $74,999", "minMinor": 5000000, "maxMinor": 7500000 },
+    { "id": "b4", "label": "$75,000 to $89,999", "minMinor": 7500000, "maxMinor": 9000000 },
+    { "id": "b5", "label": "$90,000 to $119,999", "minMinor": 9000000, "maxMinor": 12000000 },
+    { "id": "b6", "label": "$120,000 to $179,999", "minMinor": 12000000, "maxMinor": 18000000 },
+    { "id": "b7", "label": "$180,000 or more", "minMinor": 18000000, "maxMinor": null }
+  ],
+  "regionNote": "These are federal programmes. Provinces and territories add their own child benefits, child care programmes and tax credits. Quebec runs its own parental insurance (QPIP) and Family Allowance. Check your province or territory.",
+  "portalURL": "https://www.canada.ca/en/services/benefits.html",
+  "verifiedOn": "2026-12-21",
+  "schemes": [
+    {
+      "id": "ca-canada-child-benefit",
+      "category": "cashPerChild",
+      "name": "Canada child benefit (CCB)",
+      "summary": "A tax-free monthly payment to help with the cost of raising children under 18. The amount depends on your adjusted family net income and on the number and ages of your children.",
+      "value": {
+        "text": "Up to $8,157 a year for each child under 6 and up to $6,883 a year for each child aged 6 to 17 (July 2026 to June 2027)"
+      },
+      "whoQualifies": [
+        "You live with a child who is under 18 and you are primarily responsible for their care and upbringing.",
+        "You are a resident of Canada for tax purposes.",
+        "You or your spouse or common-law partner is a Canadian citizen, permanent resident or protected person, or in some cases a temporary resident, or is registered or entitled to be registered under the Indian Act.",
+        "You are not applying for a foster child who already gets the Children's Special Allowance.",
+        "If two parents live together, only one of them applies for all the children.",
+        "For July 2026 to June 2027, based on 2025 income, you get the full amount if adjusted family net income is less than $38,237. It is reduced above that, and reduced more above $82,847.",
+        "In a shared custody arrangement each parent gets 50% of what they would get with full custody."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 215,
+          "label": "You live with a child who is under 18"
+        }
+      ],
+      "howToApply": [
+        "Apply as soon as you meet the criteria and your child is born, a child starts to live with you, shared custody starts or changes, or you get custody of a child.",
+        "You can apply when you register your newborn's birth using the Automated Benefits Application (not available in Nunavut), or in your CRA My Account under Benefits and credits.",
+        "If you cannot use those, send Form RC66 to the CRA by mail.",
+        "You do not need to apply separately for related provincial or territorial programmes."
+      ],
+      "documents": [
+        "Your child's proof of birth",
+        "Extra documents may be needed if you are a newcomer, share custody, or apply for a period that started more than 11 months ago"
+      ],
+      "keyDates": [
+        {
+          "label": "File your tax return on time every year (and your spouse or partner too) so payments continue",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [
+        {
+          "months": 0,
+          "daysBefore": 0,
+          "title": "Apply for the Canada child benefit",
+          "message": "You should apply for the CCB as soon as your child is born."
+        }
+      ],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "The CCB payment can include the child disability benefit and related provincial and territorial payments.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "ca-child-disability-benefit",
+      "category": "cashPerChild",
+      "name": "Child disability benefit (CDB)",
+      "summary": "A tax-free monthly payment for families caring for a child under 18 with a severe and prolonged impairment. You must get the CCB and the child must be approved for the disability tax credit.",
+      "value": {
+        "text": "Up to $3,480 a year ($290 a month) for each eligible child (July 2026 to June 2027)"
+      },
+      "whoQualifies": [
+        "You must be eligible for the Canada child benefit.",
+        "Your child must be eligible for the disability tax credit (DTC). A medical practitioner certifies this on Form T2201 and the CRA approves it.",
+        "The benefit starts to be reduced when adjusted family net income is above $82,847. The reduction is 3.2% of the amount above that with one eligible child and 5.7% with two or more.",
+        "Payments are based on your 2025 income for July 2026 to June 2027."
+      ],
+      "rules": [],
+      "howToApply": [
+        "If you already get the CCB for a child who is eligible for the DTC, you do not need to apply. You get the CDB automatically.",
+        "Otherwise apply for the disability tax credit by sending Form T2201 to the CRA. You can do this at any time of the year.",
+        "The first time you get the CDB, the CRA works out payments for the current and two previous benefit years."
+      ],
+      "documents": [
+        "Form T2201, Disability Tax Credit Certificate, filled in by a medical practitioner"
+      ],
+      "keyDates": [
+        {
+          "label": "File your tax return on time every year (and your spouse or partner too) so payments continue",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "The CDB is added to your Canada child benefit payment.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ],
+      "maybeBands": [
+        "b5",
+        "b6",
+        "b7"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "ca-canada-learning-bond",
+      "category": "cashPerChild",
+      "name": "Canada Learning Bond (CLB)",
+      "summary": "Free money added to a child's registered education savings plan (RESP) for families with low income. You do not have to put in any money. The most a child can get is $2,000.",
+      "value": {
+        "text": "$500 in the first year of eligibility, then $100 for each later year up to and including age 15, up to $2,000"
+      },
+      "whoQualifies": [
+        "The child lives in Canada, has a Social Insurance Number, is named as a beneficiary in an RESP, and was born on or after January 1, 2004.",
+        "The child is from a family with low income. For July 1, 2026 to June 30, 2027 adjusted family income must be $58,523 or less with 1 to 3 children, less than $66,036 with 4 children, or less than $73,577 with 5 children.",
+        "The primary caregiver must have filed income tax returns for each year they ask for the CLB and be eligible for the Canada child benefit.",
+        "The CLB is retroactive. A caregiver can ask for it until the day before the child turns 18. After 18, the person must ask for it themselves before they turn 21."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Open an RESP with a financial institution of your choice and name the child as the beneficiary.",
+        "Request the Canada Learning Bond for the child. No contributions are needed. The Government of Canada RESP pages explain the steps."
+      ],
+      "documents": [
+        "The child's Social Insurance Number"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 210,
+          "daysBefore": 30,
+          "title": "Last months to ask for the Canada Learning Bond",
+          "message": "A primary caregiver can ask for the Canada Learning Bond for an eligible child until the day before the child turns 18."
+        }
+      ],
+      "officialURL": "https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html",
+      "sourceURL": "https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "The CLB needs no contributions. You can also get the Canada Education Savings Grant in the same RESP, and British Columbia and Quebec add their own RESP benefits.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "ca-canada-education-savings-grant",
+      "category": "cashPerChild",
+      "name": "Canada Education Savings Grant (CESG)",
+      "summary": "The government adds money to a child's RESP when you contribute: 20% of the first $2,500 a year, up to $500, with extra for low and middle incomes. The lifetime maximum is $7,200 per child.",
+      "value": {
+        "text": "Up to $500 a year, or up to $600 with adjusted family net income under $58,523. Lifetime maximum $7,200 per child."
+      },
+      "whoQualifies": [
+        "The child lives in Canada, has a Social Insurance Number, is named as a beneficiary in an RESP and is 17 or younger.",
+        "The grant is available until the end of the calendar year the child turns 17. There are extra rules for children aged 16 or 17.",
+        "You must put money into the RESP to get the grant. The basic grant is 20% of the first $2,500 contributed each year, whatever your income.",
+        "With 2026 adjusted family net income under $58,523 you get an extra 20% on the first $500 contributed. Between $58,523 and $117,045 the extra is 10%. Above $117,045 there is no extra.",
+        "If you miss the maximum in a year, you can catch up in later years by contributing more."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 215,
+          "label": "You have a child who is 17 or younger"
+        }
+      ],
+      "howToApply": [
+        "Open an RESP with a financial institution of your choice and name the child as the beneficiary.",
+        "Contribute to the RESP. The grant is added based on your contributions."
+      ],
+      "documents": [
+        "The child's Social Insurance Number"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 192,
+          "daysBefore": 60,
+          "title": "Education savings grant is ending soon",
+          "message": "The Canada Education Savings Grant is available until the end of the calendar year your child turns 17. Children aged 16 or 17 have extra eligibility rules."
+        }
+      ],
+      "officialURL": "https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html",
+      "sourceURL": "https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "British Columbia and Quebec also offer provincial benefits that may add money to an RESP, on top of the CLB and CESG.",
+      "incomeTest": "none",
+      "oftenMissed": true
+    },
+    {
+      "id": "ca-provincial-territorial-child-benefits",
+      "category": "cashPerChild",
+      "name": "Provincial and territorial child benefits",
+      "summary": "Provinces and territories add their own child benefits and credits. Check your provincial government's website.",
+      "value": null,
+      "whoQualifies": [
+        "Each province and territory sets its own rules."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply for the Canada child benefit. The CRA decides your eligibility for the related provincial and territorial programmes at the same time.",
+        "Open your province or territory on the CRA provincial and territorial programmes page to see what applies to you."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "Depends on your province or territory. Quebec has its own Family Allowance.",
+      "interactionNote": "Some are combined with your CCB in one monthly payment. Others, such as the Alberta benefit, are paid separately.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": false,
+      "nations": [
+        "MB"
+      ]
+    },
+    {
+      "id": "ca-quebec-family-allowance",
+      "category": "cashPerChild",
+      "name": "Family Allowance (Quebec)",
+      "summary": "Quebec pays Family Allowance to eligible families with dependent children under 18. You do not need to apply. Declaring your child's birth registers them automatically.",
+      "value": null,
+      "whoQualifies": [
+        "Families in Quebec with dependent children under 18.",
+        "This programme is related to the Canada child benefit but is not run by the Canada Revenue Agency. Retraite Quebec has the details."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Declare your child's birth to the Directeur de l'etat civil. This registers your child automatically.",
+        "For details, visit the Retraite Quebec website."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-quebec.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-quebec.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Quebec only",
+      "interactionNote": null,
+      "incomeTest": null,
+      "oftenMissed": false,
+      "nations": [
+        "QC"
+      ]
+    },
+    {
+      "id": "ca-early-learning-child-care",
+      "category": "childcare",
+      "name": "Canada-wide early learning and child care ($10-a-day programme)",
+      "summary": "The federal government works with provinces and territories to cut fees for regulated child care and add spaces, aiming for $10 a day on average. What you pay and how to get a space depends on where you live.",
+      "value": null,
+      "whoQualifies": [
+        "Families who use regulated (licensed) child care in a province or territory taking part in the programme.",
+        "Fees, spaces and how to apply are set by each province or territory.",
+        "The federal government has agreements with all 13 provinces and territories, including a different agreement with Quebec."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Open your province or territory on the Government of Canada Toward $10-a-day page to find affordable child care options.",
+        "Contact regulated child care providers or your provincial or territorial child care office about spaces and fees."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/employment-social-development/campaigns/child-care.html",
+      "sourceURL": "https://www.canada.ca/en/employment-social-development/campaigns/child-care.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Run by each province and territory. Quebec's information is in French only.",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ca-ei-maternity-parental",
+      "category": "parentalLeave",
+      "name": "EI maternity and parental benefits",
+      "summary": "Employment Insurance pays 55% of your earnings, up to $749 a week for claims starting from 27 December 2026, if you are pregnant, recently gave birth, or care for a newborn or newly adopted child.",
+      "value": {
+        "text": "Claims starting on or after 27 December 2026: 55% of your earnings up to $749 a week (standard), or 33% up to $449 a week (extended parental). Earlier 2026 claims: up to $729 and $437."
+      },
+      "whoQualifies": [
+        "You are pregnant or have recently given birth (maternity benefits), or you are a parent caring for a newborn or newly adopted child (parental benefits).",
+        "Your regular weekly earnings from work have dropped by more than 40% for at least 1 week.",
+        "You have 600 insured hours of work in the 52 weeks before your claim starts, or since your last claim if that is shorter.",
+        "Maternity benefits: up to 15 weeks, only for the person who gave birth, and they cannot be shared.",
+        "Standard parental: up to 40 weeks that can be shared (one parent can take up to 35). Extended parental: up to 69 weeks that can be shared (one parent can take up to 61).",
+        "Maternity can start as early as 12 weeks before your due date. Parental benefits must be taken within 52 weeks (standard) or 78 weeks (extended) of your child's birth or placement.",
+        "Quebec has its own parental insurance plan, QPIP. See that entry."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply as soon as possible and let the government decide if you are eligible. You can apply for maternity and parental benefits at the same time.",
+        "Choose standard or extended parental benefits carefully. You cannot change once a week has been paid, or once the other parent has been paid."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceURL": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2027-maximum-insurable-earnings.html",
+      "lastChecked": "2026-12-21",
+      "regionNote": "Quebec has its own plan (QPIP)",
+      "interactionNote": "If you share parental weeks, both parents must choose the same option (standard or extended) and each sends their own application.",
+      "incomeTest": "none",
+      "oftenMissed": false,
+      "nations": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NT",
+        "NS",
+        "NU",
+        "ON",
+        "PE",
+        "SK",
+        "YT"
+      ]
+    },
+    {
+      "id": "ca-ei-family-caregiver-child",
+      "category": "parentalLeave",
+      "name": "EI family caregiver benefit for children",
+      "summary": "Employment Insurance for people who are away from work to care for or support a critically ill or injured child under 18. Up to 35 weeks can be shared by eligible caregivers.",
+      "value": {
+        "text": "Up to 35 weeks of benefits"
+      },
+      "whoQualifies": [
+        "You are away from work to provide care or support to a critically ill or injured child under 18.",
+        "You do not have to live with the child or be related, but you must be considered like a family member.",
+        "Weeks can be shared by eligible caregivers, at the same time or one after another.",
+        "A medical practitioner supports the application. Other EI requirements are on the Who can qualify page."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Read the Who can qualify page for EI caregiving benefits.",
+        "Apply through the EI caregiving benefits Apply page. Ask the child's medical practitioner for the information they need to give."
+      ],
+      "documents": [
+        "Information from the child's medical practitioner"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/services/benefits/ei/caregiving.html",
+      "sourceURL": "https://www.canada.ca/en/services/benefits/ei/caregiving.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ca-qpip",
+      "category": "parentalLeave",
+      "name": "Quebec Parental Insurance Plan (QPIP)",
+      "summary": "Quebec's own plan for maternity, paternity, parental and adoption benefits. You choose a basic plan (more weeks, lower pay) or a special plan (fewer weeks, higher pay).",
+      "value": {
+        "text": "Maternity: 18 weeks at 70% of earnings (basic plan) or 15 weeks at 75% (special plan)"
+      },
+      "whoQualifies": [
+        "You have at least $2,000 in insurable earnings in the qualifying period, whatever your hours.",
+        "You paid, or owe, contributions to QPIP or Employment Insurance in that period.",
+        "You live in Quebec on the day your benefit period starts.",
+        "You have stopped working, or if you are a wage earner your usual weekly pay has dropped by at least 40%.",
+        "Both parents must choose the same plan. The first parent to apply decides, and the plan cannot be changed once your application is received."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Use the Benefit Calculation Simulator on the Quebec government site to compare the two plans.",
+        "Apply to QPIP and choose a plan when you apply. The first parent to apply chooses the plan for both parents."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.quebec.ca/en/family-and-support-for-individuals/pregnancy-parenthood/financial-support-pregnant-women-families/quebec-parental-insurance-plan/pregnancy-childbirth/choice-plan",
+      "sourceURL": "https://www.quebec.ca/en/family-and-support-for-individuals/pregnancy-parenthood/financial-support-pregnant-women-families/quebec-parental-insurance-plan/pregnancy-childbirth/eligibility-conditions",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Quebec only",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false,
+      "nations": [
+        "QC"
+      ]
+    },
+    {
+      "id": "ca-canada-groceries-essentials-benefit",
+      "category": "taxRelief",
+      "name": "Canada Groceries and Essentials Benefit (CGEB)",
+      "summary": "Tax-free quarterly payments for individuals and families with low or modest incomes. It replaced the GST/HST credit in July 2026 and includes an amount for each child under 19.",
+      "value": {
+        "text": "Up to $679 for a single person, $890 for a couple, plus $234 for each eligible child under 19 (July 2026 to June 2027)"
+      },
+      "whoQualifies": [
+        "You are a resident of Canada for tax purposes.",
+        "You are at least 19. If you are under 19, you must have (or had) a spouse or common-law partner, or be (or have been) a parent living with your child.",
+        "Your adjusted family net income must be below the maximum income level for your situation.",
+        "If you get the Canada child benefit for a child, that child is automatically included.",
+        "Payments are based on your 2025 tax return for July 2026 to June 2027."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return. You are automatically considered for the benefit and for related provincial and territorial programmes.",
+        "New residents of Canada may need to apply."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "File your tax return every year so the CRA can recalculate your benefit each July",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "A 25% increase started in July 2026 and is set to last 5 years, from 2026 to 2031.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2",
+        "b3"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "ca-canada-workers-benefit",
+      "category": "taxRelief",
+      "name": "Canada workers benefit (CWB)",
+      "summary": "A refundable tax credit for people who are working and earning a low income. It has a basic amount and a disability supplement. You claim it when you file your tax return.",
+      "value": {
+        "text": "For 2025, up to $1,633 for a single person or $2,813 for a family, plus up to $843 disability supplement. Amounts differ in Quebec, Nunavut and Alberta."
+      },
+      "whoQualifies": [
+        "You earn working income and your net income is below the level for your province or territory.",
+        "You are a resident of Canada throughout the year.",
+        "You are 19 or older on December 31, or you live with your spouse or common-law partner or your child.",
+        "You are not eligible if you were a full-time student at a designated school for more than 13 weeks, unless you have an eligible dependant on December 31.",
+        "For 2025 the basic amount shrinks above $26,855 for a single person and is not paid above $37,742. For families it shrinks above $30,639 and is not paid above $49,393. Limits differ in Quebec, Nunavut and Alberta.",
+        "The disability supplement needs you to be eligible for the disability tax credit."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Claim it on your tax return (line 45300).",
+        "If you are entitled, you can currently get up to 50% of it early as advance payments. Changes to this have been proposed, so check the CRA page."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45300-canada-workers-benefit-cwb.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45300-canada-workers-benefit-cwb/how-much-you-can-get.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Amounts and limits differ in Quebec, Nunavut and Alberta",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "ca-child-care-expenses-deduction",
+      "category": "taxRelief",
+      "name": "Child care expenses deduction (line 21400)",
+      "summary": "A tax deduction for child care costs you paid so you could earn income, go to school or do research under a grant. The child must usually be under 16, or have an infirmity.",
+      "value": null,
+      "whoQualifies": [
+        "The child was under 16 at any time in 2025, or had a mental or physical infirmity and was dependent on you or your spouse or partner.",
+        "The child is your or your spouse's or partner's child, or is dependent on you and had net income in 2025 of $16,129 or less.",
+        "Someone else was paid to look after the child so you could earn employment income, run a business, do research under a grant, or attend school.",
+        "The child lived with you when the expenses were paid, and services were provided in Canada by a Canadian resident.",
+        "Day nurseries, daycare centres, caregivers and day camps whose main goal is child care are examples of what you can claim. Medical care, clothing, transport, school fees and leisure activities cannot be claimed.",
+        "Which parent can claim depends on your living situation. See the Determine who can claim the deduction page."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Complete Form T778, Child Care Expenses Deduction, and claim the amount on line 21400 of your tax return.",
+        "Check the Determine who can claim the deduction page if you lived with another person."
+      ],
+      "documents": [
+        "Receipts for child care payments",
+        "Form T778"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-eligible.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You cannot claim child care costs that you were reimbursed for or got financial assistance for.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ca-canadian-dental-care-plan",
+      "category": "healthFood",
+      "name": "Canadian Dental Care Plan (CDCP)",
+      "summary": "Helps pay for dental care for Canadian residents with no private dental insurance and adjusted family net income under $90,000. You can apply for yourself and your dependants, including children.",
+      "value": null,
+      "whoQualifies": [
+        "You have no access to private dental insurance or coverage. This includes plans through your own or a family member's work or pension, and health spending accounts that cover dental costs.",
+        "You filed your tax return in Canada, and so did your spouse or common-law partner if you have one.",
+        "Your adjusted family net income is less than $90,000.",
+        "You are a Canadian resident for tax purposes, and so is your spouse or common-law partner if you have one.",
+        "You cannot get the CDCP if you have any dental coverage, even if you have never used it or it does not cover the full cost."
+      ],
+      "rules": [
+        {
+          "attribute": "householdIncomeMinor",
+          "comparison": "atMost",
+          "number": 8999999,
+          "label": "Your adjusted family net income is less than $90,000"
+        }
+      ],
+      "howToApply": [
+        "Apply online with your My Service Canada Account, or by phone. Applications are open for the 2026-2027 benefit period.",
+        "Your spouse or common-law partner must send their own application to be covered.",
+        "There is no fee to apply or renew."
+      ],
+      "documents": [
+        "Social Insurance Number for each applicant (if available for children)",
+        "Date of birth, full name and home and mailing address for each applicant",
+        "A list of dental coverage through government social programmes, if you have any"
+      ],
+      "keyDates": [
+        {
+          "label": "Renew your CDCP coverage when the renewal period opens each year",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/services/benefits/dental/dental-care-plan.html",
+      "sourceURL": "https://www.canada.ca/en/services/benefits/dental/dental-care-plan/qualify.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "If you miss the renewal deadline you can apply again, but you will have a gap in coverage.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ],
+      "maybeBands": [],
+      "oftenMissed": true
+    },
+    {
+      "id": "ca-disability-tax-credit",
+      "category": "housingHardship",
+      "name": "Disability tax credit (DTC)",
+      "summary": "A non-refundable tax credit for people with a severe and prolonged impairment, or for a supporting family member. Approval also opens the door to other benefits, such as the child disability benefit.",
+      "value": null,
+      "whoQualifies": [
+        "You, your child or another family member has a severe and prolonged impairment in physical or mental functions.",
+        "A medical practitioner certifies the impairment on Form T2201, Disability Tax Credit Certificate, and the CRA approves it.",
+        "A supporting family member can claim the credit for the person."
+      ],
+      "rules": [
+        {
+          "attribute": "disabilityInFamily",
+          "comparison": "isTrue",
+          "label": "Someone in your family has a severe and prolonged impairment"
+        }
+      ],
+      "howToApply": [
+        "Complete the 2-part application: a medical practitioner fills in Form T2201 and you complete your part.",
+        "Send it to the CRA using the digital DTC application form or by mail. The CRA's Submit documents section in My Account no longer accepts DTC forms.",
+        "If approved, claim the credit when you file your tax return."
+      ],
+      "documents": [
+        "Form T2201, Disability Tax Credit Certificate"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit.html",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Being approved for the DTC is needed for the child disability benefit and the Canada workers benefit disability supplement.",
+      "incomeTest": "none",
+      "oftenMissed": true
+    },
+    {
+      "id": "ca-ab-child-benefit",
+      "category": "cashPerChild",
+      "name": "Alberta child and family benefit",
+      "summary": "A tax-free payment from Alberta for families with children under 18, paid with the Canada child benefit.",
+      "value": {
+        "text": "Up to $1,529 a year for the first child and $764 for each of the next three (July 2026 to June 2027), plus a working income part"
+      },
+      "whoQualifies": [
+        "You have a child under 18 and live in Alberta.",
+        "The base amount is reduced above $28,116 of adjusted family net income."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return every year. The Canada Revenue Agency pays it with your Canada child benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-alberta.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-alberta.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "Alberta only",
+      "interactionNote": null,
+      "nations": [
+        "AB"
+      ],
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ]
+    },
+    {
+      "id": "ca-bc-child-benefit",
+      "category": "cashPerChild",
+      "name": "BC family benefit",
+      "summary": "A tax-free payment from British Columbia for families with children under 18, paid with the Canada child benefit.",
+      "value": {
+        "text": "$145.83 a month for the first child, $91.66 for the second and $75 for each more (July 2026 to June 2027)"
+      },
+      "whoQualifies": [
+        "You have a child under 18 and live in British Columbia.",
+        "It is reduced above $30,176 of adjusted family net income, with a lower minimum up to $96,562."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return every year. The Canada Revenue Agency pays it with your Canada child benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-british-columbia.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-british-columbia.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "British Columbia only",
+      "interactionNote": null,
+      "nations": [
+        "BC"
+      ],
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ]
+    },
+    {
+      "id": "ca-nb-child-benefit",
+      "category": "cashPerChild",
+      "name": "New Brunswick child tax benefit",
+      "summary": "A tax-free payment from New Brunswick for families with children under 18, paid with the Canada child benefit.",
+      "value": {
+        "text": "Up to $20.83 a month for each child, plus a working income supplement"
+      },
+      "whoQualifies": [
+        "You have a child under 18 and live in New Brunswick.",
+        "The basic benefit is reduced above $20,000 of adjusted family net income."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return every year. The Canada Revenue Agency pays it with your Canada child benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-new-brunswick.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-new-brunswick.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "New Brunswick only",
+      "interactionNote": null,
+      "nations": [
+        "NB"
+      ],
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ]
+    },
+    {
+      "id": "ca-nl-child-benefit",
+      "category": "cashPerChild",
+      "name": "Newfoundland and Labrador child benefit",
+      "summary": "A tax-free payment from Newfoundland and Labrador for families with children under 18, paid with the Canada child benefit.",
+      "value": {
+        "text": "$157.33 a month for the first child, rising for each more (July 2026 to June 2027)"
+      },
+      "whoQualifies": [
+        "You have a child under 18 and live in Newfoundland and Labrador.",
+        "It is reduced above $20,397 of adjusted family net income."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return every year. The Canada Revenue Agency pays it with your Canada child benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-newfoundland-labrador.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-newfoundland-labrador.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "Newfoundland and Labrador only",
+      "interactionNote": null,
+      "nations": [
+        "NL"
+      ],
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ]
+    },
+    {
+      "id": "ca-nt-child-benefit",
+      "category": "cashPerChild",
+      "name": "Northwest Territories child benefit",
+      "summary": "A tax-free payment from Northwest Territories for families with children under 18, paid with the Canada child benefit.",
+      "value": {
+        "text": "For one child, $67.91 a month under age 6 or $54.33 aged 6 to 17"
+      },
+      "whoQualifies": [
+        "You have a child under 18 and live in Northwest Territories.",
+        "It is reduced above $30,000 of adjusted family net income."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return every year. The Canada Revenue Agency pays it with your Canada child benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/northwest-territories.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/northwest-territories.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "Northwest Territories only",
+      "interactionNote": null,
+      "nations": [
+        "NT"
+      ],
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ]
+    },
+    {
+      "id": "ca-ns-child-benefit",
+      "category": "cashPerChild",
+      "name": "Nova Scotia child benefit",
+      "summary": "A tax-free payment from Nova Scotia for families with children under 18, paid with the Canada child benefit.",
+      "value": {
+        "text": "$127.08 a month for each child (July 2026 to June 2027)"
+      },
+      "whoQualifies": [
+        "You have a child under 18 and live in Nova Scotia.",
+        "Part payments between $26,000 and $34,000 of adjusted family net income."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return every year. The Canada Revenue Agency pays it with your Canada child benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-nova-scotia.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-nova-scotia.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "Nova Scotia only",
+      "interactionNote": null,
+      "nations": [
+        "NS"
+      ],
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ]
+    },
+    {
+      "id": "ca-nu-child-benefit",
+      "category": "cashPerChild",
+      "name": "Nunavut child benefit",
+      "summary": "A tax-free payment from Nunavut for families with children under 18, paid with the Canada child benefit.",
+      "value": {
+        "text": "$58 a month for each child"
+      },
+      "whoQualifies": [
+        "You have a child under 18 and live in Nunavut.",
+        "It is reduced above $22,065 of adjusted family net income."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return every year. The Canada Revenue Agency pays it with your Canada child benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/nunavut.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/nunavut.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "Nunavut only",
+      "interactionNote": null,
+      "nations": [
+        "NU"
+      ],
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ]
+    },
+    {
+      "id": "ca-on-child-benefit",
+      "category": "cashPerChild",
+      "name": "Ontario child benefit",
+      "summary": "A tax-free payment from Ontario for families with children under 18, paid with the Canada child benefit.",
+      "value": {
+        "text": "Up to $146.66 a month for each child (July 2026 to June 2027)"
+      },
+      "whoQualifies": [
+        "You have a child under 18 and live in Ontario.",
+        "Part payments above $26,865 of adjusted family net income."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return every year. The Canada Revenue Agency pays it with your Canada child benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "Ontario only",
+      "interactionNote": null,
+      "nations": [
+        "ON"
+      ],
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2",
+        "b3"
+      ]
+    },
+    {
+      "id": "ca-pe-child-benefit",
+      "category": "cashPerChild",
+      "name": "Prince Edward Island child benefit",
+      "summary": "A tax-free payment from Prince Edward Island for families with children under 18, paid with the Canada child benefit.",
+      "value": {
+        "text": "$34.16 a month for each child under $45,000, or $24.16 up to $80,000 (July 2026 to June 2027)"
+      },
+      "whoQualifies": [
+        "You have a child under 18 and live in Prince Edward Island.",
+        "Nothing is paid above $80,000 of adjusted family net income."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return every year. The Canada Revenue Agency pays it with your Canada child benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-prince-edward-island.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-prince-edward-island.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "Prince Edward Island only",
+      "interactionNote": null,
+      "nations": [
+        "PE"
+      ],
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ]
+    },
+    {
+      "id": "ca-yt-child-benefit",
+      "category": "cashPerChild",
+      "name": "Yukon child benefit",
+      "summary": "A tax-free payment from Yukon for families with children under 18, paid with the Canada child benefit.",
+      "value": {
+        "text": "$80.50 a month for each child"
+      },
+      "whoQualifies": [
+        "You have a child under 18 and live in Yukon.",
+        "It is reduced above $35,000 of adjusted family net income."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return every year. The Canada Revenue Agency pays it with your Canada child benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/yukon.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/yukon.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "Yukon only",
+      "interactionNote": null,
+      "nations": [
+        "YT"
+      ],
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ]
+    },
+    {
+      "id": "ca-sk-low-income-tax-credit",
+      "category": "taxRelief",
+      "name": "Saskatchewan low-income tax credit",
+      "summary": "A tax-free amount for Saskatchewan residents with low and modest incomes, paid with the quarterly groceries benefit.",
+      "value": {
+        "text": "$460 per adult and $181 per child (two at most), up to $1,282 a year per family"
+      },
+      "whoQualifies": [
+        "You live in Saskatchewan.",
+        "It is reduced above $39,345 of adjusted family net income, with part payments up to $81,668."
+      ],
+      "rules": [],
+      "howToApply": [
+        "File your tax return every year."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceURL": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "lastChecked": "2026-11-28",
+      "regionNote": "Saskatchewan only",
+      "interactionNote": null,
+      "nations": [
+        "SK"
+      ],
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ]
+    }
+  ],
+  "nations": [
+    {
+      "id": "AB",
+      "title": "Alberta"
+    },
+    {
+      "id": "BC",
+      "title": "British Columbia"
+    },
+    {
+      "id": "MB",
+      "title": "Manitoba"
+    },
+    {
+      "id": "NB",
+      "title": "New Brunswick"
+    },
+    {
+      "id": "NL",
+      "title": "Newfoundland and Labrador"
+    },
+    {
+      "id": "NT",
+      "title": "Northwest Territories"
+    },
+    {
+      "id": "NS",
+      "title": "Nova Scotia"
+    },
+    {
+      "id": "NU",
+      "title": "Nunavut"
+    },
+    {
+      "id": "ON",
+      "title": "Ontario"
+    },
+    {
+      "id": "PE",
+      "title": "Prince Edward Island"
+    },
+    {
+      "id": "QC",
+      "title": "Quebec"
+    },
+    {
+      "id": "SK",
+      "title": "Saskatchewan"
+    },
+    {
+      "id": "YT",
+      "title": "Yukon"
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "ca-note-ccb",
+        "topEarner": [],
+        "bandIDs": [
+          "b2",
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "title": "Canada child benefit reduces gradually",
+        "text": "For July 2026 to June 2027 it is reduced above $38,237 of adjusted family net income, with a second step above $82,847. Many families above that still get some."
+      },
+      {
+        "id": "ca-note-dental",
+        "topEarner": [],
+        "bandIDs": [
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "title": "Dental care plan limit",
+        "text": "The Canadian Dental Care Plan needs adjusted family net income under $90,000."
+      }
+    ]
+  }
+}

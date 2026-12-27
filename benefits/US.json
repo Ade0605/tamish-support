@@ -1,0 +1,1013 @@
+{
+  "code": "US",
+  "name": "United States",
+  "currency": "USD",
+  "tabLabel": "Credits",
+  "incomeBands": [
+    { "id": "b1", "label": "Under $25,000", "minMinor": 0, "maxMinor": 2500000 },
+    { "id": "b2", "label": "$25,000 to $49,999", "minMinor": 2500000, "maxMinor": 5000000 },
+    { "id": "b3", "label": "$50,000 to $74,999", "minMinor": 5000000, "maxMinor": 7500000 },
+    { "id": "b4", "label": "$75,000 to $99,999", "minMinor": 7500000, "maxMinor": 10000000 },
+    { "id": "b5", "label": "$100,000 to $149,999", "minMinor": 10000000, "maxMinor": 15000000 },
+    { "id": "b6", "label": "$150,000 to $199,999", "minMinor": 15000000, "maxMinor": 20000000 },
+    { "id": "b7", "label": "$200,000 or more", "minMinor": 20000000, "maxMinor": null }
+  ],
+  "regionNote": "These are federal programmes. States and territories run Medicaid and CHIP, SNAP, WIC, TANF and child care help, so rules, amounts and names differ by state. Many states also have their own tax credits and paid family leave. Check your state.",
+  "portalURL": "https://www.usa.gov/benefits",
+  "verifiedOn": "2026-12-21",
+  "schemes": [
+    {
+      "id": "us-child-tax-credit",
+      "category": "cashPerChild",
+      "name": "Child Tax Credit",
+      "summary": "A federal tax credit for each qualifying child under 17. It is worth up to $2,200 per child for tax year 2026 and $2,300 for 2027. Part of it can be paid even if you owe little or no tax.",
+      "value": {
+        "text": "Tax year 2026: up to $2,200 for each qualifying child, of which up to $1,700 can be paid back as a refund. Tax year 2027 (returns filed in 2028): up to $2,300, of which up to $1,800 can be refunded."
+      },
+      "whoQualifies": [
+        "Your child must be under 17 at the end of the tax year, have lived with you for more than half the year, and be claimed as your dependent.",
+        "You (and your spouse if you file jointly) and each qualifying child need a Social Security number that is valid for work in the US, issued before the tax return due date.",
+        "The child must be a US citizen, US national or US resident alien, and must not provide more than half of their own support.",
+        "You get the full credit if your income is not more than $200,000 ($400,000 if you file jointly). Higher incomes may get a partial credit.",
+        "To get the refundable part (Additional Child Tax Credit) you must have earned income of at least $2,500.",
+        "If your child does not qualify, you may get the Credit for Other Dependents instead, worth up to $500 per dependent."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 203,
+          "label": "You have a child who is under 17 at the end of the tax year"
+        }
+      ],
+      "howToApply": [
+        "Enter your children on Form 1040 and attach Schedule 8812, Credits for Qualifying Children and Other Dependents.",
+        "Use the IRS Interactive Tax Assistant to check if you qualify.",
+        "You may be able to claim the credit even if you do not normally file a tax return."
+      ],
+      "documents": [
+        "Social Security numbers for you, your spouse and each child",
+        "Schedule 8812 (Credits for Qualifying Children and Other Dependents)"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+      "sourceURL": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": "If you claim the Earned Income Tax Credit or the Additional Child Tax Credit, the IRS cannot issue the refund before mid-February. This covers your whole refund.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "maybeBands": [
+        "b7"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "us-trump-accounts",
+      "category": "cashPerChild",
+      "name": "Trump Accounts",
+      "summary": "A new type of retirement account (IRA) for children under 18. US citizen children born 2025 to 2028 can also get a one-time $1,000 from the government if a parent asks for it on Form 4547.",
+      "value": {
+        "text": "A one-time $1,000 government contribution for eligible children born from Jan. 1, 2025 through Dec. 31, 2028"
+      },
+      "whoQualifies": [
+        "The child needs a valid Social Security number.",
+        "The child must not turn 18 before the end of the calendar year in which the account is set up.",
+        "For the $1,000 contribution the child must also be a US citizen and be born from Jan. 1, 2025 through Dec. 31, 2028.",
+        "A child does not need to qualify for the $1,000 to have a Trump Account.",
+        "Even if the Treasury opened the account automatically, you must elect the $1,000 contribution yourself."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 215,
+          "label": "You have a child who is under 18 (and has a Social Security number)"
+        }
+      ],
+      "howToApply": [
+        "Use the Trump Accounts app to verify your identity and your authority to manage the account.",
+        "To request the $1,000, submit Form 4547 and choose the $1,000 pilot programme option. You can do this in the app, on the Trump Accounts website or through your IRS Individual Account.",
+        "Even if an account was opened automatically, you must claim it before you can manage it. You do not need Form 4547 to claim an automatically opened account."
+      ],
+      "documents": [
+        "Your name and identifying information",
+        "Your child's legal name, Social Security number and date of birth (must match Social Security records)"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.irs.gov/trumpaccounts",
+      "sourceURL": "https://www.irs.gov/trumpaccounts",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "us-earned-income-tax-credit",
+      "category": "taxRelief",
+      "name": "Earned Income Tax Credit (EITC)",
+      "summary": "A federal tax credit for workers with low to moderate income. For tax year 2026 the most it pays is $4,427 with one child, $7,316 with two and $8,231 with three or more.",
+      "value": {
+        "text": "For tax year 2026, up to $664 with no children, $4,427 with one child, $7,316 with two and $8,231 with three or more"
+      },
+      "whoQualifies": [
+        "You must have earned income, and your investment income must be $12,200 or less for tax year 2026.",
+        "You, your spouse if you file jointly, and any child you claim need a valid Social Security number issued by the return due date.",
+        "You must be a US citizen or resident alien all year and not file Form 2555 (foreign earned income).",
+        "For tax year 2026 the top income limit (adjusted gross income) for single, head of household and similar filers is $51,593 with one child, $58,629 with two and $62,974 with three or more. For joint filers it is $58,863, $65,899 and $70,244.",
+        "You can claim a smaller credit with no child if you are at least 25 but under 65, lived in the US more than half the year and cannot be claimed as someone else's dependent.",
+        "From tax year 2026 you must also complete Schedule 3-A, Federal Public Benefit."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Claim it on your federal tax return. Use the IRS EITC Assistant to see if you qualify.",
+        "Free tax help from IRS-certified volunteers is available."
+      ],
+      "documents": [
+        "Social Security numbers for you, your spouse and each child",
+        "Records of your earned income"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+      "sourceURL": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": "By law the IRS must wait until mid-February to issue refunds for EITC claims. This applies to your whole refund.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "us-child-dependent-care-credit",
+      "category": "taxRelief",
+      "name": "Child and Dependent Care Credit",
+      "summary": "A federal tax credit for money you pay for the care of a child under 13 so you can work or look for work. From tax year 2026 the credit rate is 20% to 50% of costs.",
+      "value": {
+        "text": "From tax year 2026, 20% to 50% of up to $3,000 of care costs for one child or up to $6,000 for two or more"
+      },
+      "whoQualifies": [
+        "You (and your spouse if you file jointly) must have earned income.",
+        "You must have paid for care so you (and your spouse) could work or look for work.",
+        "The qualifying person is generally your dependent child who is under 13. A disabled spouse or dependent of any age who cannot care for themselves and lives with you for more than half the year can also qualify.",
+        "Your filing status must be single, head of household, qualifying surviving spouse or married filing jointly, unless an exception applies.",
+        "You must identify the care provider on your return. The provider cannot be your dependent, your spouse or certain close relatives.",
+        "The rate is 50% if your adjusted gross income is $15,000 or less. It goes down as income rises, and again above $75,000 ($150,000 if married filing jointly), but never below 20%.",
+        "The credit is non-refundable. It can lower your federal income tax but any amount above your tax is not refunded."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 155,
+          "label": "A child in your care is under 13"
+        },
+        {
+          "attribute": "work",
+          "comparison": "equals",
+          "text": "bothWorking",
+          "label": "You (and your spouse, if you file jointly) have earned income"
+        }
+      ],
+      "howToApply": [
+        "Claim it on your federal tax return using Form 2441.",
+        "See IRS Publication 503 for the full rules."
+      ],
+      "documents": [
+        "Details of your care provider (you must identify them on your return)",
+        "Records of what you paid for care"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.irs.gov/credits-deductions/individuals/child-and-dependent-care-credit-information",
+      "sourceURL": "https://www.irs.gov/credits-deductions/individuals/child-and-dependent-care-credit-information",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Dependent care benefits you exclude or deduct from income, such as through an employer plan, reduce the $3,000 or $6,000 expense limit.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "us-dependent-care-fsa",
+      "category": "taxRelief",
+      "name": "Dependent Care Flexible Spending Account (Dependent Care FSA)",
+      "summary": "If your employer offers it, you can put part of your pay aside before tax to pay for child care while you work. For 2026 up to $7,500 can be left out of your income.",
+      "value": {
+        "text": "Up to $7,500 of pay excluded from income in 2026 ($3,750 if married filing separately)"
+      },
+      "whoQualifies": [
+        "Your employer must offer a dependent care benefit plan. Not every employer does.",
+        "The money can only be used to pay for dependent care, such as child care while you work.",
+        "Money you put in is not subject to payroll taxes, so you take home more pay.",
+        "An employee can generally exclude from income up to $7,500 for 2026, or $3,750 if married filing separately."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your employer's human resources team if a Dependent Care FSA is offered.",
+        "If it is, choose how much to put aside from each paycheck."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://childcare.gov/consumer-education/get-help-paying-for-child-care/child-care-financial-assistance-options",
+      "sourceURL": "https://www.irs.gov/publications/p15b",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Amounts you exclude through an employer plan reduce the expenses you can use for the Child and Dependent Care Credit.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "us-adoption-credit",
+      "category": "taxRelief",
+      "name": "Adoption Credit",
+      "summary": "A federal tax credit for the cost of adopting a child. For tax year 2026, qualified expenses are limited to $17,670 per child, and up to $5,120 of the credit is refundable.",
+      "value": {
+        "text": "For tax year 2026, qualified expenses up to $17,670 per child, with up to $5,120 refundable. For tax year 2027, up to $18,250, with up to $5,280 refundable"
+      },
+      "whoQualifies": [
+        "You have qualified adoption expenses for an eligible child. Special needs adoptions are an exception, and you may get the credit even without expenses.",
+        "The child is under 18, or physically or mentally unable to care for themselves.",
+        "For tax year 2026 you get the full credit if your modified adjusted gross income is $265,080 or less. It is reduced from $265,081 to $305,079 and not available at $305,080 or more.",
+        "If you are married, you generally must file jointly.",
+        "You cannot claim the credit for adopting your spouse's child, for a surrogacy arrangement, or for costs paid or reimbursed by a government programme or your employer.",
+        "You can carry forward the non-refundable part of the credit for up to 5 years."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Use the IRS Interactive Tax Assistant to see if you qualify.",
+        "Claim it with Form 8839 on your tax return. If you claim the refundable part, also complete Schedule 3-A (Form 1040), Federal Public Benefit.",
+        "Domestic adoptions still in progress are claimed the year after you pay. Foreign and special needs adoptions are claimed the year the adoption becomes final."
+      ],
+      "documents": [
+        "Records of adoption fees, attorney fees, court costs and travel",
+        "For a special needs adoption, a letter or agreement from the state or tribal government confirming the determination"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.irs.gov/taxtopics/tc607",
+      "sourceURL": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": "You can claim both the credit and the income exclusion for employer adoption benefits, but not for the same expenses.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "maybeBands": [
+        "b7"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "us-child-care-financial-assistance",
+      "category": "childcare",
+      "name": "Child care financial assistance (vouchers and subsidies)",
+      "summary": "States and territories get federal money to help families with low income pay for child care so parents can work or go to school. Eligibility and amounts are different in each state.",
+      "value": null,
+      "whoQualifies": [
+        "Help is for families with low income who need child care so they can work or attend school.",
+        "Eligibility requirements are different in each state or territory.",
+        "Many Tribes also get federal child care grants to help Tribal families."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Go to childcare.gov, select your state or territory, and open its Financial Assistance for Families page.",
+        "Contact your state or local child care assistance programme to apply."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://childcare.gov/consumer-education/get-help-paying-for-child-care/child-care-financial-assistance-options",
+      "sourceURL": "https://childcare.gov/consumer-education/get-help-paying-for-child-care/child-care-financial-assistance-options",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Run by each state or territory",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "us-head-start",
+      "category": "childcare",
+      "name": "Head Start and Early Head Start",
+      "summary": "Free learning and development services for children from birth to age 5 in families with low income. Some Early Head Start programmes also serve pregnant women.",
+      "value": {
+        "text": "Free learning, health and family support services for eligible children"
+      },
+      "whoQualifies": [
+        "Children from birth to age 5 whose family income is at or below the federal poverty guidelines.",
+        "Children in foster care, children who are homeless, and children in families getting public assistance (TANF, SSI or SNAP) qualify whatever the family income.",
+        "Early Head Start is for babies and toddlers under 3 and for pregnant women. Head Start Preschool is for children who are at least 3, or turn 3 by the local school cut-off date, and who are not yet old enough for school.",
+        "Programmes may enrol some children who need the service even if the family meets none of the rules (up to 10% of places), and up to another 35% of places from families under 130% of the poverty line if certain conditions are met.",
+        "Tribal programmes can enrol children and pregnant women in their service area whatever the income."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Talk to your local Head Start programme. They help you find out if your child qualifies and give you the forms.",
+        "Use the Head Start Center Locator, or call 1-866-763-6481 (toll-free).",
+        "If there is no space, ask to be put on the waiting list."
+      ],
+      "documents": [
+        "Proof of income, such as tax forms or pay stubs",
+        "A way to show your child's age (programmes cannot make this a barrier)"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 36,
+          "daysBefore": 90,
+          "title": "Head Start Preschool age",
+          "message": "Your child is nearly 3. Head Start Preschool takes children who are at least 3, or turn 3 by the local school cut-off date."
+        }
+      ],
+      "officialURL": "https://www.headstart.gov/how-apply",
+      "sourceURL": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XIII/subchapter-B/part-1302/subpart-A/section-1302.12",
+      "lastChecked": "2026-12-14",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "us-fmla",
+      "category": "parentalLeave",
+      "name": "Family and Medical Leave Act (FMLA)",
+      "summary": "Eligible workers can take up to 12 weeks of unpaid, job-protected leave in a year, including to bond with a new child. Your employer must keep your group health cover going.",
+      "value": {
+        "text": "Up to 12 workweeks of unpaid, job-protected leave in a 12-month period"
+      },
+      "whoQualifies": [
+        "You must have worked for a covered employer for at least 12 months.",
+        "You must have at least 1,250 hours of service in the 12 months before your leave starts.",
+        "You must work at a location where your employer has at least 50 employees within 75 miles.",
+        "Covered employers are private employers with 50 or more employees for 20 or more workweeks in the current or previous calendar year. Public agencies and schools are covered whatever their size.",
+        "Reasons include the birth of a child and bonding within one year of birth, adoption or foster placement, caring for a spouse, child or parent with a serious health condition, and your own serious health condition.",
+        "Leave in short pieces or on a reduced schedule to bond with a new child is allowed only if your employer agrees."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your employer's human resources team how to request FMLA leave.",
+        "Check with your state labor department. State laws may give extra leave or protection."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.dol.gov/agencies/whd/fmla",
+      "sourceURL": "https://www.dol.gov/agencies/whd/fmla",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "FMLA leave is unpaid. Some states have paid family leave programmes that can pay you during leave.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "us-state-paid-family-leave",
+      "category": "parentalLeave",
+      "name": "State paid family and medical leave programmes",
+      "summary": "No federal law guarantees paid family and medical leave for private-sector workers. Thirteen states and the District of Columbia have their own paid leave programmes, so check your state.",
+      "value": null,
+      "whoQualifies": [
+        "There is currently no federal law providing or guaranteeing paid family and medical leave.",
+        "Thirteen states and the District of Columbia have laws that create paid family and medical leave programmes for eligible workers.",
+        "Who qualifies, how long you can take and how much is paid depend on your state's law."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Search your state labor or workforce agency's website for its paid family leave programme.",
+        "Ask your employer if the state programme applies to you."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.dol.gov/agencies/wb/featured-paid-leave",
+      "sourceURL": "https://www.dol.gov/agencies/wb/featured-paid-leave",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Only in states that have a programme",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "us-wic",
+      "category": "healthFood",
+      "name": "WIC (Special Supplemental Nutrition Program for Women, Infants, and Children)",
+      "summary": "Healthy food, nutrition advice and breastfeeding support for pregnant, postpartum and breastfeeding women, infants and children up to age 5 who meet income and health-check rules.",
+      "value": {
+        "text": "Healthy foods each month, nutrition education and breastfeeding support"
+      },
+      "whoQualifies": [
+        "Women who are pregnant, postpartum (up to 6 months after a pregnancy ends) or breastfeeding (up to the baby's first birthday), infants, and children up to their fifth birthday.",
+        "You must live in the state where you apply.",
+        "A free health check by WIC staff finds out if you are at nutritional risk.",
+        "Gross income must be at or below 185% of the federal poverty guidelines. From July 1, 2026 to June 30, 2027 that is $61,050 a year for a household of 4. Some states set lower limits.",
+        "If you or your children get Medicaid, SNAP or TANF, you may already be income eligible."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Use the WIC Eligibility Tool on the USDA site to see if you may be eligible and find a local WIC office.",
+        "Apply through a WIC agency in your area. Some offer online applications."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.fns.usda.gov/wic/applicant-participant/eligibility",
+      "sourceURL": "https://www.fns.usda.gov/wic/frequently-asked-questions",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Run by state and Tribal agencies",
+      "interactionNote": "Being on Medicaid, SNAP or TANF can make you automatically meet the WIC income rule.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "us-snap",
+      "category": "healthFood",
+      "name": "Supplemental Nutrition Assistance Program (SNAP)",
+      "summary": "Monthly money on an EBT card to buy groceries for households with limited income and resources. You apply in the state where you live.",
+      "value": {
+        "text": "Up to $1,023 a month for a household of 4 in the 48 contiguous states and DC (October 2026 to September 2027)"
+      },
+      "whoQualifies": [
+        "Most households must meet both a gross and a net monthly income limit. For a household of 4 (October 2026 to September 2027) gross income must be $3,575 or less (130% of poverty) and net income $2,750 or less (100% of poverty).",
+        "Households with an elderly or disabled member only have to meet the net income limit.",
+        "Countable resources are limited to $3,000, or $4,750 if someone is 60 or older or disabled. Many states use broader rules that allow more.",
+        "Some adults must meet work rules. Children are not subject to them. These rules have changed recently, so check with your state.",
+        "Only US citizens and nationals, lawful permanent residents, Cuban and Haitian entrants and people from Compact of Free Association countries can get SNAP. Lawful permanent residents generally wait 5 years unless an exception applies, such as being under 18 or disabled.",
+        "USDA says it is updating this page for changes to work requirements and non-citizen rules."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Contact your state SNAP agency. Each state has its own application form and process.",
+        "Complete an eligibility interview, usually by phone or in person, and give proof of the information you provided.",
+        "Most households are told within 30 days. Some can get benefits within 7 days."
+      ],
+      "documents": [
+        "Proof of the information on your application (income, household, expenses)"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.fns.usda.gov/snap/recipient/eligibility",
+      "sourceURL": "https://www.fns.usda.gov/snap/recipient/eligibility",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Apply to your state agency. Alaska, Hawaii and some territories have higher limits.",
+      "interactionNote": "If you get SNAP, all your school-age children automatically qualify for free school meals.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "us-medicaid-chip",
+      "category": "healthFood",
+      "name": "Medicaid and the Children's Health Insurance Program (CHIP)",
+      "summary": "Free or low-cost health cover for children, pregnant women and others with limited income. Each state sets its own income levels. You can apply at any time of year.",
+      "value": {
+        "text": "Free or low-cost health cover. CHIP costs are capped at 5% of family income a year."
+      },
+      "whoQualifies": [
+        "Medicaid covers low-income families, children and pregnant women in every state. CHIP covers children and pregnant women in families that earn too much for Medicaid.",
+        "Income levels and rules differ from state to state.",
+        "Only people with certain immigration statuses can get full Medicaid or CHIP: Lawful Permanent Residents, Cuban or Haitian entrants and Compact of Free Association migrants. Depending on the state, lawfully residing children and pregnant women may also qualify.",
+        "CHIP covers check-ups, immunizations, doctor visits, prescriptions, dental and vision care, hospital care and more. Routine well-child doctor and dental visits are free.",
+        "Even if you do not think you will qualify, healthcare.gov says to apply, especially if you have children or are pregnant."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Fill in an application through the Marketplace at healthcare.gov. If anyone in your household may qualify, your details are sent to your state.",
+        "Or apply directly through your state Medicaid agency.",
+        "For CHIP you can also call 1-800-318-2596."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+      "sourceURL": "https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Run by each state",
+      "interactionNote": "If your children are eligible for CHIP they cannot get savings on a Marketplace plan. In most states a child who gets SSI can also get Medicaid.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "us-school-meals",
+      "category": "healthFood",
+      "name": "National School Lunch Program and School Breakfast Program (free and reduced-price meals)",
+      "summary": "Free or reduced-price school meals for children in households under income limits. Children in households getting SNAP or TANF automatically qualify. You apply through your child's school or district.",
+      "value": {
+        "text": "Free or reduced-price school lunch and breakfast"
+      },
+      "whoQualifies": [
+        "For July 1, 2026 to June 30, 2027, free meals are for household income at or below 130% of the federal poverty guidelines.",
+        "Reduced-price meals are for household income at or below 185% of the federal poverty guidelines.",
+        "If you get SNAP benefits, all your children who attend school automatically qualify for free meals. Taking part in TANF can also give automatic eligibility.",
+        "Local school or district officials review each application."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Schools send applications home at the start of each school year. You can apply or ask for an application at any time during the year.",
+        "Ask your child's school or district where to get and submit the application."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.fns.usda.gov/cn/applying-free-and-reduced-price-school-meals",
+      "sourceURL": "https://www.federalregister.gov/documents/2026/04/09/2026-06842/child-nutrition-programs-income-eligibility-guidelines",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "SNAP and TANF can make your children automatically eligible for free school meals.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "us-tanf",
+      "category": "housingHardship",
+      "name": "Temporary Assistance for Needy Families (TANF)",
+      "summary": "A federally funded, state-run programme that helps families with children pay for food, housing, home energy and child care. Each state or tribe runs its own programme with its own name and rules.",
+      "value": null,
+      "whoQualifies": [
+        "TANF is for families with children who are experiencing financial hardship.",
+        "Every state or tribal territory has its own requirements for who can get TANF.",
+        "You must be a resident of the state where you apply.",
+        "Many states also offer job training and help with tuition for work-related education."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Find your local TANF office on USAGov.",
+        "Apply in the state where you live. Benefits are paid on a debit card or by direct deposit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.usa.gov/welfare-benefits",
+      "sourceURL": "https://www.usa.gov/welfare-benefits",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Run by each state or tribe, often under a different name",
+      "interactionNote": "TANF can make you automatically meet the income rules for WIC and free school meals.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "us-ssi-children",
+      "category": "housingHardship",
+      "name": "Supplemental Security Income (SSI) for children",
+      "summary": "Monthly payments for a child under 18 with a serious, long-lasting disability or blindness in a household with limited income and resources. Part of the parents' income and resources is counted.",
+      "value": {
+        "text": "Up to $994 a month in 2026 (the federal rate for an individual). Some states add more. The federal rate is $1,029 for 2027 (a 3.6% rise)."
+      },
+      "whoQualifies": [
+        "The child is under 18 and is not married or the head of a household.",
+        "The child has a physical or mental impairment that causes marked and severe functional limitations and has lasted, or is expected to last, at least 12 months or result in death. Blind children have their own rule.",
+        "If the child lives with parents who do not get SSI, part of the parents' income and resources is counted as if it were the child's. This stops at age 18.",
+        "The household must have limited income and resources."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Fill in the Child Disability Report online at ssa.gov, then call Social Security on 1-800-772-1213 (TTY 1-800-325-0778) to make an appointment to apply.",
+        "Apply as soon as possible. SSI is generally not paid for months before you apply."
+      ],
+      "documents": [
+        "Information and documents about the household's income and resources, as Social Security asks",
+        "Information about the child's condition and doctors"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.ssa.gov/ssi/text-child-ussi.htm",
+      "sourceURL": "https://www.ssa.gov/ssi/text-child-ussi.htm",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": "In most states a child who gets SSI can also get Medicaid.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "us-housing-choice-voucher",
+      "category": "housingHardship",
+      "name": "Housing Choice Voucher Program (Section 8)",
+      "summary": "Helps families with low income pay rent for a home in the private market. A local Public Housing Agency pays part of the rent straight to the landlord. Waiting lists can be long.",
+      "value": {
+        "text": "Your share of rent is usually 30% of adjusted monthly income, and can be up to 40%"
+      },
+      "whoQualifies": [
+        "Your annual income and family size decide eligibility. Generally families must be extremely low-income or very low-income for their area.",
+        "You must be a US citizen or an eligible non-citizen as HUD defines it.",
+        "The head of household must have a valid Social Security number.",
+        "Some crimes can make an applicant ineligible.",
+        "Because of high demand and long waiting lists, you may need to apply to more than one Public Housing Agency waiting list."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply through your local Public Housing Agency. Use HUD's Public Housing Agency Directory to find yours.",
+        "If you are eligible you are usually put on a waiting list. When your name reaches the top, the agency checks your eligibility and income."
+      ],
+      "documents": [
+        "Income paperwork such as pay stubs, and bank information",
+        "Paperwork for other public assistance (SSI, SNAP and so on)",
+        "Proof of citizenship and Social Security cards"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+      "sourceURL": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Run by about 2,000 local Public Housing Agencies",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "us-state-earned-income-credit",
+      "category": "taxRelief",
+      "name": "State Earned Income Tax Credit",
+      "summary": "Many states add their own credit for people who work and earn a low or moderate income, on top of the federal one.",
+      "value": {
+        "text": "Differs by state"
+      },
+      "whoQualifies": [
+        "You live in a state with its own credit.",
+        "Each state sets its own rules, amounts and names."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Check your state's tax department, and claim it on your state tax return."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit",
+      "sourceURL": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit",
+      "lastChecked": "2026-11-28",
+      "regionNote": "Only states with their own credit. New York City also has one.",
+      "interactionNote": null,
+      "nations": [
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "DC",
+        "HI",
+        "IL",
+        "IN",
+        "IA",
+        "KS",
+        "LA",
+        "ME",
+        "MD",
+        "MA",
+        "MI",
+        "MN",
+        "MO",
+        "MT",
+        "NE",
+        "NJ",
+        "NM",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "UT",
+        "VT",
+        "VA",
+        "WA",
+        "WI"
+      ],
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ]
+    }
+  ],
+  "nations": [
+    {
+      "id": "AL",
+      "title": "Alabama"
+    },
+    {
+      "id": "AK",
+      "title": "Alaska"
+    },
+    {
+      "id": "AZ",
+      "title": "Arizona"
+    },
+    {
+      "id": "AR",
+      "title": "Arkansas"
+    },
+    {
+      "id": "CA",
+      "title": "California"
+    },
+    {
+      "id": "CO",
+      "title": "Colorado"
+    },
+    {
+      "id": "CT",
+      "title": "Connecticut"
+    },
+    {
+      "id": "DE",
+      "title": "Delaware"
+    },
+    {
+      "id": "DC",
+      "title": "District of Columbia"
+    },
+    {
+      "id": "FL",
+      "title": "Florida"
+    },
+    {
+      "id": "GA",
+      "title": "Georgia"
+    },
+    {
+      "id": "HI",
+      "title": "Hawaii"
+    },
+    {
+      "id": "ID",
+      "title": "Idaho"
+    },
+    {
+      "id": "IL",
+      "title": "Illinois"
+    },
+    {
+      "id": "IN",
+      "title": "Indiana"
+    },
+    {
+      "id": "IA",
+      "title": "Iowa"
+    },
+    {
+      "id": "KS",
+      "title": "Kansas"
+    },
+    {
+      "id": "KY",
+      "title": "Kentucky"
+    },
+    {
+      "id": "LA",
+      "title": "Louisiana"
+    },
+    {
+      "id": "ME",
+      "title": "Maine"
+    },
+    {
+      "id": "MD",
+      "title": "Maryland"
+    },
+    {
+      "id": "MA",
+      "title": "Massachusetts"
+    },
+    {
+      "id": "MI",
+      "title": "Michigan"
+    },
+    {
+      "id": "MN",
+      "title": "Minnesota"
+    },
+    {
+      "id": "MS",
+      "title": "Mississippi"
+    },
+    {
+      "id": "MO",
+      "title": "Missouri"
+    },
+    {
+      "id": "MT",
+      "title": "Montana"
+    },
+    {
+      "id": "NE",
+      "title": "Nebraska"
+    },
+    {
+      "id": "NV",
+      "title": "Nevada"
+    },
+    {
+      "id": "NH",
+      "title": "New Hampshire"
+    },
+    {
+      "id": "NJ",
+      "title": "New Jersey"
+    },
+    {
+      "id": "NM",
+      "title": "New Mexico"
+    },
+    {
+      "id": "NY",
+      "title": "New York"
+    },
+    {
+      "id": "NC",
+      "title": "North Carolina"
+    },
+    {
+      "id": "ND",
+      "title": "North Dakota"
+    },
+    {
+      "id": "OH",
+      "title": "Ohio"
+    },
+    {
+      "id": "OK",
+      "title": "Oklahoma"
+    },
+    {
+      "id": "OR",
+      "title": "Oregon"
+    },
+    {
+      "id": "PA",
+      "title": "Pennsylvania"
+    },
+    {
+      "id": "RI",
+      "title": "Rhode Island"
+    },
+    {
+      "id": "SC",
+      "title": "South Carolina"
+    },
+    {
+      "id": "SD",
+      "title": "South Dakota"
+    },
+    {
+      "id": "TN",
+      "title": "Tennessee"
+    },
+    {
+      "id": "TX",
+      "title": "Texas"
+    },
+    {
+      "id": "UT",
+      "title": "Utah"
+    },
+    {
+      "id": "VT",
+      "title": "Vermont"
+    },
+    {
+      "id": "VA",
+      "title": "Virginia"
+    },
+    {
+      "id": "WA",
+      "title": "Washington"
+    },
+    {
+      "id": "WV",
+      "title": "West Virginia"
+    },
+    {
+      "id": "WI",
+      "title": "Wisconsin"
+    },
+    {
+      "id": "WY",
+      "title": "Wyoming"
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "us-note-eitc",
+        "topEarner": [],
+        "bandIDs": [
+          "b3",
+          "b4"
+        ],
+        "title": "Earned Income Tax Credit limit",
+        "text": "For tax year 2026 the federal credit ends at $62,974 of income for a single filer with three or more children ($70,244 married filing jointly), and lower with fewer children."
+      },
+      {
+        "id": "us-note-adoption",
+        "topEarner": [],
+        "bandIDs": [
+          "b7"
+        ],
+        "title": "Adoption credit",
+        "text": "For 2026 the adoption credit is reduced when modified adjusted gross income is over $265,080 and ends at $305,080."
+      },
+      {
+        "id": "us-note-ctc",
+        "topEarner": [],
+        "bandIDs": [
+          "b7"
+        ],
+        "title": "Child Tax Credit reduces",
+        "text": "The Child Tax Credit starts to reduce above $200,000 of income, or $400,000 married filing jointly."
+      }
+    ]
+  }
+}

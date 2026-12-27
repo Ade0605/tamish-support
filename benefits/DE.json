@@ -1,0 +1,642 @@
+{
+  "code": "DE",
+  "name": "Germany",
+  "currency": "EUR",
+  "tabLabel": "Family benefits",
+  "incomeBands": [
+    { "id": "b1", "label": "Under €7,200 a year", "minMinor": 0, "maxMinor": 720000 },
+    { "id": "b2", "label": "€7,200 to €10,800", "minMinor": 720000, "maxMinor": 1080000 },
+    { "id": "b3", "label": "€10,800 to €24,000", "minMinor": 1080000, "maxMinor": 2400000 },
+    { "id": "b4", "label": "€24,000 to €40,000", "minMinor": 2400000, "maxMinor": 4000000 },
+    { "id": "b5", "label": "€40,000 to €60,000", "minMinor": 4000000, "maxMinor": 6000000 },
+    { "id": "b6", "label": "€60,000 to €100,000", "minMinor": 6000000, "maxMinor": 10000000 },
+    { "id": "b7", "label": "€100,000 or more", "minMinor": 10000000, "maxMinor": null }
+  ],
+  "regionNote": "Elterngeld offices and forms differ by federal state, and Wohngeld and Kita places are handled by your local authority.",
+  "portalURL": "https://familienportal.de/familienportal",
+  "verifiedOn": "2026-11-28",
+  "schemes": [
+    {
+      "id": "de-kindergeld",
+      "category": "cashPerChild",
+      "name": "Kindergeld",
+      "summary": "Kindergeld is a monthly child payment of €259 for each child, paid by the Familienkasse. It is paid up to age 18, and in some situations up to 21 or 25.",
+      "value": {
+        "text": "€259 a month for each child",
+        "annualMinorUnitsLow": 310800,
+        "annualMinorUnitsHigh": 310800
+      },
+      "whoQualifies": [
+        "Your child is under 18, or under 21 if registered as unemployed and looking for work, or under 25 if in school, university, training or a recognised voluntary service.",
+        "The child lives and is registered in Germany, another EU country, Iceland, Liechtenstein, Norway or Switzerland. The child's nationality does not matter.",
+        "German citizens living in Germany, foreign nationals living in Germany under certain conditions, and German citizens living abroad can qualify.",
+        "Your own, adopted and stepchildren count, as do grandchildren living with you and some foster children.",
+        "You cannot get Kindergeld if the child gets a comparable benefit from an international body or from abroad."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 299,
+          "label": "You have a child under 25 (a child aged 18 or over must meet extra conditions, such as being in education)"
+        }
+      ],
+      "howToApply": [
+        "Fill in the Familienkasse application online, then print and sign it. You can also use the paper form.",
+        "For a newborn you can apply fully online if you have an ELSTER certificate.",
+        "Send the application to the Familienkasse of your local Agentur für Arbeit.",
+        "If you were entitled but never received Kindergeld, it can be paid back for up to 6 months. Say so in the application."
+      ],
+      "documents": [
+        "Your tax identification number and your child's tax identification number",
+        "A signed Berechtigten-Bestimmung from the other parent, if you use one",
+        "Any extra papers the Familienkasse asks for in its questionnaire"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 1,
+          "daysBefore": 0,
+          "title": "Kindergeld",
+          "message": "If you have not applied for Kindergeld yet, it can be paid back for at most 6 months."
+        }
+      ],
+      "officialURL": "https://www.familienportal.de/familienportal/familienleistungen/kindergeld",
+      "sourceURL": "https://www.familienportal.de/familienportal/familienleistungen/kindergeld/faq",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You cannot use Kindergeld and the tax allowance (Kinderfreibetrag) for the same child at once. The tax office checks in your tax assessment which one is better for you.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "de-kinderzuschlag",
+      "category": "cashPerChild",
+      "name": "Kinderzuschlag",
+      "summary": "Kinderzuschlag is a monthly top-up of up to €297 per child for parents who earn, but not enough to cover the whole family's needs. The Familienkasse pays it together with Kindergeld.",
+      "value": {
+        "text": "Up to €297 a month for each child (this includes the €25 Sofortzuschlag). The figure has applied since 1 January 2025."
+      },
+      "whoQualifies": [
+        "Your child lives in your household, is under 25, and is not married or in a registered partnership.",
+        "You receive Kindergeld for the child.",
+        "Your gross monthly income reaches the minimum income limit: €900 for couples, €600 for single parents.",
+        "Kinderzuschlag, Kindergeld and any Wohngeld together cover your family's needs, but your income is not so high that the Kinderzuschlag drops to zero.",
+        "The child's own income, such as Unterhalt, Unterhaltsvorschuss or an orphan's pension, is counted at 45 percent.",
+        "People entitled to Sozialhilfe are not eligible. Special rules apply to people who can get BAföG and to pensioners."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 299,
+          "label": "You have a child under 25 living with you"
+        }
+      ],
+      "howToApply": [
+        "You can check first with the KiZ-Lotse online tool. It shows whether a claim is possible, but it does not work out the amount.",
+        "Apply online or in writing to your Familienkasse (Bundesagentur für Arbeit).",
+        "You receive a decision notice (Bescheid). If you are missing papers, you can apply anyway and send them later, online or by post."
+      ],
+      "documents": [
+        "Proof of income",
+        "Proof of housing costs, such as a rental contract (owners: interest and utility cost statements)",
+        "Proof of assets",
+        "Your Elterngeld notice, if you have one",
+        "Your BAföG notice, if you have one"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.familienportal.de/familienportal/familienleistungen/kinderzuschlag",
+      "sourceURL": "https://www.familienportal.de/familienportal/familienleistungen/kinderzuschlag",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Kinderzuschlag is paid together with Kindergeld. Children in a household that gets Kinderzuschlag can also get Bildung und Teilhabe.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b3",
+        "b4"
+      ],
+      "maybeBands": [
+        "b1",
+        "b2",
+        "b5"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "de-unterhaltsvorschuss",
+      "category": "cashPerChild",
+      "name": "Unterhaltsvorschuss",
+      "summary": "Unterhaltsvorschuss is a child maintenance advance for children who live with one parent when the other parent pays little or nothing. It is paid up to age 18 and has no other time limit.",
+      "value": {
+        "text": "Up to €227 a month (age 0 to 5), €299 (age 6 to 11) or €394 (age 12 to 17), as published for 1 January 2025",
+        "annualMinorUnitsLow": 272400,
+        "annualMinorUnitsHigh": 472800
+      },
+      "whoQualifies": [
+        "You and your child live together in Germany.",
+        "You raise your child alone.",
+        "The other parent pays no maintenance, or pays irregularly or less than the advance.",
+        "For children aged 12 to 17 there are extra conditions: the child must not depend on Bürgergeld, or, if you get Bürgergeld, you must earn at least €600 gross a month yourself.",
+        "Payment ends at the latest when the child turns 18. There is no other time limit.",
+        "The payment is lower if the other parent pays maintenance or the child gets a Halbwaisenrente. A child's own income counts at half once the child has left general school."
+      ],
+      "rules": [
+        {
+          "attribute": "singleParent",
+          "comparison": "isTrue",
+          "number": null,
+          "upper": null,
+          "text": null,
+          "label": "You raise your child alone"
+        },
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 215,
+          "label": "You have a child under 18"
+        }
+      ],
+      "howToApply": [
+        "Apply in writing or electronically at the Unterhaltsvorschussstelle, usually at the Jugendamt where you live.",
+        "Use the official application form from your city, municipality or district. Some offices offer an online application."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://familienportal.de/familienportal/familienleistungen/unterhaltsvorschuss",
+      "sourceURL": "https://familienportal.de/familienportal/familienleistungen/unterhaltsvorschuss/wieviel-unterhaltsvorschuss-kann-ich-fuer-mein-kind-bekommen--125264",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": true
+    },
+    {
+      "id": "de-elterngeld",
+      "category": "parentalLeave",
+      "name": "Elterngeld and ElterngeldPlus",
+      "summary": "Elterngeld replaces part of your income after a birth. Basiselterngeld is €300 to €1,800 a month for up to 14 months shared between parents. ElterngeldPlus pays €150 to €900 and runs twice as long.",
+      "value": {
+        "text": "Basiselterngeld €300 to €1,800 a month. ElterngeldPlus and Partnerschaftsbonus €150 to €900 a month."
+      },
+      "whoQualifies": [
+        "You care for and raise the child yourself, share a household with the child and live in Germany.",
+        "You are not employed, or you work at most 32 hours a week.",
+        "For births from 1 April 2025 there is no Elterngeld if your taxable income in the year before the birth is above €175,000 (for couples, both incomes are added together).",
+        "Foster parents cannot get Elterngeld. Foreign parents must meet extra requirements.",
+        "Basiselterngeld is 65% of the drop in your net income. Net income before the birth counts up to €2,770. Lower earners get a higher share, up to 100% under €1,000.",
+        "Basiselterngeld lasts 14 months shared between parents (at most 12 for one parent), and only in the child's first 14 months of life. ElterngeldPlus lasts twice as long.",
+        "Partnerschaftsbonus: 2 to 4 extra months of ElterngeldPlus if both parents work 24 to 32 hours a week at the same time."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply after the birth at the Elterngeldstelle responsible for your child's home. You can go in person or apply online. Many states use ElterngeldDigital.",
+        "Use the application form of your federal state.",
+        "Elterngeld is paid back for at most 3 life months, so apply early."
+      ],
+      "documents": [
+        "The child's birth certificate",
+        "Employees: pay slips from the 12 months before the relevant date",
+        "Self-employed: your last tax assessment",
+        "Other papers depending on your situation, such as employer certificates on working hours"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 2,
+          "daysBefore": 14,
+          "title": "Elterngeld: apply soon",
+          "message": "Elterngeld is paid back for at most 3 life months. Apply before the end of your child's third month to keep every month."
+        }
+      ],
+      "officialURL": "https://www.familienportal.de/familienportal/familienleistungen/elterngeld",
+      "sourceURL": "https://www.familienportal.de/familienportal/familienleistungen/elterngeld/faq",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Each federal state has its own Elterngeldstelle and application form.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "maybeBands": [
+        "b7"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "de-elternzeit",
+      "category": "parentalLeave",
+      "name": "Elternzeit",
+      "summary": "Elternzeit is unpaid parental leave from work. Each parent can take up to 3 years per child and generally cannot be dismissed during it. You tell your employer in writing; there is no application form.",
+      "value": null,
+      "whoQualifies": [
+        "Up to 3 years per child, from birth until the day before the child's 8th birthday. Only 24 of those months can fall between the 3rd and 8th birthday.",
+        "You are an employee, live with the child in the same household and care for the child yourself.",
+        "Self-employed people, students and unemployed people are not eligible. Anyone not in an employment relationship has no right to Elternzeit.",
+        "You can work up to 32 hours a week during Elternzeit (30 hours for children born before 1 September 2021).",
+        "Your employer can dismiss you during Elternzeit only in exceptional cases."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 95,
+          "label": "You have a child under 8"
+        }
+      ],
+      "howToApply": [
+        "Tell your employer in text form (a letter without a signature or an email is enough) at least 7 weeks ahead for leave before the 3rd birthday, or at least 13 weeks ahead for leave between the 3rd and 8th birthday.",
+        "No official application form is needed."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.familienportal.de/familienportal/familienleistungen/elternzeit",
+      "sourceURL": "https://www.familienportal.de/familienportal/familienleistungen/elternzeit/faq",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "de-mutterschutz",
+      "category": "parentalLeave",
+      "name": "Mutterschutz",
+      "summary": "Mutterschutz is the legal protection period around a birth. It normally runs from 6 weeks before the due date to 8 weeks after the birth. After a premature or multiple birth it is 12 weeks after.",
+      "value": null,
+      "whoQualifies": [
+        "Employees who are pregnant or breastfeeding. With some exceptions, schoolgirls and students are covered too.",
+        "Normally it starts 6 weeks before the due date and ends 8 weeks after the birth, 14 weeks in total.",
+        "It ends 12 weeks after the birth for a premature baby (for example under 2,500 grams) and for twins or more.",
+        "For a child with a disability it ends 12 weeks after the birth if you ask your health insurer for the extension.",
+        "Before the birth you may keep working if you wish, but your employer cannot require it. After the birth, work is banned even if you want to work."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Mutterschutz applies by law. Your doctor, gynaecologist or midwife issues a certificate of the expected delivery date that you will need for your pay.",
+        "For a child with a disability, ask your health insurer for the longer period."
+      ],
+      "documents": [
+        "Certificate of the expected delivery date (Zeugnis über den mutmaßlichen Tag der Entbindung)"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://familienportal.de/familienportal/familienleistungen/mutterschutz",
+      "sourceURL": "https://familienportal.de/familienportal/familienleistungen/mutterschutz/wie-lange-besteht-der-mutterschutz-vor-und-nach-der-geburt--125046",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "de-mutterschaftsgeld",
+      "category": "parentalLeave",
+      "name": "Mutterschaftsgeld",
+      "summary": "Mutterschaftsgeld pays you during Mutterschutz. Statutory health insurance pays up to €13 a day and your employer tops it up to your net pay. Privately or family insured mothers get up to €210 in total from a federal office.",
+      "value": {
+        "text": "Up to €13 a day from your statutory health insurer plus an employer top-up; up to €210 in total from the Bundesamt für Soziale Sicherung"
+      },
+      "whoQualifies": [
+        "Health insurer payment: you are employed and a member of a statutory health insurer. Family insurance is not enough.",
+        "Employer top-up (Arbeitgeberzuschuss): your average net pay is above €13 a day. The top-up is added to the Mutterschaftsgeld.",
+        "Bundesamt für Soziale Sicherung payment: you are not a member of a statutory health insurer in your own right (privately insured or family insured), you cannot work because of Mutterschutz, and you worked before it began (for example a minijob).",
+        "It is paid for the Mutterschutz periods and the day of birth, normally 6 weeks before to 8 weeks after the birth, and up to 12 weeks after in some cases."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Use the form from your statutory health insurer and attach the certificate of the expected delivery date. Send it signed by post as soon as you have the certificate.",
+        "After the birth, send the birth certificate to your health insurer so payments continue.",
+        "If you are privately or family insured, apply directly to the Bundesamt für Soziale Sicherung (bundesamtsozialesicherung.de lists the requirements)."
+      ],
+      "documents": [
+        "Application to your health insurer",
+        "Certificate of the expected delivery date from your doctor, gynaecologist or midwife",
+        "The child's birth certificate after the birth"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://familienportal.de/familienportal/familienleistungen/mutterschaftsleistungen",
+      "sourceURL": "https://familienportal.de/familienportal/familienleistungen/mutterschaftsleistungen",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "de-kita-rechtsanspruch",
+      "category": "childcare",
+      "name": "Rechtsanspruch auf einen Kita-Platz",
+      "summary": "From the first birthday every child has a legal right to a place in a Kita or with a registered childminder (Kindertagespflege). Before the first birthday a place is possible in some cases.",
+      "value": null,
+      "whoQualifies": [
+        "From the completed first birthday your child has a legal right to a place in a Kita or in Kindertagespflege. This has applied since August 2013.",
+        "Before the first birthday a claim can exist, for example when both parents work, are looking for work or are in training, or when care is needed for the child's development.",
+        "The page does not say who decides admission or how many hours of care you get. Ask your local Jugendamt."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your local Jugendamt (youth welfare office) and the Kita or Kindertagespflege providers near you."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 12,
+          "daysBefore": 90,
+          "title": "Legal right to a Kita place",
+          "message": "From the first birthday your child has a legal right to a Kita or Kindertagespflege place."
+        }
+      ],
+      "officialURL": "https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung",
+      "sourceURL": "https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/betreuung-fuer-kleinkinder-125514",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "de-ganztag-rechtsanspruch",
+      "category": "childcare",
+      "name": "Rechtsanspruch auf Ganztagsbetreuung (all-day primary school care)",
+      "summary": "From 1 August 2026 children in the first school year have a legal right to all-day care at primary school age. The right grows each year and covers school years 1 to 4 from 2029/30.",
+      "value": null,
+      "whoQualifies": [
+        "From 1 August 2026 the right applies to children in the first school year.",
+        "In the following years it is extended to school years 2, 3 and 4.",
+        "From the 2029/30 school year it covers all children in school years 1 to 4.",
+        "The ministry page does not give the number of hours or the holiday rules. Check with your school or local authority."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your child's school or your local authority about all-day places.",
+        "The ministry points to recht-auf-ganztag.de for more information."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/familie/rechtsanspruch-auf-ganztag-startet-292236",
+      "sourceURL": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/familie/rechtsanspruch-auf-ganztag-startet-292236",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "de-kinderfreibetrag",
+      "category": "taxRelief",
+      "name": "Kinderfreibetrag",
+      "summary": "The Kinderfreibetrag is a tax allowance for each child. The tax office uses it only if it saves you more tax than Kindergeld. You do not apply for this separately.",
+      "value": {
+        "text": "2026: Kinderfreibetrag €6,828 for a couple filing jointly (€3,414 per parent) plus €2,928 (€1,464 per parent) for care, upbringing or training"
+      },
+      "whoQualifies": [
+        "Parents. Each parent normally gets half of the allowances.",
+        "You can usually claim until the child turns 18, until 21 if the child is unemployed and looking for work, and until 25 if the child is in training or studying, among other cases.",
+        "Stepchildren can qualify if you are married to the child's legal parent and live in the same household. The allowances can then be passed to you.",
+        "The allowances are applied only if they are better for you than Kindergeld."
+      ],
+      "rules": [],
+      "howToApply": [
+        "There is no separate application.",
+        "Send the Anlage Kind with your income tax return for each child. The tax office checks automatically whether the allowances or Kindergeld are better."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://familienportal.de/familienportal/familienleistungen/steuerentlastungen",
+      "sourceURL": "https://familienportal.de/familienportal/familienleistungen/steuerentlastungen/was-sind-freibetraege-fuer-kinder--125198",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You cannot use Kindergeld and the allowances at the same time for the same child.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "de-entlastungsbetrag-alleinerziehende",
+      "category": "taxRelief",
+      "name": "Entlastungsbetrag für Alleinerziehende",
+      "summary": "A tax allowance for single parents who live with their child and with no other adult. It is €4,260 a year, plus €240 for each additional child.",
+      "value": {
+        "text": "€4,260 a year, plus €240 for each additional child",
+        "annualMinorUnitsLow": 426000,
+        "annualMinorUnitsHigh": 426000
+      },
+      "whoQualifies": [
+        "You are a single parent and no other adult lives in your household.",
+        "Your child lives with you.",
+        "You receive Kindergeld or the child allowances (Freibeträge) for the child."
+      ],
+      "rules": [
+        {
+          "attribute": "singleParent",
+          "comparison": "isTrue",
+          "number": null,
+          "upper": null,
+          "text": null,
+          "label": "You are a single parent with no other adult in your household"
+        }
+      ],
+      "howToApply": [
+        "In Lohnsteuerklasse II you get the allowance during payroll tax deduction. The switch to class II is not automatic. Ask the Finanzamt with the Antrag auf Steuerklassenwechsel, which can be sent digitally.",
+        "The extra amount for further children can be entered as a Freibetrag on your Lohnsteuerkarte if you ask.",
+        "Any relief not given through payroll is granted in your income tax assessment."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://familienportal.de/familienportal/familienleistungen/steuerentlastungen",
+      "sourceURL": "https://familienportal.de/familienportal/familienleistungen/steuerentlastungen/was-ist-der-entlastungsbetrag-fuer-alleinerziehende-und-wie-werden-kinderfreibetraege-bei-nicht-verheirateten-eltern-aufgeteilt--125202",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "de-kinderbetreuungskosten-schulgeld",
+      "category": "taxRelief",
+      "name": "Tax deduction for childcare costs and school fees",
+      "summary": "You can deduct part of your childcare costs and of private school fees as special expenses in your tax return. The childcare share is 80% of costs, up to €4,800 per child a year.",
+      "value": {
+        "text": "80% of childcare costs, up to €4,800 per child a year. 30% of school fees, up to €5,000 per child a year."
+      },
+      "whoQualifies": [
+        "Childcare costs: the child has not turned 14. There is no age limit if the child's disability began before age 25.",
+        "You must prove the costs to the tax office with invoices and bank statements.",
+        "Au-pair costs can be deducted like other childcare costs. If the au pair also does light housework, half of the total costs can be counted as childcare costs.",
+        "School fees: you can deduct 30% of the fees, up to €5,000 per child a year, if you meet the conditions on the Familienportal page."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Claim the costs as special expenses (Sonderausgaben) in your income tax return.",
+        "Keep the invoices and bank statements."
+      ],
+      "documents": [
+        "Invoices for the childcare or school fees",
+        "Bank statements showing the payments"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://familienportal.de/familienportal/familienleistungen/steuerentlastungen",
+      "sourceURL": "https://familienportal.de/familienportal/familienleistungen/steuerentlastungen",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "de-kinderkrankengeld",
+      "category": "healthFood",
+      "name": "Kinderkrankentage and Kinderkrankengeld",
+      "summary": "Kinderkrankengeld pays you when you stay home to care for a sick child. In 2026 each parent gets 15 working days per insured child (30 for single parents). There is no day limit for a child in hospital.",
+      "value": {
+        "text": "Usually 90 percent of your lost net pay, paid by your health insurer"
+      },
+      "whoQualifies": [
+        "Your child is covered by statutory health insurance and is under 12. A child with a disability who needs help has no age limit.",
+        "15 working days for each insured child for each parent, 30 for single parents. The caps are no more than 35 working days per parent, or 70 for single parents.",
+        "The page says these higher numbers applied in 2024 and 2025 and also apply for 2026.",
+        "Since 1 January 2024 there is no limit on days when the child is treated as an inpatient."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to your health insurer (Krankenkasse)."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://familienportal.de/familienportal/familienleistungen/weitere-leistungen/kinderkrankentage-und-kinderkrankengeld",
+      "sourceURL": "https://familienportal.de/familienportal/familienleistungen/weitere-leistungen/kinderkrankentage-und-kinderkrankengeld",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "de-wohngeld",
+      "category": "housingHardship",
+      "name": "Wohngeld",
+      "summary": "Wohngeld is a grant towards rent, or towards the costs of a home you own and live in, for households with a small income. The amount depends on household size, income and rent.",
+      "value": null,
+      "whoQualifies": [
+        "Wohngeld is for families with a small income. It can be a grant towards rent or towards the costs of a home you own and live in.",
+        "The amount depends on how many people live in the home, their monthly income and the rent.",
+        "You usually cannot get Wohngeld if you get another benefit that already covers your housing costs, such as Bürgergeld, Sozialgeld, Berufsausbildungsbeihilfe or BAföG.",
+        "Wohngeld is paid from the month you apply, not from earlier."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply in writing at your local Wohngeldbehörde, where you also get the forms and advice. In some regions you can apply online through the federal administration portal.",
+        "A Wohngeld calculator from the federal housing ministry gives a first estimate. Only your local office can decide."
+      ],
+      "documents": [
+        "The Wohngeld application form",
+        "Proof of housing costs",
+        "Proof of income, such as a pay slip or pension notice"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://familienportal.de/familienportal/familienleistungen/weitere-leistungen/wohngeld",
+      "sourceURL": "https://familienportal.de/familienportal/familienleistungen/weitere-leistungen/wohngeld",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Wohngeld usually cannot be paid together with Bürgergeld, Sozialgeld, Berufsausbildungsbeihilfe or BAföG. Children in a Wohngeld household can also get Bildung und Teilhabe.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "de-bildung-und-teilhabe",
+      "category": "housingHardship",
+      "name": "Bildung und Teilhabe",
+      "summary": "Bildung und Teilhabe (the 'Bildungspaket') helps children from families with little money with school supplies, lunches, trips, tutoring and clubs. School supplies are €195 a year and club or activity costs €15 a month.",
+      "value": {
+        "text": "€195 a school year for school supplies (€130 plus €65), €15 a month for clubs and activities, plus school lunches, trips, tutoring and school transport"
+      },
+      "whoQualifies": [
+        "All children in your household can get it if you or your child receive Kinderzuschlag, Bürgergeld, Sozialgeld, Sozialhilfe, Wohngeld or Asylbewerberleistungen.",
+        "Education items: pupils up to age 25 at a general or vocational school who get no training pay.",
+        "Social and cultural participation (€15 a month for sports clubs, music lessons or holiday programmes): up to age 18.",
+        "Lunches at school, Kita or day care are covered in full. One-day and multi-day trips billed by the school or Kita are covered, but not pocket money.",
+        "Tutoring (Lernförderung) is covered. The child does not need to be at immediate risk of repeating a year, but the teacher must confirm the need.",
+        "School transport is covered, but only where your city or another public body does not already pay for it."
+      ],
+      "rules": [],
+      "howToApply": [
+        "If you get Bürgergeld, apply at your Jobcenter.",
+        "In all other cases apply at your city, municipality or district. The Federal Labour Ministry lists local contact points.",
+        "Free advice is available from the BuT-Beratung: 030 5771 3004 0 or but-beratung.de (also in English, Arabic, Russian and Turkish)."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://familienportal.de/familienportal/familienleistungen/bildung-und-teilhabe",
+      "sourceURL": "https://familienportal.de/familienportal/familienleistungen/bildung-und-teilhabe/was-sind-leistungen-fuer-bildung-und-teilhabe--124588",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4"
+      ],
+      "oftenMissed": true
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "de-note-kiz",
+        "topEarner": [],
+        "bandIDs": [
+          "b1",
+          "b2"
+        ],
+        "title": "Kinderzuschlag needs some income",
+        "text": "It needs gross income of at least €900 a month for couples or €600 for single parents."
+      },
+      {
+        "id": "de-note-elterngeld",
+        "topEarner": [],
+        "bandIDs": [
+          "b7"
+        ],
+        "title": "Elterngeld income limit",
+        "text": "For births from 1 April 2025 there is no Elterngeld if taxable income in the year before the birth was above €175,000 (both incomes added for couples)."
+      }
+    ]
+  }
+}

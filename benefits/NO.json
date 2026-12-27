@@ -1,0 +1,305 @@
+{
+  "code": "NO",
+  "name": "Norway",
+  "currency": "NOK",
+  "tabLabel": "Benefits",
+  "incomeBands": [
+    {
+      "id": "b1",
+      "label": "Under NOK 250,000",
+      "minMinor": 0,
+      "maxMinor": 25000000
+    },
+    {
+      "id": "b2",
+      "label": "NOK 250,000 to NOK 400,000",
+      "minMinor": 25000000,
+      "maxMinor": 40000000
+    },
+    {
+      "id": "b3",
+      "label": "NOK 400,000 to NOK 550,000",
+      "minMinor": 40000000,
+      "maxMinor": 55000000
+    },
+    {
+      "id": "b4",
+      "label": "NOK 550,000 to NOK 750,000",
+      "minMinor": 55000000,
+      "maxMinor": 75000000
+    },
+    {
+      "id": "b5",
+      "label": "NOK 750,000 to NOK 1,000,000",
+      "minMinor": 75000000,
+      "maxMinor": 100000000
+    },
+    {
+      "id": "b6",
+      "label": "NOK 1,000,000 to NOK 1,400,000",
+      "minMinor": 100000000,
+      "maxMinor": 140000000
+    },
+    {
+      "id": "b7",
+      "label": "NOK 1,400,000 or more",
+      "minMinor": 140000000,
+      "maxMinor": null
+    }
+  ],
+  "regionNote": "A short guide to some of the main national support, not all of it. Some official pages are in Norwegian. Local help is not listed.",
+  "portalURL": "https://www.nav.no/barnetrygd/en",
+  "verifiedOn": "2026-11-29",
+  "schemes": [
+    {
+      "id": "no-child-benefit",
+      "category": "cashPerChild",
+      "name": "Child benefit",
+      "summary": "A monthly payment for each child under 18. It does not depend on income.",
+      "value": {
+        "text": "NOK 2,012 a month for each child from 1 February 2026, plus NOK 512 in Finnmark, Svalbard and some northern municipalities"
+      },
+      "whoQualifies": [
+        "You have a child under 18 who lives with you in Norway. Separate rules apply to EEA citizens."
+      ],
+      "rules": [],
+      "howToApply": [
+        "It is often paid automatically. Check with Nav, and apply if it is not."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nav.no/barnetrygd/en",
+      "sourceURL": "https://www.nav.no/barnetrygd/en",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "no-extended-child-benefit",
+      "category": "cashPerChild",
+      "name": "Extended child benefit",
+      "summary": "An extra monthly payment if you live alone with a child under 18.",
+      "value": {
+        "text": "NOK 2,572 a month on top of ordinary child benefit, or NOK 1,286 when shared"
+      },
+      "whoQualifies": [
+        "You live alone with a child under 18.",
+        "Other conditions apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Nav."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nav.no/utvidet-barnetrygd/en",
+      "sourceURL": "https://www.nav.no/utvidet-barnetrygd/en",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "no-cash-for-care",
+      "category": "childcare",
+      "name": "Cash-for-care benefit",
+      "summary": "A payment for children aged 13 to 19 months who do not attend kindergarten full time.",
+      "value": {
+        "text": "NOK 7,500 a month with no kindergarten place, less for part-time attendance"
+      },
+      "whoQualifies": [
+        "Your child is 13 to 19 months old and does not attend a publicly funded kindergarten full time.",
+        "Social security membership rules apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Nav."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nav.no/kontantstotte/en",
+      "sourceURL": "https://www.nav.no/kontantstotte/en",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "no-lump-sum-grant",
+      "category": "parentalLeave",
+      "name": "Lump sum grant at birth or adoption",
+      "summary": "A one-off grant for parents who do not qualify for parental benefit, or who choose it instead.",
+      "value": {
+        "text": "NOK 92,648 for each child born or adopted"
+      },
+      "whoQualifies": [
+        "Usually you have not had the income that gives a right to parental benefit.",
+        "It is mainly paid to mothers. Fathers and co-mothers can get it in some cases."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Nav no later than 6 months after the child arrives."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nav.no/engangsstonad/en",
+      "sourceURL": "https://www.nav.no/engangsstonad/en",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "no-parental-benefit",
+      "category": "parentalLeave",
+      "name": "Parental benefit",
+      "summary": "Paid leave for parents after a birth or adoption, based on income.",
+      "value": {
+        "text": "Paid at 100% over a shorter period or 80% over a longer one"
+      },
+      "whoQualifies": [
+        "You have earned at least half the basic amount in a year (about NOK 68,275).",
+        "You are a member of the National Insurance Scheme. Other conditions apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Nav. The page is in Norwegian."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nav.no/foreldrepenger",
+      "sourceURL": "https://www.nav.no/foreldrepenger",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "no-childcare-single-parents",
+      "category": "childcare",
+      "name": "Child care benefit for single parents",
+      "summary": "Covers part of kindergarten, after-school or childminder costs while a single parent works.",
+      "value": null,
+      "whoQualifies": [
+        "You are a single parent with most of the daily care of your children.",
+        "Work and income conditions apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Nav."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nav.no/barnetilsyn-enslig/en",
+      "sourceURL": "https://www.nav.no/barnetilsyn-enslig/en",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": "Rules for single parents changed from 1 July 2026. Which rules apply depends on earlier benefits.",
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ]
+    },
+    {
+      "id": "no-basic-benefit",
+      "category": "housingHardship",
+      "name": "Basic benefit (grunnstønad)",
+      "summary": "Help with extra expenses caused by a permanent illness, injury or disability, for you or your child.",
+      "value": null,
+      "whoQualifies": [
+        "You or your child have a permanent medical condition that causes extra expenses."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Nav."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nav.no/grunnstonad/en",
+      "sourceURL": "https://www.nav.no/grunnstonad/en",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "no-assistance-allowance",
+      "category": "housingHardship",
+      "name": "Assistance allowance (hjelpestønad)",
+      "summary": "Support when you or your child need long-term private care and supervision.",
+      "value": null,
+      "whoQualifies": [
+        "Care or supervision is needed for medical reasons and is given by private people such as family."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Nav."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nav.no/hjelpestonad/en",
+      "sourceURL": "https://www.nav.no/hjelpestonad/en",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "no-care-days",
+      "category": "parentalLeave",
+      "name": "Care benefit (days off for a sick child)",
+      "summary": "Paid days when you lose income because you stay home to care for a sick child.",
+      "value": null,
+      "whoQualifies": [
+        "You live with the child, as a parent or foster parent.",
+        "You lose income. Day limits and conditions apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer, or apply to Nav if self-employed."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nav.no/omsorgspenger/en",
+      "sourceURL": "https://www.nav.no/omsorgspenger/en",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": []
+  }
+}

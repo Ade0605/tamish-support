@@ -1,0 +1,231 @@
+{
+  "code": "NG",
+  "name": "Nigeria",
+  "currency": "NGN",
+  "tabLabel": "Government support",
+  "incomeBands": [
+    { "id": "b1", "label": "Under ₦500,000 a year", "minMinor": 0, "maxMinor": 50000000 },
+    { "id": "b2", "label": "₦500,000 to ₦1,000,000 a year", "minMinor": 50000000, "maxMinor": 100000000 },
+    { "id": "b3", "label": "₦1,000,000 to ₦2,000,000 a year", "minMinor": 100000000, "maxMinor": 200000000 },
+    { "id": "b4", "label": "₦2,000,000 to ₦4,000,000 a year", "minMinor": 200000000, "maxMinor": 400000000 },
+    { "id": "b5", "label": "₦4,000,000 to ₦8,000,000 a year", "minMinor": 400000000, "maxMinor": 800000000 },
+    { "id": "b6", "label": "₦8,000,000 to ₦15,000,000 a year", "minMinor": 800000000, "maxMinor": 1500000000 },
+    { "id": "b7", "label": "₦15,000,000 a year or more", "minMinor": 1500000000, "maxMinor": null }
+  ],
+  "regionNote": "Nigeria has few national cash benefits for families. Many services are run by state governments, and what you get can differ by state. The national Labour Act has no paternity leave rule, so ask your employer or state about it. The official pages for several schemes are thin, so check with the agency before you rely on a detail.",
+  "portalURL": "https://nigeria.gov.ng",
+  "verifiedOn": "2026-11-28",
+  "schemes": [
+    {
+      "id": "ng-maternity-protection",
+      "category": "parentalLeave",
+      "name": "Maternity protection under the Labour Act",
+      "summary": "A woman can leave work if a doctor certifies her baby will probably come within six weeks, and may not work for six weeks after the birth. After six months with her employer she gets at least half her wages.",
+      "value": {
+        "text": "Leave before and after birth, with at least 50% of your normal wages if you have worked for your employer for six months or more."
+      },
+      "whoQualifies": [
+        "You are a woman working in a public or private industrial or commercial undertaking, or an agricultural undertaking.",
+        "To leave work before the birth, you need a medical certificate from a registered medical practitioner saying your confinement will probably take place within six weeks.",
+        "You are not permitted to work during the six weeks after your confinement.",
+        "While you are away for these reasons, your employer may not give you notice of dismissal during your absence.",
+        "You are paid at least fifty per cent of your wages for this time if you have been continuously employed by your employer for six months or more.",
+        "If you are nursing your child, you must be allowed half an hour twice a day during working hours for that purpose."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Give your employer the medical certificate from your doctor.",
+        "Talk to your employer about the dates and your pay."
+      ],
+      "documents": [
+        "Medical certificate from a registered medical practitioner"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://nelex.gov.ng/documents/LABOUR_ACT.pdf",
+      "sourceURL": "https://nelex.gov.ng/documents/LABOUR_ACT.pdf",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "This is section 54 of the Labour Act (Cap. L1). The employer does not have to pay a woman's medical costs for her pregnancy or confinement.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ng-free-basic-education",
+      "category": "childcare",
+      "name": "Free, compulsory Universal Basic Education",
+      "summary": "Public primary and junior secondary schools must give their services free. Every government in Nigeria must provide free, compulsory and universal basic education, and parents must make sure their children attend and finish.",
+      "value": {
+        "text": "No fees for services in public primary and junior secondary schools."
+      },
+      "whoQualifies": [
+        "Every child of primary and junior secondary school age. The Act defines this as between 6 and 16 years old.",
+        "Public primary and junior secondary schools must provide their services free of charge. Charging a fee against this rule is an offence.",
+        "Parents must make sure the child attends and completes primary and junior secondary education."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Enrol the child at a public primary school near you.",
+        "If you are asked to pay a fee for services, ask your state ministry of education about the rule."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.ubec.gov.ng",
+      "sourceURL": "https://lawsofnigeria.placng.org/print.php?sn=108",
+      "lastChecked": "2026-11-06",
+      "regionNote": "The Federal Government's role is only to assist the States and Local Governments, so schools and rules are run by your state and local government.",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ng-home-grown-school-feeding",
+      "category": "healthFood",
+      "name": "National Home-Grown School Feeding Programme",
+      "summary": "One free hot meal on every school day for pupils in Primary 1 to 3 at public primary schools. The meals are cooked by community cooks using food from local farmers.",
+      "value": {
+        "text": "One free hot, nutritious meal per school day."
+      },
+      "whoQualifies": [
+        "Pupils in public primary schools, classes Primary 1, 2 and 3.",
+        "The programme says it covers all 36 States and the FCT."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Nothing to apply for. Ask your child's public primary school whether it takes part, or contact your State Programme Officer. The programme's page links to a directory of State Programme Officers, and lists nhgsfp@nsipa.gov.ng."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://nhgsfp.nsipa.gov.ng/",
+      "sourceURL": "https://nhgsfp.nsipa.gov.ng/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ng-household-uplifting-conditional-cash-transfer",
+      "category": "housingHardship",
+      "name": "Household Uplifting Programme Conditional Cash Transfer (HUP-CCT)",
+      "summary": "A national cash transfer programme for poor and vulnerable households, run by the National Cash Transfer Office. The official page does not show the payment amount, so ask the office what you could get.",
+      "value": null,
+      "whoQualifies": [
+        "Poor and vulnerable households. Check with the office how households are chosen, because you may not be able to apply on your own.",
+        "Payment amounts and schedules change, and the official page does not show them. Ask the office before you rely on any figure."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your state or local government office, or the National Cash Transfer Office at nassp.gov.ng, whether and how households in your community are being registered."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://nassp.gov.ng/what-we-do/national-cash-transfer-programme",
+      "sourceURL": "https://nassp.gov.ng/what-we-do/national-cash-transfer-programme",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Older news items give different payment amounts, so no figure is shown here.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "ng-basic-health-care-provision-fund",
+      "category": "healthFood",
+      "name": "Basic Health Care Provision Fund (BHCPF)",
+      "summary": "A health fund that aims to give all Nigerians a basic package of health services, with priority for poor and vulnerable people. Services are given at registered primary and secondary health facilities.",
+      "value": null,
+      "whoQualifies": [
+        "The fund aims to provide the basic package to all Nigerians, with priority for poor and vulnerable people.",
+        "The NHIA lists children under five and pregnant women among the vulnerable groups."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Contact the State Social Health Insurance Authority in your state of residence to see if you qualify."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nhia.gov.ng/basic-health-care-provision-fund/",
+      "sourceURL": "https://www.nhia.gov.ng/basic-health-care-provision-fund/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "ng-vulnerable-group-fund",
+      "category": "housingHardship",
+      "name": "NHIA Vulnerable Group Fund",
+      "summary": "A National Health Insurance Authority fund that helps people who may have difficulty paying for health care, such as people with disabilities, refugees, human trafficking survivors and pregnant women.",
+      "value": null,
+      "whoQualifies": [
+        "People who may have difficulty paying for health care, including those with disabilities, refugees, human trafficking survivors, or pregnant women. The NHIA's list ends with etc., so other groups may also qualify."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Send the enquiry form on the NHIA website, and the team will contact you.",
+        "Or contact the NHIA office in your state. General contacts are info@nhia.gov.ng, +2348059282008 or +2348065744100."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nhia.gov.ng/vulnerable-group/",
+      "sourceURL": "https://www.nhia.gov.ng/vulnerable-group/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "The NHIA page does not list the specific benefits, so ask the NHIA what is covered.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ],
+      "oftenMissed": true
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "ng-note-register",
+        "topEarner": [],
+        "bandIDs": [
+          "b1",
+          "b2"
+        ],
+        "title": "Never pay to register",
+        "text": "Households for cash support are chosen through official registers. Do not pay a fee or share your ID number outside official channels."
+      }
+    ]
+  }
+}

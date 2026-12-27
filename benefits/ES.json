@@ -1,0 +1,230 @@
+{
+  "code": "ES",
+  "name": "Spain",
+  "currency": "EUR",
+  "tabLabel": "Benefits",
+  "incomeBands": [
+    {
+      "id": "b1",
+      "label": "Under €12,000",
+      "minMinor": 0,
+      "maxMinor": 1200000
+    },
+    {
+      "id": "b2",
+      "label": "€12,000 to €18,000",
+      "minMinor": 1200000,
+      "maxMinor": 1800000
+    },
+    {
+      "id": "b3",
+      "label": "€18,000 to €25,000",
+      "minMinor": 1800000,
+      "maxMinor": 2500000
+    },
+    {
+      "id": "b4",
+      "label": "€25,000 to €35,000",
+      "minMinor": 2500000,
+      "maxMinor": 3500000
+    },
+    {
+      "id": "b5",
+      "label": "€35,000 to €50,000",
+      "minMinor": 3500000,
+      "maxMinor": 5000000
+    },
+    {
+      "id": "b6",
+      "label": "€50,000 to €80,000",
+      "minMinor": 5000000,
+      "maxMinor": 8000000
+    },
+    {
+      "id": "b7",
+      "label": "€80,000 or more",
+      "minMinor": 8000000,
+      "maxMinor": null
+    }
+  ],
+  "regionNote": "A short guide to some of the main national support, not all of it. Official pages are in Spanish. Local help is not listed.",
+  "portalURL": "https://revista.seg-social.es/",
+  "verifiedOn": "2026-12-14",
+  "schemes": [
+    {
+      "id": "es-birth-leave",
+      "category": "parentalLeave",
+      "name": "Birth and childcare leave benefit",
+      "summary": "Paid leave for each parent after a birth, paid by Social Security.",
+      "value": {
+        "text": "100% of your contribution base. For children born from 26 November 2026: 20 weeks for each parent, 34 for single-parent families (before that date: 19 and 32)"
+      },
+      "whoQualifies": [
+        "You are registered with Social Security and meet its contribution rules."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply through Tu Seguridad Social or the INSS."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "First day to ask for the extra 20th week",
+          "date": "2027-03-01",
+          "repeatEveryMonths": null
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://revista.seg-social.es/-/c%C3%B3mo-pedir-la-prestaci%C3%B3n-por-nacimiento-y-cuidado-de-menor",
+      "sourceURL": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700",
+      "lastChecked": "2026-12-14",
+      "regionNote": null,
+      "interactionNote": "Real Decreto-ley 42/2026 has been in force since 26 November 2026. The extra week is for children born from that date. It can only be asked for from 1 March 2027. Three of the 20 weeks (six of the 34) can be taken until the child turns 8.",
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "es-maternity-deduction",
+      "category": "taxRelief",
+      "name": "Maternity tax deduction",
+      "summary": "A tax deduction for working mothers and some other parents with a child under 3, which can add childcare costs.",
+      "value": {
+        "text": "Up to €1,200 a year for each child under 3, with extra amounts in some cases"
+      },
+      "whoQualifies": [
+        "You have a child under 3 and meet the work or benefit conditions.",
+        "It is not available for a child for whom the child supplement (CAPI) is paid, with some exceptions."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Claim in your income tax return, or ask for it to be paid in advance."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://sede.agenciatributaria.gob.es/Sede/ciudadanos-familias-personas-discapacidad/deducciones-relacionadas-hijos-descendientes/deduccion-maternidad/importe-deduccion.html",
+      "sourceURL": "https://sede.agenciatributaria.gob.es/Sede/ciudadanos-familias-personas-discapacidad/deducciones-relacionadas-hijos-descendientes/deduccion-maternidad/importe-deduccion.html",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "es-minimum-vital-income",
+      "category": "housingHardship",
+      "name": "Minimum Vital Income (IMV)",
+      "summary": "A monthly payment guaranteeing a minimum income to households in economic hardship, with a supplement for children.",
+      "value": null,
+      "whoQualifies": [
+        "Your household income and assets are below the limits for your family.",
+        "Residence and age conditions apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Social Security."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/65850d68-8d06-4645-bde7-05374ee42ac7",
+      "sourceURL": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/65850d68-8d06-4645-bde7-05374ee42ac7",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ]
+    },
+    {
+      "id": "es-birth-grant-large-or-single",
+      "category": "cashPerChild",
+      "name": "One-off birth payment for some families",
+      "summary": "A single payment at birth or adoption for large families, single-parent families and some parents with a disability.",
+      "value": {
+        "text": "€1,000 for each child, subject to income limits"
+      },
+      "whoQualifies": [
+        "You are a large family, a single parent, or a parent with a qualifying disability.",
+        "Your income is under the limit for your family.",
+        "You live legally in Spain."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Social Security."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://prestaciones.seg-social.es/servicio/prestacion-pago-unico-nacimiento-adopcion-familias-monoparentales.html",
+      "sourceURL": "https://prestaciones.seg-social.es/servicio/prestacion-pago-unico-nacimiento-adopcion-familias-monoparentales.html",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ]
+    },
+    {
+      "id": "es-electricity-social-bonus",
+      "category": "housingHardship",
+      "name": "Electricity social discount (bono social)",
+      "summary": "A discount on the regulated electricity tariff for vulnerable households, including large families.",
+      "value": {
+        "text": "42.5% off for vulnerable consumers until 31 December 2026, up to an energy limit"
+      },
+      "whoQualifies": [
+        "You are on the regulated (PVPC) tariff at your usual home.",
+        "Large families qualify whatever their income. Other households must meet income rules."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your reference electricity supplier."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.miteco.gob.es/es/energia/energia-electrica/bono-social/requisitos.html",
+      "sourceURL": "https://www.miteco.gob.es/es/energia/energia-electrica/bono-social/requisitos.html",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7"
+      ]
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": []
+  }
+}

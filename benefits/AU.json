@@ -1,0 +1,853 @@
+{
+  "code": "AU",
+  "name": "Australia",
+  "currency": "AUD",
+  "tabLabel": "Payments",
+  "incomeBands": [
+    { "id": "b1", "label": "Under A$50,000", "minMinor": 0, "maxMinor": 5000000 },
+    { "id": "b2", "label": "A$50,000 to A$80,000", "minMinor": 5000000, "maxMinor": 8000000 },
+    { "id": "b3", "label": "A$80,000 to A$100,000", "minMinor": 8000000, "maxMinor": 10000000 },
+    { "id": "b4", "label": "A$100,000 to A$125,000", "minMinor": 10000000, "maxMinor": 12500000 },
+    { "id": "b5", "label": "A$125,000 to A$150,000", "minMinor": 12500000, "maxMinor": 15000000 },
+    { "id": "b6", "label": "A$150,000 to A$250,000", "minMinor": 15000000, "maxMinor": 25000000 },
+    { "id": "b7", "label": "A$250,000 or more", "minMinor": 25000000, "maxMinor": null }
+  ],
+  "regionNote": "Most of these are national payments from Services Australia. Some details, such as primary school levels for child care fees, differ by state and territory. State and territory schemes are not listed here.",
+  "portalURL": "https://www.servicesaustralia.gov.au/raising-kids",
+  "verifiedOn": "2026-12-21",
+  "schemes": [
+    {
+      "id": "au-family-tax-benefit-part-a",
+      "category": "cashPerChild",
+      "name": "Family Tax Benefit Part A",
+      "summary": "A payment for each child to help with the cost of raising them. What you get depends on your family's income and your children's ages. You can be paid every fortnight or claim a lump sum after the year ends.",
+      "value": {
+        "text": "Base rate A$75.60 a fortnight for each child. Maximum rate A$235.48 a fortnight for a child 0 to 12, and A$306.46 for a child 13 to 15 (or 16 to 19 and studying). A yearly supplement of up to A$970.90 for each child in 2026-27 if family income is A$80,000 or less."
+      },
+      "whoQualifies": [
+        "You care for a dependent child aged 15 or younger, or aged 16 to 19 and meeting the study requirements.",
+        "You care for the child at least 35% of the time.",
+        "You meet an income test. You may get the maximum rate if family adjusted taxable income is A$69,131 or less. The payment then drops by 20 cents for each dollar over A$69,131, and by 30 cents for each dollar over A$123,078. With one child aged 0 to 12 it stops at A$129,648. The limit is higher with more children.",
+        "You meet the residence rules. Newly arrived residents generally wait one year, with some exemptions.",
+        "Your child needs to meet the immunisation and Healthy Start for School requirements, if they apply. If not, your payment can be cut.",
+        "If you or your partner care for a child from a past relationship, you must take reasonable steps to get child support to get more than the base rate."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Claim online: sign in to myGov with a Centrelink online account linked to it. If you can't claim online, call the Centrelink families line on 136 150.",
+        "You can claim for a new child up to 3 months before the expected birth or adoption, or within 52 weeks after it.",
+        "For an older child, claim as soon as you think you are eligible.",
+        "To claim a lump sum instead, you need to claim before 30 June of the next financial year."
+      ],
+      "documents": [
+        "The child's Medicare card number and their Individual Reference Number (used to check immunisation)"
+      ],
+      "keyDates": [
+        {
+          "label": "Lump sum claims must be made before 30 June of the next financial year",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [
+        {
+          "months": 0,
+          "daysBefore": 0,
+          "title": "Claim Family Tax Benefit for your baby",
+          "message": "Services Australia says you can claim for a new child within 52 weeks of the birth or adoption. Check the claim steps on their site."
+        }
+      ],
+      "officialURL": "https://www.servicesaustralia.gov.au/family-tax-benefit",
+      "sourceURL": "https://www.servicesaustralia.gov.au/family-tax-benefit-part-payment-rates",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You may get Rent Assistance if you get more than the base rate of Family Tax Benefit Part A, and a Health Care Card if you get the maximum rate.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "au-family-tax-benefit-part-b",
+      "category": "cashPerChild",
+      "name": "Family Tax Benefit Part B",
+      "summary": "A payment for each family, for single parents, grandparent carers and couples with one main income. The rate depends on your youngest child's age and your income.",
+      "value": {
+        "text": "Up to A$200.34 a fortnight when the youngest child is 0 to 4, or A$139.86 when the youngest child is 5 to 18. A yearly supplement of up to A$478.15 for each family in 2026-27."
+      },
+      "whoQualifies": [
+        "You are a single parent, grandparent or great-grandparent caring for a dependent child. You can get it until the end of the calendar year your youngest child turns 18. A child aged 16 to 18 must be in secondary school full time.",
+        "Or you are a member of a couple with one main income, caring for a child under 13.",
+        "You care for the child at least 35% of the time and meet the residence rules.",
+        "Single parents are not eligible if adjusted taxable income is over A$124,327.",
+        "Couples are not eligible if the higher earner makes over A$124,327. The lower earner can earn up to A$7,154 a year before the payment drops by 20 cents for each dollar over that.",
+        "Some payment is still possible if the lower earner's income is below A$35,661 a year (youngest child under 5) or A$27,777 a year (youngest child 5 to 12)."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Claim online: sign in to myGov with a Centrelink online account linked to it. If you can't claim online, call the Centrelink families line on 136 150.",
+        "You can claim for a new child up to 3 months before the expected birth or adoption, or within 52 weeks after it.",
+        "To claim a lump sum instead, you need to claim before 30 June of the next financial year."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Lump sum claims must be made before 30 June of the next financial year",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/family-tax-benefit",
+      "sourceURL": "https://www.servicesaustralia.gov.au/income-test-for-family-tax-benefit-part-b",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You can't get Family Tax Benefit Part B on days when you or your partner get Parental Leave Pay.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "au-newborn-upfront-payment-and-supplement",
+      "category": "cashPerChild",
+      "name": "Newborn Upfront Payment and Newborn Supplement",
+      "summary": "A lump sum, then an extra amount added to Family Tax Benefit Part A for up to 13 weeks, when you start caring for a baby or a child who has just come into your care.",
+      "value": {
+        "text": "Newborn Upfront Payment: A$708 for each child, once. Newborn Supplement: up to A$2,125.76 over 13 weeks for a first child, or up to A$709.80 for each later child. Neither is taxed."
+      },
+      "whoQualifies": [
+        "You or your partner have a baby, a child comes into your care (for example foster care), or you adopt a child.",
+        "You are eligible for Family Tax Benefit Part A.",
+        "You are not getting Parental Leave Pay for the same child, and your partner has not already got these payments for the child.",
+        "If you get less than the base rate of Family Tax Benefit Part A, you get a reduced rate of Newborn Supplement."
+      ],
+      "rules": [],
+      "howToApply": [
+        "When you claim Family Tax Benefit for your child, Services Australia checks if you can get these payments.",
+        "You can claim Family Tax Benefit up to 3 months before the expected birth or adoption."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/newborn-upfront-payment-and-newborn-supplement",
+      "sourceURL": "https://www.servicesaustralia.gov.au/how-much-newborn-upfront-payment-and-newborn-supplement-you-can-get",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You can't get these payments for a child if you or your partner get Parental Leave Pay for that child.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "au-child-disability-assistance-payment",
+      "category": "cashPerChild",
+      "name": "Child Disability Assistance Payment",
+      "summary": "A yearly payment for carers who get Carer Allowance for a child with disability or a severe medical condition.",
+      "value": {
+        "text": "Up to A$1,000 each year for each child who qualifies you for Carer Allowance."
+      },
+      "whoQualifies": [
+        "You get Carer Allowance for a child younger than 16, for a period that includes 1 July.",
+        "You also get it if you get Carer Allowance for a person aged 16 to 18 who has a terminal illness.",
+        "You can't get it if you only have a Carer Allowance Health Care Card.",
+        "If you get Carer Allowance for 2 children, you get 2 payments."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You don't need to apply. Services Australia pays it automatically each year if you get Carer Allowance for a period that includes 1 July."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "You must get Carer Allowance for a period that includes 1 July",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/child-disability-assistance-payment",
+      "sourceURL": "https://www.servicesaustralia.gov.au/how-much-child-disability-assistance-payment-you-can-get",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "maybeBands": [],
+      "oftenMissed": false
+    },
+    {
+      "id": "au-double-orphan-pension",
+      "category": "cashPerChild",
+      "name": "Double Orphan Pension",
+      "summary": "A regular payment for people caring for a child whose parents have died or can't care for them.",
+      "value": {
+        "text": "Base rate A$81.60 a fortnight. It is not taxed."
+      },
+      "whoQualifies": [
+        "You care for the child at least 35% of the time.",
+        "The child's parents have both died.",
+        "Or one parent has died and the other is in a psychiatric institution or nursing home for an indefinite time, in prison for at least 10 years, or their whereabouts are unknown.",
+        "Or the child is a refugee and both parents live outside Australia or their whereabouts are unknown."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Follow the claim steps on the Services Australia Double Orphan Pension page."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/double-orphan-pension",
+      "sourceURL": "https://www.servicesaustralia.gov.au/double-orphan-pension",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "au-child-care-subsidy",
+      "category": "childcare",
+      "name": "Child Care Subsidy",
+      "summary": "Help with the cost of approved child care. Services Australia pays the subsidy to your child care service to cut your fees. From 5 January 2026, eligible families get at least 72 hours of subsidised care a fortnight.",
+      "value": {
+        "text": "A percentage of the fee, or of the hourly rate cap if that is lower: 90% when family income is A$0 to A$88,520, then 1% less for every A$5,000 over that, down to 0% at A$538,520. Hourly rate caps for children below school age: A$15.19 in centre day care and outside school hours care, A$14.08 in family day care."
+      },
+      "whoQualifies": [
+        "You care for a child 13 or younger who is not at secondary school. Exemptions apply, for example a child 14 to 18 with disability who needs supervision.",
+        "You or your partner care for the child at least 2 nights a fortnight, or have 14% care.",
+        "You are liable for fees at an approved child care service, and you meet the residence rules.",
+        "Your child meets the immunisation requirements.",
+        "Hours: at least 72 hours a fortnight from 5 January 2026. You can get up to 100 hours depending on your family's recognised participation, such as work or study, and your circumstances. Each Aboriginal and Torres Strait Islander child can get 100 hours a fortnight."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "label": "You have a child aged 13 or younger",
+          "number": 167
+        }
+      ],
+      "howToApply": [
+        "Create a myGov account and link it to Centrelink, prove your identity, then claim online.",
+        "A claim can be backdated to the first Monday of a Child Care Subsidy fortnight, no more than 28 days before you submit it.",
+        "Confirm your child's enrolment before payments start.",
+        "Your child must attend child care at least once in the first 26 weeks after your subsidy starts, or your payment may stop."
+      ],
+      "documents": [
+        "Proof of identity",
+        "The supporting documents Services Australia asks for when you claim"
+      ],
+      "keyDates": [
+        {
+          "label": "Services Australia balances your payments against your actual income after each financial year (ends 30 June)",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/child-care-subsidy",
+      "sourceURL": "https://www.servicesaustralia.gov.au/your-income-can-affect-child-care-subsidy",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Primary school levels used for child care fees differ between states and territories.",
+      "interactionNote": "Services Australia holds back 5% of your subsidy each fortnight to lower the chance of an overpayment. If you underestimate your income, you may need to pay money back.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "maybeBands": [
+        "b7"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "au-child-care-subsidy-higher-rate",
+      "category": "childcare",
+      "name": "Higher Child Care Subsidy rate for more than one child",
+      "summary": "Families with more than one child aged 5 or younger in care can get a higher Child Care Subsidy percentage for the younger children. The eldest child gets the standard rate.",
+      "value": {
+        "text": "Up to 95% for each younger child when family income is A$146,437 or less. It falls to 80% at A$191,437, then to 50% by A$360,727. No higher rate from A$370,727."
+      },
+      "whoQualifies": [
+        "You get, or will be eligible for, Child Care Subsidy.",
+        "Your family's combined income is under A$370,727.",
+        "Your family has more than one Child Care Subsidy eligible child aged 5 or younger.",
+        "The eldest eligible child aged 5 or under is the standard rate child. Younger children get the higher rate. In Home Care is not paid at a higher rate."
+      ],
+      "rules": [
+        {
+          "attribute": "childCount",
+          "comparison": "atLeast",
+          "label": "You have two or more children",
+          "number": 2
+        },
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "label": "You have a child aged 5 or younger",
+          "number": 71
+        },
+        {
+          "attribute": "householdIncomeMinor",
+          "comparison": "atMost",
+          "label": "Your family income is under A$370,727 a year",
+          "number": 37072699
+        }
+      ],
+      "howToApply": [
+        "Claim Child Care Subsidy for each child in care.",
+        "To check your Child Care Subsidy percentage online: sign in to myGov, select My family, then Child Care Subsidy summary under Child care."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/child-care-subsidy",
+      "sourceURL": "https://www.servicesaustralia.gov.au/your-number-children-care-can-affect-your-higher-child-care-subsidy",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "maybeBands": [
+        "b7"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "au-additional-child-care-subsidy",
+      "category": "childcare",
+      "name": "Additional Child Care Subsidy",
+      "summary": "Extra help on top of Child Care Subsidy. There are four types: for grandparents, families moving from income support to work, families in temporary financial hardship, and children at risk.",
+      "value": {
+        "text": "Up to 100 hours of subsidised care a fortnight for the Grandparent, Temporary Financial Hardship and Child Wellbeing types. For these three types the subsidy can reach 120% of the hourly rate cap. Transition to Work pays 95% and the hours depend on your recognised participation."
+      },
+      "whoQualifies": [
+        "You must be eligible for Child Care Subsidy and meet the extra rules for one of the four types.",
+        "Grandparent: you or your partner get an income support payment, are the child's grandparent, have 65% or more care of the child and make the day-to-day decisions.",
+        "Transition to Work: family income is under A$88,520, you get an eligible income support payment, and you meet the transition to work requirements. You must be working, studying or training.",
+        "Temporary Financial Hardship: an event in the last 6 months, such as losing your job or a disaster, left you with a much lower ability to pay child care fees.",
+        "Child Wellbeing: your child is vulnerable or at risk of harm, abuse or neglect. Your child care service applies for you."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Follow the apply steps on the Services Australia Additional Child Care Subsidy page.",
+        "For the Child Wellbeing type, talk to your child care service. It applies on your behalf."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/additional-child-care-subsidy",
+      "sourceURL": "https://www.servicesaustralia.gov.au/who-can-get-additional-child-care-subsidy",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "au-parental-leave-pay",
+      "category": "parentalLeave",
+      "name": "Parental Leave Pay",
+      "summary": "Pay while you care for a newborn or newly adopted child, based on the national minimum wage. Parents can share the days. Dad and Partner Pay is now part of it.",
+      "value": {
+        "text": "A$200.94 a day before tax (A$1,004.70 for a 5-day week) in 2026-27. Families can get up to 130 days (26 weeks) for a child born or adopted from 1 July 2026, or 120 days for births from 1 July 2025."
+      },
+      "whoQualifies": [
+        "You are caring for a newborn or recently adopted child. You are the birth mother, her partner, the biological father or his partner, an adoptive parent, a gaining parent in a surrogacy arrangement, or someone caring under exceptional circumstances.",
+        "Income test: your individual adjusted taxable income is A$186,487 or less in 2025-26 (A$180,007 or less in 2024-25). If it is higher, you can still qualify if you and your partner together have A$386,525 or less (A$373,094 in 2024-25).",
+        "Work test: you worked at least 330 hours across 10 of the 13 months before the birth or adoption, with no gap of more than 12 weeks between work days. Some exceptions apply.",
+        "You meet the residence rules and have registered, or applied to register, your newborn's birth.",
+        "You can't work on the days you get Parental Leave Pay, except for allowed reasons.",
+        "If you have a partner, some days are kept for them. For children born or adopted from 1 July 2026 that is 20 days."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You can claim up to 3 months before the expected birth or adoption.",
+        "Claim online through your Centrelink online account in myGov, then send proof of birth or adoption. If you can't claim online, call the Centrelink families line on 136 150.",
+        "To be paid from the date of birth or adoption, claim and give proof within 14 weeks or 100 days of it.",
+        "At least one parent must claim within 52 weeks. Other parents have 2 years to claim. You must use all days within 2 years.",
+        "If you share days, each parent makes their own claim."
+      ],
+      "documents": [
+        "Proof of birth or adoption",
+        "The supporting documents listed in the claim"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 0,
+          "daysBefore": 0,
+          "title": "Parental Leave Pay claim window",
+          "message": "To be paid from the date of birth or adoption, claim and give proof of birth or adoption within 14 weeks or 100 days of it. At least one parent must claim within 52 weeks."
+        }
+      ],
+      "officialURL": "https://www.servicesaustralia.gov.au/parental-leave-pay",
+      "sourceURL": "https://www.servicesaustralia.gov.au/how-much-parental-leave-pay-you-can-get",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You can't get Family Tax Benefit Part B on days when Parental Leave Pay is paid. You also can't get Newborn Upfront Payment and Newborn Supplement for a child if you get Parental Leave Pay for them. Dad and Partner Pay closed on 30 June 2024 and was combined with Parental Leave Pay for children born or adopted from 1 July 2023.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "maybeBands": [
+        "b7"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "au-paid-parental-leave-super-contribution",
+      "category": "taxRelief",
+      "name": "Paid Parental Leave Superannuation Contribution",
+      "summary": "The Australian Taxation Office pays super on government-funded Parental Leave Pay for children born or adopted from 1 July 2025. It goes into your super fund after the financial year ends.",
+      "value": {
+        "text": "A lump sum based on the super guarantee rate, plus interest. It is generally taxed at 15% in your super fund."
+      },
+      "whoQualifies": [
+        "You care for a child born or adopted from 1 July 2025.",
+        "You get Parental Leave Pay from Services Australia in 2025-26 or later.",
+        "If you share Parental Leave Pay, each person gets a contribution based on their share.",
+        "It is not counted as income for social security, family assistance and child support."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You don't claim it separately. Claims for Parental Leave Pay continue through Services Australia.",
+        "Check your contact details match across Services Australia, the Australian Taxation Office and your super fund, including your tax file number. Without a tax file number, extra tax may apply."
+      ],
+      "documents": [
+        "Your tax file number held by your super fund"
+      ],
+      "keyDates": [
+        {
+          "label": "The Australian Taxation Office pays it after the end of each financial year (30 June). Payments start in 2026-27",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/how-to-save-more-in-your-super/government-super-contributions/paid-parental-leave-superannuation-contribution",
+      "sourceURL": "https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/how-to-save-more-in-your-super/government-super-contributions/paid-parental-leave-superannuation-contribution",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "au-medicare-levy-reduction-family",
+      "category": "taxRelief",
+      "name": "Medicare levy reduction for low-income families",
+      "summary": "A lower Medicare levy for families on a low taxable income. The levy can be cut or removed depending on family income and the number of dependent children. The tax office works it out when you lodge your return.",
+      "value": {
+        "text": "For 2025-26 you pay no Medicare levy if family income is A$47,238 or less, plus A$4,338 for each dependent child. The levy is reduced up to A$59,047, plus A$5,423 for each dependent child."
+      },
+      "whoQualifies": [
+        "Your own taxable income was more than A$35,013 in 2025-26.",
+        "You also have a spouse, or had a spouse who died during the year, or are entitled to an invalid or invalid carer tax offset for your child, or have sole care of one or more dependent children.",
+        "Family taxable income is you and your spouse combined, or just you if you are a sole parent.",
+        "A dependent child is a child you maintained who was an Australian resident and whose income was below set limits."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You don't apply separately. The Australian Taxation Office works out any reduction when you lodge your tax return.",
+        "You can use the Medicare levy calculator on the Australian Taxation Office website."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/medicare-levy-reduction/medicare-levy-reduction-family-income",
+      "sourceURL": "https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/medicare-levy-reduction/medicare-levy-reduction-family-income",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "au-immunisation-requirements",
+      "category": "healthFood",
+      "name": "Immunisation requirements for family payments",
+      "summary": "Your child must meet immunisation requirements for you to get Child Care Subsidy and the full rate of Family Tax Benefit Part A. Services Australia checks the Australian Immunisation Register for you.",
+      "value": null,
+      "whoQualifies": [
+        "Children and young people under 20 must do one of these: follow the early childhood vaccination schedule from the Department of Health, Disability and Ageing, be on an approved catch-up schedule, or have a medical contraindication or natural immunity recorded on the Australian Immunisation Register.",
+        "If your child stops meeting the requirements while you get Child Care Subsidy, you have 63 days to meet them again. If you don't, the subsidy stops and you need a new claim.",
+        "Family Tax Benefit Part A can be cut by up to A$36.54 a fortnight for each child who doesn't meet the requirements.",
+        "You don't need to tell Services Australia when your child is vaccinated. They get the details from the Register."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Give the child's Medicare card number and Individual Reference Number when you claim. Tell Services Australia if your child can't get a Medicare card.",
+        "If vaccines were missed, talk to a vaccination provider such as a GP or community health clinic about a catch-up schedule.",
+        "If your child was vaccinated overseas, take translated evidence to a vaccination provider in Australia. They update the Register."
+      ],
+      "documents": [
+        "Your child's immunisation history statement (shows what is on the Register)"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/what-are-immunisation-requirements?context=22151",
+      "sourceURL": "https://www.servicesaustralia.gov.au/what-are-immunisation-requirements?context=22151",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "au-child-dental-benefits-schedule",
+      "category": "healthFood",
+      "name": "Child Dental Benefits Schedule",
+      "summary": "Covers part or all of the cost of some basic dental services for children. You don't apply. Services Australia sends a letter if your child is eligible.",
+      "value": {
+        "text": "Up to A$1,158 for each eligible child over 2 calendar years for basic dental services."
+      },
+      "whoQualifies": [
+        "Your child is eligible for Medicare and is aged 0 to 17 for at least one day in the calendar year.",
+        "You, or your child, get an eligible payment at least once in that calendar year. For a child's parent or carer these include Family Tax Benefit Part A, Parenting Payment and Double Orphan Pension.",
+        "Covered services include check-ups, X-rays, cleaning, fissure sealing, fillings, root canals and extractions.",
+        "Not covered: orthodontic work, cosmetic work, and any dental services in a hospital."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You don't need to apply or register. If your child is eligible, Services Australia sends you a letter.",
+        "Read the 'How to use' and 'How to claim' pages on Services Australia before booking dental care."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/child-dental-benefits-schedule",
+      "sourceURL": "https://www.servicesaustralia.gov.au/whats-covered-child-dental-benefits-schedule",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "au-parenting-payment",
+      "category": "housingHardship",
+      "name": "Parenting Payment",
+      "summary": "Income support for the main carer of a young child. It has an income and assets test. It is separate from Family Tax Benefit and Parental Leave Pay.",
+      "value": {
+        "text": "Up to A$1,037.50 a fortnight if single, plus a pension supplement of A$30.70. Up to A$755.10 a fortnight if partnered. Rates from 20 September 2026. Energy Supplement is also paid, and you may get Rent Assistance."
+      },
+      "whoQualifies": [
+        "Single: you are the principal carer of a child under 14. If your youngest child is 6 or older, you must meet mutual obligation requirements unless you get an exemption.",
+        "Partnered: you are the principal carer of a child under 6.",
+        "You meet the residence rules, the assets test and are under the income limits.",
+        "Only one parent or carer in a couple is paid Parenting Payment."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Follow the claim steps on the Services Australia Parenting Payment page.",
+        "You don't need a separate claim for Rent Assistance. Services Australia assesses it when you claim."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Rates are updated on 20 March and 20 September each year",
+          "date": null,
+          "repeatEveryMonths": 6
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/parenting-payment",
+      "sourceURL": "https://www.servicesaustralia.gov.au/how-much-parenting-payment-you-can-get",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "au-carer-allowance",
+      "category": "housingHardship",
+      "name": "Carer Allowance",
+      "summary": "A fortnightly payment for people who give daily care and attention to someone who needs it, in their home or the carer's home. There is an income test but no assets test.",
+      "value": {
+        "text": "A$162.60 a fortnight (A$168.90 from 1 January 2027). It is not taxed and is a set rate.",
+        "annualMinorUnitsLow": 422760,
+        "annualMinorUnitsHigh": 439140
+      },
+      "whoQualifies": [
+        "You meet the residence rules and give daily care and attention to someone who needs it, in their home or yours.",
+        "Your and your partner's combined adjusted taxable income is less than A$250,000 a year. There is no income test for the person you care for.",
+        "If you care for someone younger than 16, you also get a Health Care Card.",
+        "If you share care with another carer who isn't your partner and also claims, you may get a part payment."
+      ],
+      "rules": [
+        {
+          "attribute": "householdIncomeMinor",
+          "comparison": "atMost",
+          "label": "Your and your partner's combined income is under A$250,000 a year",
+          "number": 24999999
+        },
+        {
+          "attribute": "disabilityInFamily",
+          "comparison": "isTrue",
+          "label": "Someone in your family needs daily care because of disability or a medical condition"
+        }
+      ],
+      "howToApply": [
+        "Follow the claim steps on the Services Australia Carer Allowance page."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "The rate is adjusted on 1 January each year",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/carer-allowance",
+      "sourceURL": "https://www.dss.gov.au/system/files/documents/2026-11/rates-list-1-january-2027.pdf",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": "If you get Carer Allowance for a period that includes 1 July, Carer Supplement is paid automatically. So is Child Disability Assistance Payment if you care for a child with disability or a severe medical condition.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "maybeBands": [],
+      "oftenMissed": true
+    },
+    {
+      "id": "au-carer-payment",
+      "category": "housingHardship",
+      "name": "Carer Payment",
+      "summary": "Income support for people who give constant care to someone with a disability or medical condition, or an adult who is frail aged. It has an income and assets test.",
+      "value": {
+        "text": "Up to A$1,237.70 a fortnight for a single person (basic rate A$1,135.40 plus supplements), or A$933.00 each for a couple, from 20 September 2026."
+      },
+      "whoQualifies": [
+        "You and the person you care for are Australian residents, and you both meet income and assets tests.",
+        "You give constant care to someone with a disability or severe medical condition, or an adult who is frail aged. They must need care for at least 6 months, or you care for someone at the end of their life.",
+        "You can get Carer Allowance too, and you can claim both together.",
+        "You can also get it if you care for a child with a severe disability or medical condition for a short time, or on and off."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Follow the claim steps on the Services Australia Carer Payment page."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Rates are updated on 20 March and 20 September each year",
+          "date": null,
+          "repeatEveryMonths": 6
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/carer-payment",
+      "sourceURL": "https://www.servicesaustralia.gov.au/how-much-carer-payment-you-can-get",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "au-rent-assistance",
+      "category": "housingHardship",
+      "name": "Rent Assistance",
+      "summary": "Extra help with rent for people who get an eligible payment such as Family Tax Benefit Part A above the base rate or Parenting Payment. You don't apply separately.",
+      "value": {
+        "text": "With Family Tax Benefit: up to A$263.06 a fortnight with 1 or 2 children, or A$297.36 with 3 or more. You get 75 cents for each dollar of rent above a minimum amount."
+      },
+      "whoQualifies": [
+        "You get an eligible payment, such as Family Tax Benefit Part A at more than the base rate, Parenting Payment or Carer Payment.",
+        "You live in an eligible type of accommodation and pay rent or an eligible accommodation cost.",
+        "You pay more than the minimum amount of rent. For a couple with children it is A$306.60 a fortnight, and for a single parent A$207.34."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You don't need to apply. Services Australia checks if you can get Rent Assistance when you claim an eligible payment or update your address and accommodation details.",
+        "Services Australia may ask for proof of your rent."
+      ],
+      "documents": [
+        "Proof of your rent or accommodation costs, if asked"
+      ],
+      "keyDates": [
+        {
+          "label": "Rates are updated on 20 March and 20 September each year",
+          "date": null,
+          "repeatEveryMonths": 6
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/rent-assistance",
+      "sourceURL": "https://www.servicesaustralia.gov.au/how-much-rent-assistance-you-can-get",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2",
+        "b3"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "au-energy-supplement",
+      "category": "housingHardship",
+      "name": "Energy Supplement",
+      "summary": "A small extra payment toward energy costs, added to some payments you already get. You don't apply for it.",
+      "value": {
+        "text": "The amount depends on your circumstances and the payment you get. It is not taxed."
+      },
+      "whoQualifies": [
+        "You live in Australia and get an income support payment or ABSTUDY Living Allowance.",
+        "Family Tax Benefit: you only get Energy Supplement with it if you were eligible for Family Tax Benefit on or before 19 September 2016, without a break in eligibility.",
+        "If you became eligible for Family Tax Benefit after 19 September 2016, you only get Energy Supplement if you also get an income support payment or ABSTUDY Living Allowance.",
+        "If your payment stops, your Energy Supplement stops too."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You don't need to apply. Services Australia includes it with your regular payment."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.servicesaustralia.gov.au/energy-supplement",
+      "sourceURL": "https://www.servicesaustralia.gov.au/who-can-get-energy-supplement",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": false
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1"
+    ],
+    "middleBandIDs": [
+      "b2",
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "au-note-ftb-a",
+        "topEarner": [],
+        "bandIDs": [
+          "b2",
+          "b3",
+          "b4",
+          "b5"
+        ],
+        "title": "Family Tax Benefit Part A reduces",
+        "text": "For 2026-27 it reduces by 20 cents for each dollar of family income over A$69,131, and by 30 cents over A$123,078, until nothing is paid."
+      },
+      {
+        "id": "au-note-ccs",
+        "topEarner": [],
+        "bandIDs": [
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "title": "Child Care Subsidy falls as income rises",
+        "text": "For 2026-27 the standard rate is 90% up to A$88,520 of family income, then 1% less for every A$5,000, reaching nothing at A$538,520."
+      }
+    ]
+  }
+}

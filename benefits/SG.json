@@ -1,0 +1,576 @@
+{
+  "code": "SG",
+  "name": "Singapore",
+  "currency": "SGD",
+  "tabLabel": "Government support",
+  "incomeBands": [
+    { "id": "b1", "label": "Under S$30,000 a year", "minMinor": 0, "maxMinor": 3000000 },
+    { "id": "b2", "label": "S$30,000 to S$72,000 a year", "minMinor": 3000000, "maxMinor": 7200000 },
+    { "id": "b3", "label": "S$72,000 to S$144,000 a year", "minMinor": 7200000, "maxMinor": 14400000 },
+    { "id": "b4", "label": "S$144,000 to S$180,000 a year", "minMinor": 14400000, "maxMinor": 18000000 },
+    { "id": "b5", "label": "S$180,000 to S$250,000 a year", "minMinor": 18000000, "maxMinor": 25000000 },
+    { "id": "b6", "label": "S$250,000 to S$400,000 a year", "minMinor": 25000000, "maxMinor": 40000000 },
+    { "id": "b7", "label": "S$400,000 a year or more", "minMinor": 40000000, "maxMinor": null }
+  ],
+  "regionNote": "These schemes apply across Singapore. Most are for Singapore citizen children. The Baby Bonus Scheme and Large Families Scheme are due to be replaced by the SG Child Support Package from April 2027.",
+  "portalURL": "https://www.life.gov.sg/family-parenting",
+  "verifiedOn": "2026-11-28",
+  "schemes": [
+    {
+      "id": "sg-child-support-package",
+      "category": "cashPerChild",
+      "name": "SG Child Support Package",
+      "summary": "Support for every Singapore citizen child aged 17 and below, from birth. It gives cash, a Child Development Account and a Post-Secondary Education Account top-up. It replaces the Baby Bonus Scheme and Large Families Scheme. Payouts begin in April 2027.",
+      "value": {
+        "text": "A Baby Gift of S$10,000 for children born on or after 1 April 2027 (paid in 2 tranches within 12 months of birth), Child Credits of S$2,000 a year for children aged 1 to 16, a CDA First Step Grant of S$5,000 for children born on or after 1 April 2027, and a one-off S$10,000 top-up to the Post-Secondary Education Account (paid in June of the year the child turns 17). Children born before 1 April 2027 keep what they already have, with a Baby Gift top-up to S$10,000 if they get the Baby Bonus Cash Gift."
+      },
+      "whoQualifies": [
+        "The child is a Singapore citizen and is 17 or younger.",
+        "Each Singapore citizen child gets the same support, whatever their birth order.",
+        "Children in the Baby Bonus Scheme move across automatically from April 2027."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 215,
+          "label": "You have a child aged 17 or younger (the child must also be a Singapore citizen)"
+        }
+      ],
+      "howToApply": [
+        "Born on or after 1 April 2027: enrol through birth registration on LifeSG. If the birth is already registered, or the child is a new citizen or adopted, enrol separately.",
+        "Born before 1 April 2027 and already in the Baby Bonus Scheme: no action is needed. The child moves across automatically in April 2027.",
+        "Born before 1 April 2027 and not in the Baby Bonus Scheme: enrol in the Baby Bonus Scheme first, through birth registration or separately. The child then moves across in April 2027. The official page shows different start years for this group, so check the dates for your child on LifeSG.",
+        "Set up the child's PayNow ID (the child's NRIC or birth certificate number) before 1 April 2027. It must link to a bank account in the child's name, or a joint account with a parent such as a Child Savings Account. Do not link it to the CDA."
+      ],
+      "documents": [
+        "Child's NRIC or birth certificate number",
+        "A bank account in the child's name, or a joint account with a parent"
+      ],
+      "keyDates": [
+        {
+          "label": "Set up the child's PayNow ID before payouts begin in April 2027",
+          "date": "2027-04-01",
+          "repeatEveryMonths": null
+        },
+        {
+          "label": "Last day to keep saving toward an existing CDA co-matching cap (all caps become S$5,000 from 1 October 2027)",
+          "date": "2027-09-30",
+          "repeatEveryMonths": null
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.life.gov.sg/family-parenting/benefits-support/sg-child-support-package",
+      "sourceURL": "https://www.life.gov.sg/family-parenting/benefits-support/sg-child-support-package",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "This replaces the Baby Bonus Scheme and Large Families Scheme. Until April 2027 children can still enrol in the Baby Bonus Scheme.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "sg-baby-bonus",
+      "category": "cashPerChild",
+      "name": "Baby Bonus Scheme",
+      "summary": "Cash and savings help for Singapore citizen children of married parents: a Cash Gift paid every six months, plus a Child Development Account with a First Step Grant and co-matching. The SG Child Support Package replaces it from April 2027.",
+      "value": {
+        "text": "For children born on or after 14 February 2023: a Cash Gift of S$11,000 for the first and second child or S$13,000 for the third and later child, paid every 6 months until the child is 6.5 years old. Plus a CDA First Step Grant of S$5,000 (S$10,000 for third and later children born from 18 February 2025) and government co-matching of up to S$4,000 (first child), S$7,000 (second), S$9,000 (third and fourth) or S$15,000 (fifth and later)."
+      },
+      "whoQualifies": [
+        "The child is a Singapore citizen at birth, or becomes one before turning 12.",
+        "For the Cash Gift, the parents must be lawfully married.",
+        "The child is 12 years old or younger.",
+        "If the child was not a Singapore citizen at birth, the benefits may be pro-rated."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Register the birth on LifeSG. The Baby Bonus application is part of birth registration.",
+        "If the birth is already registered, or the child is a new citizen or adopted, apply for the Baby Bonus Scheme separately.",
+        "The parent who applies becomes the CDA trustee and the Child Savings Account joint holder, with a bank such as POSB/DBS, OCBC or UOB."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "The SG Child Support Package starts replacing the Baby Bonus Scheme (from April 2027)",
+          "date": "2027-04-01",
+          "repeatEveryMonths": null
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.life.gov.sg/family-parenting/benefits-support/baby-bonus-scheme",
+      "sourceURL": "https://www.life.gov.sg/family-parenting/benefits-support/baby-bonus-scheme",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Children in the Baby Bonus Scheme move automatically to the SG Child Support Package in April 2027.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "sg-large-families-scheme",
+      "category": "cashPerChild",
+      "name": "Large Families Scheme",
+      "summary": "Extra help for families with a third or later Singapore citizen child born on or after 18 February 2025. It adds to the Baby Bonus Scheme. It is being replaced by the SG Child Support Package from April 2027.",
+      "value": {
+        "text": "A CDA First Step Grant of S$10,000 (S$5,000 more than usual), a S$5,000 Large Family MediSave Grant (paid to the mother's MediSave account), and Large Family LifeSG Credits of S$1,000 a year for each eligible child from the year they turn 1 to the year they turn 6. The page says the increased First Step Grant ends from April 2027 and there are no LifeSG Credits payouts in 2027."
+      },
+      "whoQualifies": [
+        "A third or later Singapore citizen child born on or after 18 February 2025.",
+        "The child must be enrolled in the Baby Bonus Scheme. No separate registration is needed.",
+        "Families must meet eligibility by 1 March each year for the April LifeSG Credits."
+      ],
+      "rules": [
+        {
+          "attribute": "childCount",
+          "comparison": "atLeast",
+          "number": 3,
+          "label": "You have three or more children (the third or later child must be a Singapore citizen born on or after 18 February 2025)"
+        }
+      ],
+      "howToApply": [
+        "Enrol the child in the Baby Bonus Scheme. No separate application is needed for the Large Families Scheme."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Be eligible by 1 March each year for the April Large Family LifeSG Credits",
+          "date": null,
+          "repeatEveryMonths": 12
+        },
+        {
+          "label": "The increased First Step Grant ends (from April 2027) and there are no Large Family LifeSG Credits payouts in 2027",
+          "date": "2027-04-01",
+          "repeatEveryMonths": null
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.life.gov.sg/family-parenting/benefits-support/large-families-scheme",
+      "sourceURL": "https://www.life.gov.sg/family-parenting/benefits-support/large-families-scheme",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "The SG Child Support Package replaces this scheme. The page says more details on support for large families will come later.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "sg-government-paid-maternity-leave",
+      "category": "parentalLeave",
+      "name": "Government-Paid Maternity Leave",
+      "summary": "16 weeks of paid maternity leave for working mothers of Singapore citizen children. The employer pays the mother and claims part of the cost back from the Government. How much it repays depends on the birth order.",
+      "value": {
+        "text": "16 weeks of paid maternity leave. For the first and second child the Government repays the employer for the last 8 weeks, up to S$20,000. For the third and later child it repays all 16 weeks, up to S$40,000."
+      },
+      "whoQualifies": [
+        "Your child is a Singapore citizen.",
+        "Employees: you have served your employer for a continuous period of at least 3 months before the birth.",
+        "Self-employed: you have been engaged in your work for at least 3 continuous months and have lost income during the leave.",
+        "Give your employer at least 4 weeks' notice before going on leave, or tell them as soon as you can after delivery. Without notice you may get only half the payment, unless you have a good reason."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer about the leave and the expected date of birth.",
+        "Your employer pays you during the leave and then claims reimbursement from the Government, up to S$10,000 for each 4 weeks."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.mom.gov.sg/employment-practices/leave/maternity-leave/eligibility-and-entitlement",
+      "sourceURL": "https://www.mom.gov.sg/employment-practices/leave/maternity-leave/eligibility-and-entitlement",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "sg-government-paid-paternity-leave",
+      "category": "parentalLeave",
+      "name": "Government-Paid Paternity Leave",
+      "summary": "Four weeks of paid paternity leave for working fathers of Singapore citizen children born, due or placed for adoption on or after 1 April 2025. The employer pays, then claims money back from the Government.",
+      "value": {
+        "text": "4 weeks of paid paternity leave. The Government repays the employer up to S$2,500 a week, or S$10,000 in total."
+      },
+      "whoQualifies": [
+        "Your child is a Singapore citizen.",
+        "You are, or have been, lawfully married to the child's mother between conception and birth, or you marry her within 12 months after the birth.",
+        "Employees: you have served your employer for a continuous period of at least 3 months before the birth.",
+        "The child was born, is due, or is formally intended for adoption on or after 1 April 2025. Earlier cases get 2 weeks, plus 2 more if the employer allows it."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Give your employer 4 weeks' notice before starting the leave. Your employer may agree to a shorter notice period.",
+        "Your employer pays you during the leave and claims reimbursement from the Government.",
+        "Take 4 continuous weeks within 16 weeks after the birth. By agreement with your employer, you can instead take the 4 weeks, or split them into working days, within 12 months after the birth."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.mom.gov.sg/employment-practices/leave/paternity-leave",
+      "sourceURL": "https://www.mom.gov.sg/employment-practices/leave/paternity-leave",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "sg-shared-parental-leave",
+      "category": "parentalLeave",
+      "name": "Shared Parental Leave",
+      "summary": "Extra paid leave that parents of Singapore citizen children share between them. It is 6 weeks for children born from 1 April 2025 to 31 March 2026, and 10 weeks for children born from 1 April 2026.",
+      "value": {
+        "text": "6 weeks of shared leave for children born 1 April 2025 to 31 March 2026, or 10 weeks for children born from 1 April 2026. The Government repays the employer up to S$2,500 a week for each parent's allocated weeks."
+      },
+      "whoQualifies": [
+        "The child is a Singapore citizen.",
+        "Employees: at least 3 continuous months of service before the birth. Self-employed: at least 3 continuous months in your work before the birth and lost income during the leave.",
+        "All mothers are eligible.",
+        "Fathers are eligible if they are, or were, lawfully married to the child's mother between conception and birth, or within 12 months after the birth.",
+        "Adoptive parents can qualify if the formal intent to adopt is on or after 1 April 2025 and the child is under 12 months old on that date."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Agree with the other parent how the weeks are shared.",
+        "Give your employer 4 weeks' notice, unless your employer is happy with a shorter notice period.",
+        "Your employer pays you during the leave and then claims the money back from the Government."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Take Shared Parental Leave within 12 months of the birth. If you and your employer do not agree another plan, take it as one continuous block within 26 weeks of the birth",
+          "date": null,
+          "repeatEveryMonths": null
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.mom.gov.sg/employment-practices/leave/shared-parental-leave",
+      "sourceURL": "https://www.mom.gov.sg/employment-practices/leave/shared-parental-leave",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "sg-infant-childcare-subsidies",
+      "category": "childcare",
+      "name": "Infant and Childcare Subsidies",
+      "summary": "Monthly help with fees at ECDA-licensed infant care and childcare centres for Singapore citizen children. Every child gets a Basic Subsidy. Working families under an income ceiling can get an Additional Subsidy as well.",
+      "value": {
+        "text": "Basic Subsidy for a working applicant: S$600 a month for infant care and S$300 for childcare. If the applicant is not working it is S$150 for either. Additional Subsidy for a working applicant: up to S$710 a month for infant care and up to S$467 for childcare.",
+        "annualMinorUnitsLow": 180000,
+        "annualMinorUnitsHigh": 1572000
+      },
+      "whoQualifies": [
+        "The child is a Singapore citizen enrolled in an ECDA-licensed infant care or childcare centre.",
+        "Additional Subsidy: the main applicant (the mother, or the single father in divorced, separated or widowed cases) is working at least 56 hours a month.",
+        "Additional Subsidy: gross monthly household income of S$12,000 or less, or per capita income of S$3,000 or less. The per capita test applies to households of 5 or more related members at the same address.",
+        "The child must attend at least one day in the month to get the subsidy for that month.",
+        "Childcare families with household income of S$6,000 a month or less, or per capita income of S$1,500 or less, get full childcare subsidies even if the applicant is not working. Infant care is not covered by this.",
+        "Other non-working applicants can apply for time-limited Special Approval if they cannot work for a listed reason."
+      ],
+      "rules": [],
+      "howToApply": [
+        "The preschool helps you apply when your child enrols.",
+        "You can ask for a reassessment if your family's circumstances change.",
+        "Estimate your subsidy with the LifeSG preschool search, logging in with Singpass."
+      ],
+      "documents": [
+        "Singpass login",
+        "Proof of work and household income if the preschool asks for it"
+      ],
+      "keyDates": [
+        {
+          "label": "Additional Subsidy ceilings rise to S$15,000 household income or S$3,400 per capita",
+          "date": "2027-01-01",
+          "repeatEveryMonths": null
+        },
+        {
+          "label": "Full childcare subsidy for non-working applicants: ceilings rise to S$7,500 household income or S$1,700 per capita",
+          "date": "2027-01-01",
+          "repeatEveryMonths": null
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.ecda.gov.sg/parents/preschool-subsidies/infant-and-childcare-subsidy-scheme/overview",
+      "sourceURL": "https://www.ecda.gov.sg/parents/preschool-subsidies/infant-and-childcare-subsidy-scheme/overview",
+      "lastChecked": "2026-11-28",
+      "regionNote": null,
+      "interactionNote": "From 1 January 2027 the household income limit rises to S$15,000 a month (S$3,400 per person).",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4",
+        "b5",
+        "b6",
+        "b7"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "sg-qualifying-child-relief",
+      "category": "taxRelief",
+      "name": "Qualifying Child Relief and Child Relief (Disability)",
+      "summary": "A tax relief for parents who maintain a child. It lowers the income that is taxed. The relief is higher for a child with a disability.",
+      "value": {
+        "text": "S$4,000 relief per child, or S$7,500 per child under Child Relief (Disability)."
+      },
+      "whoQualifies": [
+        "You maintain the child, who is unmarried and is your child by birth, a stepchild or legally adopted.",
+        "The child is below 16, or is 16 or older and studying full-time at a university, college or other educational institution at some point in the year.",
+        "The child's annual income is not more than S$8,000 (from Year of Assessment 2025). Scholarships and bursaries do not count.",
+        "You can share the relief with your spouse or ex-spouse, but the total claimed must not go above the amount per child."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Log in to the myTax Portal with Singpass or SFA. Go to File Income Tax Return, then Deductions, Tax Reliefs and Rebates, and add the child's details.",
+        "On paper, complete the Child Relief item on Form B1 or B and the child's particulars in Appendix 2."
+      ],
+      "documents": [
+        "Child's particulars",
+        "For a first Child Relief (Disability) claim: keep a medical report or disability association letter, and send it only if IRAS asks"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/qualifying-child-relief-(qcr)-child-relief-(disability)",
+      "sourceURL": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/qualifying-child-relief-(qcr)-child-relief-(disability)",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Qualifying Child Relief is allowed first. The combined child relief cap is S$50,000 per child, and an overall personal relief cap of S$80,000 applies.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "sg-working-mothers-child-relief",
+      "category": "taxRelief",
+      "name": "Working Mother's Child Relief",
+      "summary": "A tax relief for working mothers who are married, divorced or widowed. The amount depends on the order of the child. It is on top of Qualifying Child Relief.",
+      "value": {
+        "text": "For children born or adopted on or after 1 January 2024: S$8,000 for the first child, S$10,000 for the second and S$12,000 for the third and later. For earlier births: 15%, 20% or 25% of the mother's earned income by child order."
+      },
+      "whoQualifies": [
+        "You are a working mother who is married, divorced or widowed. Single or male taxpayers are not eligible.",
+        "You have taxable earned income from employment, pensions, a trade or business, or a profession or vocation.",
+        "The child is a Singapore citizen as at 31 December of the year before the Year of Assessment, and meets all Qualifying Child Relief conditions.",
+        "The amount depends on when the child became a Singapore citizen, not just on the birth date."
+      ],
+      "rules": [],
+      "howToApply": [
+        "On the myTax Portal, go to File Income Tax Return, then Deductions, Tax Reliefs and Rebates. Add the child and choose Yes for Claim Working Mother's Child Relief.",
+        "On paper, mark Y in the Claim for WMCR column on Form B1 or B. IRAS works out the amount."
+      ],
+      "documents": [
+        "Child's particulars"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/working-mother's-child-relief-(wmcr)",
+      "sourceURL": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/working-mother's-child-relief-(wmcr)",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Qualifying Child Relief is allowed first. Total WMCR is capped at 100% of the mother's earned income, the combined child relief cap is S$50,000 per child, and an overall personal relief cap of S$80,000 applies.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "sg-medisave-grant-newborns",
+      "category": "healthFood",
+      "name": "MediSave Grant for Newborns",
+      "summary": "A grant paid into a Singapore citizen baby's MediSave account. All Singapore citizen babies are also covered by MediShield Life automatically, for life.",
+      "value": {
+        "text": "S$5,000 paid into the baby's MediSave account for babies born after 1 April 2025."
+      },
+      "whoQualifies": [
+        "The baby is a Singapore citizen.",
+        "The baby was born after 1 April 2025 (MOH's wording for the S$5,000 amount).",
+        "The grant is paid into the baby's MediSave account."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask the Ministry of Health or the CPF Board how the grant reaches your baby's MediSave account. The page does not list an application step."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/marriage-and-parenthood-schemes/",
+      "sourceURL": "https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/marriage-and-parenthood-schemes/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "A third or later child under the Large Families Scheme can also get a separate S$5,000 Large Family MediSave Grant.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "sg-medisave-maternity-package",
+      "category": "healthFood",
+      "name": "MediSave Maternity Package",
+      "summary": "Lets mothers use MediSave savings for pregnancy and delivery costs, up to set limits for check-ups, the delivery and the hospital stay.",
+      "value": {
+        "text": "Up to S$900 for pre-delivery medical expenses, S$1,120 to S$2,770 for surgery depending on the procedure, and hospital stay of up to S$1,130 a day for the first 2 days and up to S$400 a day from the third day."
+      },
+      "whoQualifies": [
+        "A mother with MediSave savings, for pregnancy and delivery care.",
+        "The page lists the package for obstetrics cases from 1 November 2016."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask the hospital or clinic about using MediSave for your care.",
+        "Check the withdrawal limits with MOH or CPF Board for your delivery type."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/marriage-and-parenthood-schemes/",
+      "sourceURL": "https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/marriage-and-parenthood-schemes/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "sg-edusave",
+      "category": "cashPerChild",
+      "name": "Edusave Account",
+      "summary": "A savings account for Singapore citizen children, topped up by the Government each year from primary school to the end of secondary school. It pays for approved school fees and enrichment.",
+      "value": {
+        "text": "An annual contribution of S$230 for primary school students and S$290 for secondary school students.",
+        "annualMinorUnitsLow": 23000,
+        "annualMinorUnitsHigh": 29000
+      },
+      "whoQualifies": [
+        "The student is a Singapore citizen. The Edusave account is created automatically.",
+        "Students in MOE-funded schools get contributions from the start of primary school until they finish secondary school.",
+        "Singapore citizen students not in MOE-funded schools get contributions from ages 7 to 16. This includes madrasah students, students in privately-funded schools, home-schooled children and children living overseas."
+      ],
+      "rules": [],
+      "howToApply": [
+        "No application is needed. Contributions go into the account automatically.",
+        "Use the money for approved fees and enrichment programmes through the school."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.moe.gov.sg/financial-matters/edusave-account/overview",
+      "sourceURL": "https://www.moe.gov.sg/financial-matters/edusave-account/overview",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "sg-moe-financial-assistance",
+      "category": "housingHardship",
+      "name": "MOE Financial Assistance Scheme",
+      "summary": "Help from the Ministry of Education with school fees and other school expenses for Singapore citizens in financial need.",
+      "value": null,
+      "whoQualifies": [
+        "Singapore citizens in financial need.",
+        "Eligibility depends on the type of school or institution the student attends: government and government-aided schools, special education schools, independent schools, specialised schools, and government-funded post-secondary institutions.",
+        "MOE Kindergartens, the School of the Arts and the Singapore Sports School run their own schemes."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Approach your child's school or institution, or use the eligibility checker and FAQs on the MOE page."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.moe.gov.sg/financial-matters/financial-assistance",
+      "sourceURL": "https://www.moe.gov.sg/financial-matters/financial-assistance",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "sg-kidstart",
+      "category": "housingHardship",
+      "name": "KidSTART",
+      "summary": "Support for families with fewer resources, from pregnancy. It includes one-to-one home visits that help parents with early childhood development, family bonding activities and extra help from community and corporate partners.",
+      "value": null,
+      "whoQualifies": [
+        "KidSTART is for families with fewer resources, from pregnancy to young children under 6 years old.",
+        "Eligibility criteria apply. Check them with KidSTART on 6908 0155 or contactus@kidstart.sg."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Use the Sign up now link on the KidSTART website (the Be a KidSTART Family page)."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.kidstart.sg",
+      "sourceURL": "https://www.kidstart.sg",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "sg-comcare-smta",
+      "category": "housingHardship",
+      "name": "ComCare Short-to-Medium-Term Assistance",
+      "summary": "Temporary help for families and people who cannot work for a while, or who earn a low income and need help with basic living costs.",
+      "value": null,
+      "whoQualifies": [
+        "For people who cannot work for a period of time, for example because of illness or caring duties, or who earn a low income and need help with basic living needs.",
+        "The Ministry of Social and Family Development uses a per capita household income of S$800 or less a month as its benchmark for ComCare assistance (raised from S$650 on 17 July 2023). Check with the agency whether other factors apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply through SupportGoWhere, the government's support finder. Use the Find Out More and Apply button on the ComCare page."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.msf.gov.sg/what-we-do/comcare",
+      "sourceURL": "https://www.msf.gov.sg/media-room/article/raising-of-per-capita-income-benchmark-for-comcare-assistance",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": true
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "sg-note-childcare",
+        "topEarner": [],
+        "bandIDs": [
+          "b3",
+          "b4"
+        ],
+        "title": "Childcare subsidy limit rises",
+        "text": "The additional subsidy is for gross household income up to S$12,000 a month now, and up to S$15,000 from 1 January 2027."
+      }
+    ]
+  }
+}

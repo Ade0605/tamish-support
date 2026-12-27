@@ -1,0 +1,197 @@
+{
+  "code": "JP",
+  "name": "Japan",
+  "currency": "JPY",
+  "tabLabel": "Benefits",
+  "incomeBands": [
+    {
+      "id": "b1",
+      "label": "Under ¥2,000,000",
+      "minMinor": 0,
+      "maxMinor": 2000000
+    },
+    {
+      "id": "b2",
+      "label": "¥2,000,000 to ¥3,500,000",
+      "minMinor": 2000000,
+      "maxMinor": 3500000
+    },
+    {
+      "id": "b3",
+      "label": "¥3,500,000 to ¥5,000,000",
+      "minMinor": 3500000,
+      "maxMinor": 5000000
+    },
+    {
+      "id": "b4",
+      "label": "¥5,000,000 to ¥7,000,000",
+      "minMinor": 5000000,
+      "maxMinor": 7000000
+    },
+    {
+      "id": "b5",
+      "label": "¥7,000,000 to ¥10,000,000",
+      "minMinor": 7000000,
+      "maxMinor": 10000000
+    },
+    {
+      "id": "b6",
+      "label": "¥10,000,000 to ¥15,000,000",
+      "minMinor": 10000000,
+      "maxMinor": 15000000
+    },
+    {
+      "id": "b7",
+      "label": "¥15,000,000 or more",
+      "minMinor": 15000000,
+      "maxMinor": null
+    }
+  ],
+  "regionNote": "A short guide to some of the main national support, not all of it. Official pages are mostly in Japanese. Local help is not listed.",
+  "portalURL": "https://www.gov-online.go.jp/tokusyu/jidoteate/",
+  "verifiedOn": "2026-11-29",
+  "schemes": [
+    {
+      "id": "jp-child-allowance",
+      "category": "cashPerChild",
+      "name": "Child allowance (jido teate)",
+      "summary": "A payment for each child up to the end of the school year in which they turn 18. There is no income limit.",
+      "value": {
+        "text": "Monthly: ¥15,000 under age 3, ¥10,000 from 3, and ¥30,000 for a third or later child"
+      },
+      "whoQualifies": [
+        "You are raising a child who lives in Japan."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to your city, ward, town or village office. Public servants apply through their employer."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov-online.go.jp/tokusyu/jidoteate/",
+      "sourceURL": "https://www.gov-online.go.jp/tokusyu/jidoteate/",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "jp-childbirth-lump-sum",
+      "category": "healthFood",
+      "name": "Childbirth and childcare lump-sum grant",
+      "summary": "A one-off amount from health insurance towards the cost of giving birth.",
+      "value": {
+        "text": "¥500,000 for each child"
+      },
+      "whoQualifies": [
+        "You are covered by Japanese health insurance."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your health insurer. It can often be paid straight to the hospital."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9eb39a0d-e312-445b-acc1-d7fad22147e9/eb0a1b7e/20250801-en-04.pdf",
+      "sourceURL": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9eb39a0d-e312-445b-acc1-d7fad22147e9/eb0a1b7e/20250801-en-04.pdf",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "jp-free-preschool",
+      "category": "childcare",
+      "name": "Free early education and childcare",
+      "summary": "Fees are free for ages 3 to 5 at kindergartens, nurseries and certified centres, and for under-3s in households that pay no resident tax.",
+      "value": {
+        "text": "Standard fees are free. Meals, transport and events can still be charged"
+      },
+      "whoQualifies": [
+        "Your child is aged 3 to 5 and attends a covered service.",
+        "Under-3s qualify if your household is exempt from resident tax. Some other services have monthly limits."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your municipality or the service."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.cfa.go.jp/policies/kokoseido/mushouka",
+      "sourceURL": "https://www.cfa.go.jp/policies/kokoseido/mushouka",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "jp-childcare-leave-benefit",
+      "category": "parentalLeave",
+      "name": "Childcare leave benefit",
+      "summary": "Pay while on childcare leave, for people in employment insurance.",
+      "value": {
+        "text": "67% of earlier pay for the first 180 days, then 50%, up to monthly limits"
+      },
+      "whoQualifies": [
+        "You are covered by employment insurance and meet its conditions."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Your employer usually applies through Hello Work."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://jsite.mhlw.go.jp/tokyo-roudoukyoku/content/contents/002758634.pdf",
+      "sourceURL": "https://jsite.mhlw.go.jp/tokyo-roudoukyoku/content/contents/002758634.pdf",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "jp-after-birth-support",
+      "category": "parentalLeave",
+      "name": "Extra support for leave after birth",
+      "summary": "A top-up for the first weeks of leave after a birth.",
+      "value": {
+        "text": "An extra 13% of daily pay for up to 28 days"
+      },
+      "whoQualifies": [
+        "You take leave soon after the birth and meet the conditions for both parents or the exceptions."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Your employer usually applies through Hello Work."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://jsite.mhlw.go.jp/fukui-roudoukyoku/content/contents/002163939.pdf",
+      "sourceURL": "https://jsite.mhlw.go.jp/fukui-roudoukyoku/content/contents/002163939.pdf",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": []
+  }
+}

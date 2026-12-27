@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "countries": [
+    {
+      "code": "AU",
+      "verifiedOn": "2026-12-21",
+      "sha256": "7822c5c91b79396dc7053375e831de53f83eadec1ada4ad88507e022574bd691"
+    },
+    {
+      "code": "CA",
+      "verifiedOn": "2026-12-21",
+      "sha256": "030247a5b961d6cce13056f9ad94a236670e4ff916c98a6d64a5eeaa06856757"
+    },
+    {
+      "code": "DE",
+      "verifiedOn": "2026-11-28",
+      "sha256": "25ec8b5baeb7785672657f6027d3ee3b02382a609704f1deae35330ba0bddb4d"
+    },
+    {
+      "code": "DK",
+      "verifiedOn": "2026-12-21",
+      "sha256": "6a7a3db423eb3a747a05a3527dcb07ed69012dde31c00633f9d903e43e381a11"
+    },
+    {
+      "code": "ES",
+      "verifiedOn": "2026-12-14",
+      "sha256": "5de2e4a1dc1300efec56443bb7064fb95a8909b0e7750039f8bea0dfdc3387bc"
+    },
+    {
+      "code": "FR",
+      "verifiedOn": "2026-12-21",
+      "sha256": "1bd3aa7423b94d5d7978a58e4794182f363569674fd224091310d49cd3c532fd"
+    },
+    {
+      "code": "GB",
+      "verifiedOn": "2026-12-27",
+      "sha256": "4cfe8c2dfbe53ac2e7984de1e9d54174dfc4286b0084ab1feaf6de0dd9501c46"
+    },
+    {
+      "code": "IE",
+      "verifiedOn": "2026-12-21",
+      "sha256": "860e6fbf65ba9a6d04a06b3c3765a91a777a4ff9572e843fbdc223d0c0293a3f"
+    },
+    {
+      "code": "IN",
+      "verifiedOn": "2026-11-28",
+      "sha256": "28d87a67ff1a7888fd2deb22e069934c894b1de1dc6405c38c3f2fd3ed571f38"
+    },
+    {
+      "code": "IT",
+      "verifiedOn": "2026-11-29",
+      "sha256": "343b5c14c780123c9548a39d931a9ede0f5c1ed3ab9449cd967a2a1ef0901481"
+    },
+    {
+      "code": "JP",
+      "verifiedOn": "2026-11-29",
+      "sha256": "afa9d5bfa8795c287deb1f5b99fb4891f29690b97b2012285c784f9075624799"
+    },
+    {
+      "code": "NG",
+      "verifiedOn": "2026-11-28",
+      "sha256": "77f0925cc8a52c86094c1e1bb30af023457eaaafc5cdb1e263edfbad84463f6c"
+    },
+    {
+      "code": "NL",
+      "verifiedOn": "2026-12-21",
+      "sha256": "78e333945815221d6f102ad8b72a411b0dacc8c510159bf817bc1b6617c6dd38"
+    },
+    {
+      "code": "NO",
+      "verifiedOn": "2026-11-29",
+      "sha256": "7e1a8e0aad8139d827355433e5a3e05f7ec3d7756dc907ac2186000b8371a928"
+    },
+    {
+      "code": "NZ",
+      "verifiedOn": "2026-11-28",
+      "sha256": "8a024281467800f44a0d125bfa604dc6daf2802820a23419363b5c4c3ac0e13f"
+    },
+    {
+      "code": "PL",
+      "verifiedOn": "2026-11-29",
+      "sha256": "7df9fe75b528948dc37847644859055cad54fdc133982d9f0b7c4c9448d09f50"
+    },
+    {
+      "code": "PT",
+      "verifiedOn": "2026-11-29",
+      "sha256": "4b5e10402d6d5a3ea9f0e4e2a175486332b1dc204a90a638d51dc8bce0c091a2"
+    },
+    {
+      "code": "SE",
+      "verifiedOn": "2026-12-21",
+      "sha256": "48b9db4f9a12c5b83e428607483688367823a23876e0a906e2dbc99709fab044"
+    },
+    {
+      "code": "SG",
+      "verifiedOn": "2026-11-28",
+      "sha256": "2e25660162a80a649e75b0d4142b320d4a1e6fa875f4010749ccb5c3c109cd34"
+    },
+    {
+      "code": "US",
+      "verifiedOn": "2026-12-21",
+      "sha256": "f2699a00022d76a6b4eca0491c00a83babb5abfe81195c0881f597cbcec93f31"
+    },
+    {
+      "code": "ZA",
+      "verifiedOn": "2026-11-28",
+      "sha256": "f4c39e6e2d797440ef0144eb20a91a77d02f933f355bf477952532cf498d8803"
+    }
+  ]
+}

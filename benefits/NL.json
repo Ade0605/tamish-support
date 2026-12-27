@@ -1,0 +1,616 @@
+{
+  "code": "NL",
+  "name": "Netherlands",
+  "currency": "EUR",
+  "tabLabel": "Family benefits",
+  "incomeBands": [
+    { "id": "b1", "label": "Under €24,150 a year", "minMinor": 0, "maxMinor": 2415000 },
+    { "id": "b2", "label": "€24,150 to €32,711", "minMinor": 2415000, "maxMinor": 3271100 },
+    { "id": "b3", "label": "€32,711 to €40,857", "minMinor": 3271100, "maxMinor": 4085700 },
+    { "id": "b4", "label": "€40,857 to €56,413", "minMinor": 4085700, "maxMinor": 5641300 },
+    { "id": "b5", "label": "€56,413 to €80,000", "minMinor": 5641300, "maxMinor": 8000000 },
+    { "id": "b6", "label": "€80,000 to €120,000", "minMinor": 8000000, "maxMinor": 12000000 },
+    { "id": "b7", "label": "€120,000 or more", "minMinor": 12000000, "maxMinor": null }
+  ],
+  "regionNote": "Your municipality (gemeente) runs extra help for low-income families, such as the kindpakket. What is offered differs by municipality.",
+  "portalURL": "https://www.rijksoverheid.nl/",
+  "verifiedOn": "2026-12-21",
+  "schemes": [
+    {
+      "id": "nl-kinderbijslag",
+      "category": "cashPerChild",
+      "name": "Kinderbijslag",
+      "summary": "Kinderbijslag is a payment from the SVB towards the cost of bringing up a child under 18. It is paid every quarter, after the quarter ends. The amount depends on the child's age.",
+      "value": {
+        "text": "Per child per quarter, from July 2026: €298.40 (age 0 to 5), €362.35 (age 6 to 11), €426.29 (age 12 to 17). From January to June 2026 it was €295.07, €358.30 and €421.53.",
+        "annualMinorUnitsLow": 119360,
+        "annualMinorUnitsHigh": 170516
+      },
+      "whoQualifies": [
+        "You are bringing up a child under 18.",
+        "The amount rises when the child turns 6 and again at 12. The SVB looks at the child's age on the first day of each quarter.",
+        "A child's own earnings do not change the kinderbijslag. Student finance from DUO does not affect it either.",
+        "Double kinderbijslag is possible for a child who needs intensive care at home, or whose living costs you pay elsewhere. See the separate entry."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 215,
+          "label": "You have a child under 18"
+        }
+      ],
+      "howToApply": [
+        "Register the birth with the municipality within 1 month. The municipality passes it to the SVB.",
+        "A few weeks later the SVB sends you a letter. Then apply online on the SVB website with your DigiD, or ask the SVB for a paper form.",
+        "If you already get kinderbijslag and your next child is born in the Netherlands, you need to do nothing. The SVB adjusts the amount.",
+        "Report the birth to the SVB yourself if the child was not born in the Netherlands, you live abroad, or you did not register the birth within 1 month. The same applies if you move here with your child or adopt."
+      ],
+      "documents": [
+        "Your citizen service number (BSN), which is your kinderbijslag number",
+        "DigiD to apply online"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 72,
+          "daysBefore": 30,
+          "title": "Kinderbijslag goes up",
+          "message": "Kinderbijslag goes up from the next quarter after your child turns 6."
+        },
+        {
+          "months": 144,
+          "daysBefore": 30,
+          "title": "Kinderbijslag goes up",
+          "message": "Kinderbijslag goes up again from the next quarter after your child turns 12."
+        }
+      ],
+      "officialURL": "https://www.svb.nl/nl/kinderbijslag",
+      "sourceURL": "https://www.svb.nl/nl/kinderbijslag/bedragen-betaaldagen/bedragen-kinderbijslag",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You need to get kinderbijslag for your child to get kindgebonden budget.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nl-kindgebonden-budget",
+      "category": "cashPerChild",
+      "name": "Kindgebonden budget",
+      "summary": "Kindgebonden budget is a yearly top-up for parents who get kinderbijslag, if their income and savings are not too high. Single parents get more, and the amount goes up when a child turns 12 and 16.",
+      "value": {
+        "text": "Depends on your income, number of children and whether you are a single parent. Use the proefberekening on toeslagen.nl for your amount."
+      },
+      "whoQualifies": [
+        "You receive kinderbijslag for your child, with the benefit in your name.",
+        "Your income and your partner's income are not too high. There is no single limit, because it depends on your family.",
+        "On 1 January 2027 your assets may not be above €119,122 (or €158,748 together with a toeslagpartner). For 2026 the limits were €146,011 and €184,633.",
+        "A single parent without a toeslagpartner gets more than a two-parent family.",
+        "The amount goes up after the month your child turns 12 and again at 16.",
+        "Special rules apply to co-parenting, a 16- or 17-year-old who no longer attends school, and living abroad."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 215,
+          "label": "You have a child under 18 (you must also get kinderbijslag for the child)"
+        }
+      ],
+      "howToApply": [
+        "Apply yourself in Mijn toeslagen on the Belastingdienst site.",
+        "If you already get kinderopvangtoeslag, huurtoeslag or zorgtoeslag, you do not need to apply. Dienst Toeslagen will tell you if you are entitled.",
+        "You can first check what you might get with the proefberekening on toeslagen.nl."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 144,
+          "daysBefore": 30,
+          "title": "Kindgebonden budget goes up",
+          "message": "Kindgebonden budget goes up after the month your child turns 12."
+        },
+        {
+          "months": 192,
+          "daysBefore": 30,
+          "title": "Kindgebonden budget goes up",
+          "message": "Kindgebonden budget goes up after the month your child turns 16."
+        }
+      ],
+      "officialURL": "https://www.belastingdienst.nl/wps/wcm/connect/nl/kindgebonden-budget/content/kan-ik-kindgebonden-budget-krijgen",
+      "sourceURL": "https://www.belastingdienst.nl/wps/wcm/connect/nl/kindgebonden-budget/content/kan-ik-kindgebonden-budget-krijgen",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": "Kindgebonden budget is only for the parent who has the kinderbijslag in their name.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "nl-dubbele-kinderbijslag",
+      "category": "housingHardship",
+      "name": "Dubbele kinderbijslag (double kinderbijslag)",
+      "summary": "Double kinderbijslag is possible for a child aged 3 to 18 with a disability who needs intensive care and lives at home, or for a child living elsewhere whose living, upbringing and education costs you pay.",
+      "value": {
+        "text": "A higher kinderbijslag for the child (the name means double). See svb.nl for current amounts."
+      },
+      "whoQualifies": [
+        "A child aged 3 to 18 with a disability who lives at home and needs intensive care. The CIZ assesses the care need and advises the SVB.",
+        "Since 1 July 2024 children with a Wlz indication get it automatically. It can be granted with up to 6 months of retroactive effect.",
+        "A child living elsewhere: it depends on the costs you pay for the child's living, upbringing and education. The SVB may ask about these costs. Extra conditions apply if the child lives away from home for education."
+      ],
+      "rules": [
+        {
+          "attribute": "disabilityInFamily",
+          "comparison": "isTrue",
+          "number": null,
+          "upper": null,
+          "text": null,
+          "label": "Your child needs intensive care or has a disability"
+        },
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "between",
+          "number": 36,
+          "upper": 215,
+          "label": "You have a child aged 3 to 18"
+        }
+      ],
+      "howToApply": [
+        "Ask the SVB about double kinderbijslag. The CIZ assesses the care need and advises the SVB.",
+        "Report changes in your family situation to the SVB."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.svb.nl/nl/kinderbijslag",
+      "sourceURL": "https://www.rijksoverheid.nl/vraag-en-antwoord/kinderbijslag/hoe-hoog-is-de-kinderbijslag",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nl-tegemoetkoming-scholieren",
+      "category": "cashPerChild",
+      "name": "Tegemoetkoming scholieren (school costs support, age 18 to 30)",
+      "summary": "A gift, not a loan, for pupils aged 18 to 30 in full-time school. It is paid by DUO. It consists of a basic payment (basistoelage) and, for some, an extra payment (aanvullende toelage).",
+      "value": {
+        "text": "A basistoelage plus possibly an aanvullende toelage. The amount depends on how the pupil lives. See DUO for amounts."
+      },
+      "whoQualifies": [
+        "The pupil is aged 18 to 30 (up to 20 in voortgezet speciaal onderwijs).",
+        "The pupil attends a full-time programme in the Netherlands, such as vwo, havo, vmbo, lwoo, praktijkonderwijs, vavo or vso.",
+        "The pupil has Dutch nationality. In certain cases other applicants may qualify.",
+        "The page gives no income conditions for this scheme."
+      ],
+      "rules": [],
+      "howToApply": [
+        "The pupil applies through DUO."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.rijksoverheid.nl/onderwerpen/voortgezet-onderwijs/vraag-en-antwoord/kan-ik-een-tegemoetkoming-schoolkosten-voor-scholieren-krijgen",
+      "sourceURL": "https://www.rijksoverheid.nl/onderwerpen/voortgezet-onderwijs/vraag-en-antwoord/kan-ik-een-tegemoetkoming-schoolkosten-voor-scholieren-krijgen",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nl-kinderopvangtoeslag",
+      "category": "childcare",
+      "name": "Kinderopvangtoeslag",
+      "summary": "Kinderopvangtoeslag is a government contribution to the cost of registered childcare for working parents. In 2027 it is 96% of the cost at household incomes up to €71,903.",
+      "value": {
+        "text": "2027: 96% of the cost up to an income of €71,903 (2026: €56,412). First child: falling to 39.1% from €179,459. Further children: falling to 69.7% from €243,877. Maximum hourly price in 2027: €11.60 (daycare), €10.31 (after-school care), €8.77 (gastouderopvang)."
+      },
+      "whoQualifies": [
+        "You and your toeslagpartner both work or study, and earn money from it. You do not need a permanent job.",
+        "The care is registered in the Landelijk Register Kinderopvang (LRK) and has an LRK number. Free care, such as an unpaid childminder, does not count.",
+        "Your child lives with you at the same address and both are registered there.",
+        "You pay part of the cost yourself (the eigen bijdrage). If you pay nothing, you have no right to the allowance.",
+        "You get it for up to 230 hours a month per child, for each calendar month the parent or partner worked (the one who worked least counts).",
+        "The government pays up to a maximum hourly price. You pay any amount above it. You must pay the care costs within 6 months after the end of the year they were made."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply as soon as possible, as soon as you have signed the contract with the childcare. Your child must already be born and have a citizen service number (BSN).",
+        "Apply within 3 months after the care starts, or you lose money."
+      ],
+      "documents": [
+        "Name and address of the childcare",
+        "LRK number of the location",
+        "Hours of care per month and the hourly price",
+        "Yearly income of you and your partner"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.belastingdienst.nl/wps/wcm/connect/nl/kinderopvangtoeslag/content/kan-ik-kinderopvangtoeslag-krijgen",
+      "sourceURL": "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/kinderopvangtoeslag/bedragen-kinderopvangtoeslag-2027",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ],
+      "maybeBands": [
+        "b5",
+        "b6",
+        "b7"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "nl-zwangerschaps-bevallingsverlof",
+      "category": "parentalLeave",
+      "name": "Zwangerschaps- en bevallingsverlof",
+      "summary": "Pregnant employees get at least 16 weeks of leave around the birth, with a zwangerschaps- en bevallingsuitkering from UWV. Your employer requests the benefit. The leave can be longer if your newborn is in hospital.",
+      "value": {
+        "text": "A UWV benefit during at least 16 weeks of leave"
+      },
+      "whoQualifies": [
+        "You are an employee. If you get a WW, Ziektewet or loongerelateerde WGA benefit from UWV, you also have a right to the benefit.",
+        "Self-employed people may be able to request a ZEZ benefit at UWV. The ZEZ benefit lasts at least 16 weeks.",
+        "The benefit lasts at least 16 weeks in total.",
+        "If your newborn is in hospital, your bevallingsverlof can be extended. The first 7 days of the hospital stay do not count towards the extra leave."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer you are pregnant at the latest 3 weeks before the pregnancy leave must start.",
+        "Ask your GP or midwife for a zwangerschapsverklaring showing the expected delivery date. Your employer requests the benefit from UWV.",
+        "If you get a WW, Ziektewet or loongerelateerde WGA benefit, request the benefit yourself from UWV at least 8 weeks before your due date.",
+        "If your baby is in hospital after the birth, the leave can be extended. Ask your employer, or UWV if you get a UWV benefit. You need a hospital statement."
+      ],
+      "documents": [
+        "Zwangerschapsverklaring from your GP or midwife showing the expected delivery date",
+        "Hospital statement, if your newborn is in hospital and you want extra leave"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.uwv.nl/nl/zwangerschapsverlof-bevallingsverlof/zwanger-loondienst",
+      "sourceURL": "https://www.uwv.nl/nl/zwangerschapsverlof-bevallingsverlof/zwanger-loondienst",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nl-geboorteverlof",
+      "category": "parentalLeave",
+      "name": "Geboorteverlof (birth leave for partners)",
+      "summary": "Partners who work for an employer get one week of paid birth leave, equal to their usual weekly working hours. The employer keeps paying the full salary. It must be taken within 4 weeks of the birth.",
+      "value": {
+        "text": "One week of leave, with full salary paid by your employer"
+      },
+      "whoQualifies": [
+        "You are the partner of the person who gave birth and you work as an employee.",
+        "The leave equals the number of hours you work in a week. For example, 5 days of 6 hours is 30 hours.",
+        "Your employer pays your salary in full during this leave.",
+        "You choose which days to take, but all of them must fall within 4 weeks after the birth."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your employer for the leave. The page does not describe a set procedure."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.rijksoverheid.nl/themas/werk/geboorteverlof-en-partnerverlof/geboorteverlof-voor-partners",
+      "sourceURL": "https://www.rijksoverheid.nl/themas/werk/geboorteverlof-en-partnerverlof/geboorteverlof-voor-partners",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You must take this week before you can take aanvullend geboorteverlof.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nl-aanvullend-geboorteverlof",
+      "category": "parentalLeave",
+      "name": "Aanvullend geboorteverlof",
+      "summary": "Partners can take up to 5 more weeks of leave in the 6 months after the birth. Your employer pays no salary for it. Instead UWV pays a benefit of at most 70% of your daily wage.",
+      "value": {
+        "text": "Up to 5 weeks of leave. UWV benefit of at most 70% of your daily wage (up to 70% of the maximum daily wage)."
+      },
+      "whoQualifies": [
+        "You have an employment contract. Home helpers (alfahulp) and director-major shareholders (dga) can also qualify.",
+        "You have recognised the child, are married to or in a registered partnership with the mother, or live unmarried with the mother and share only housing and household costs.",
+        "You must first take your 1 week of geboorteverlof.",
+        "You must take the leave within 6 months of the birth. It can be one block or spread out. The maximum is 5 times your weekly working hours.",
+        "Your employer can change how the leave is taken up to 2 weeks before it starts, only for a serious business reason and after talking with you."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer at least 4 weeks before the leave starts, by letter or email. Say when it starts, how many weeks (1 to 5) and whether you spread the days. If you cannot give 4 weeks notice, for example after an early birth, tell your employer as soon as possible.",
+        "Your employer requests the UWV benefit, from 4 weeks before the leave to 4 weeks after the last leave day, using the child's birth date."
+      ],
+      "documents": [
+        "The child's birth date, which your employer needs for the UWV request"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 5,
+          "daysBefore": 14,
+          "title": "Aanvullend geboorteverlof",
+          "message": "Aanvullend geboorteverlof must be taken within 6 months of the birth."
+        }
+      ],
+      "officialURL": "https://www.rijksoverheid.nl/vraag-en-antwoord/zwangerschap-en-geboorte/aanvullend-geboorteverlof-aanvragen",
+      "sourceURL": "https://www.uwv.nl/nl/aanvullend-geboorteverlof/wanneer-aanvullend-geboorteverlof",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nl-ouderschapsverlof",
+      "category": "parentalLeave",
+      "name": "Ouderschapsverlof",
+      "summary": "Each parent can take up to 26 times their weekly working hours as ouderschapsverlof until the child is 8. Nine weeks taken in the child's first year are partly paid by UWV, at 70% of the daily wage.",
+      "value": {
+        "text": "9 weeks paid by UWV at 70% of your daily wage (up to 70% of the maximum daily wage) if taken in the child's first year. The rest is unpaid."
+      },
+      "whoQualifies": [
+        "Both parents who are employees have the right. Your own, adopted and recognised children count. Stepchildren, foster children and children you plan to adopt count too, if the child lives with you according to the population register.",
+        "You can take up to 26 times the hours you work in a week. For example 24 hours a week gives up to 624 hours.",
+        "The leave can be taken for a child up to 8 years old.",
+        "The paid part (9 weeks at 70%) must be taken within the child's first year of life. Twins give the right to two periods.",
+        "For stepchildren and foster children you can take the 9 paid weeks once."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 95,
+          "label": "You have a child under 8"
+        }
+      ],
+      "howToApply": [
+        "Ask your employer for the leave.",
+        "For the paid part, your employer can request the UWV benefit for you."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 9,
+          "daysBefore": 30,
+          "title": "Paid ouderschapsverlof",
+          "message": "The 9 weeks of paid ouderschapsverlof must be taken in your child's first year of life."
+        }
+      ],
+      "officialURL": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zwangerschap-en-geboorte/recht-op-ouderschapsverlof",
+      "sourceURL": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zwangerschap-en-geboorte/wanneer-heb-ik-recht-op-betaald-ouderschapsverlof",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nl-inkomensafhankelijke-combinatiekorting",
+      "category": "taxRelief",
+      "name": "Inkomensafhankelijke combinatiekorting (IACK)",
+      "summary": "The IACK is an income tax credit for working parents with a child under 12. In 2026 it is 11.45% of work income above €6,239, up to a maximum of €3,032.",
+      "value": {
+        "text": "2026: 11.45% of work income above €6,239, up to €3,032 at an income of about €32,711. About half of that if you have reached pension age for the whole year."
+      },
+      "whoQualifies": [
+        "Your child was born after 31 December 2013 (under 12 on 1 January 2026).",
+        "The child is part of your household for at least 6 months of the year.",
+        "You have work income of more than €6,239 in 2026.",
+        "You have no fiscal partner, or less than 6 months with one. If you have a fiscal partner for longer, your work income must be lower than theirs.",
+        "Co-parenting: the child must spend at least 156 days a year with each parent."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You claim the credit through your income tax return (aangifte). The Belastingdienst works out the amount."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/voorwaarden-inkomensafhankelijke-combinatiekorting",
+      "sourceURL": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/heffingskortingen/inkomensafhankelijke_combikorting/inkomensafhankelijke-combinatiekorting-2026",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "From 2027 the maximum IACK is being reduced in nine steps for all parents.",
+      "incomeTest": "individual",
+      "oftenMissed": false
+    },
+    {
+      "id": "nl-kraamzorg",
+      "category": "healthFood",
+      "name": "Kraamzorg (maternity care at home)",
+      "summary": "Kraamzorg is professional care at home for you and your baby in the first days after the birth. It is part of the basic health insurance. At home you pay €5.70 an hour yourself in 2026.",
+      "value": {
+        "text": "24 to 80 hours of care. At home you pay €5.70 an hour yourself in 2026. No co-payment in hospital or for care during the birth."
+      },
+      "whoQualifies": [
+        "You are pregnant and about to give birth. The page says you have a right to kraamzorg.",
+        "You are entitled to at least 24 and at most 80 hours. The number depends on whether mother or baby were in hospital, breastfeeding, and any complications.",
+        "Care normally runs until day 8 after the birth, sometimes day 10, and longer in specific cases decided by the midwife.",
+        "Because of staff shortages you may get fewer hours than first estimated.",
+        "Kraamzorg is not covered by the mandatory deductible (verplicht eigen risico)."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Contact a kraamzorg organisation. Many accept requests from the 12th week of pregnancy.",
+        "Check with your health insurer first, because it may have contracts with certain organisations that affect your reimbursement.",
+        "About 2 months before the birth you have an intake meeting with a kraamverzorgende, who estimates your hours. The final hours are set right after the birth."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.zorginstituutnederland.nl/verzekerde-zorg/k/kraamzorg-zvw",
+      "sourceURL": "https://www.zorginstituutnederland.nl/verzekerde-zorg/k/kraamzorg-zvw",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "nl-zorgtoeslag",
+      "category": "healthFood",
+      "name": "Zorgtoeslag",
+      "summary": "Zorgtoeslag is a monthly allowance towards your health insurance premium for people with a low income. In 2027 income must not be above €43,017 for a single person or €54,290 together with a partner.",
+      "value": {
+        "text": "Depends on income. Use the proefberekening on toeslagen.nl for your amount."
+      },
+      "whoQualifies": [
+        "You are 18 or older and have a Dutch health insurance policy of your own.",
+        "In 2027 your income is not above €43,017 a year. With a toeslagpartner the combined limit is €54,290. For 2026 the limits are €40,857 and €51,142.",
+        "On 1 January 2027 your assets are not above €119,122, or €158,748 together with a toeslagpartner. For 2026 the limits were €146,011 and €184,633.",
+        "You can only apply after you have taken out a policy."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply in Mijn toeslagen on the Belastingdienst site. The conditions page does not describe the steps or a deadline."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/kan-ik-zorgtoeslag-krijgen",
+      "sourceURL": "https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/maximaal-inkomen-voor-zorgtoeslag",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "nl-huurtoeslag",
+      "category": "housingHardship",
+      "name": "Huurtoeslag",
+      "summary": "Huurtoeslag is a monthly allowance towards the rent of a self-contained home for people with a low income and limited savings. From 2026 there is no maximum rent for the right to apply, and only the bare rent is counted.",
+      "value": {
+        "text": "Depends on income, rent and household. The rent used in the calculation is capped at €932.93 in 2026 and €959.71 in 2027 (€498.20 and €517.14 for people under 21)."
+      },
+      "whoQualifies": [
+        "Your income is not too high. There is no fixed limit, because it depends on your rent, age and household. The income of your toeslagpartner and housemates counts too.",
+        "Your assets are not too high. The page gives no amount.",
+        "You live in a self-contained home.",
+        "From 2026 a high rent no longer rules you out. The benefit is still worked out on a rent of at most €932.93 in 2026 and €959.71 in 2027, or €498.20 in 2026 and €517.14 in 2027 for people under 21. Shared service costs no longer count, only the bare rent (kale huur)."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply in Mijn toeslagen.",
+        "Try the proefberekening on toeslagen.nl first."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Last day to apply for huurtoeslag over 2025",
+          "date": "2026-12-31",
+          "repeatEveryMonths": null
+        },
+        {
+          "label": "Last day to apply for huurtoeslag over 2026",
+          "date": "2027-12-31",
+          "repeatEveryMonths": null
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/huurtoeslag-verandert-vanaf-2026",
+      "sourceURL": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-huren/kan-ik-huurtoeslag-krijgen",
+      "lastChecked": "2026-12-14",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "nl-kindpakket",
+      "category": "housingHardship",
+      "name": "Kindpakket and local help for children (via your gemeente)",
+      "summary": "Municipalities help low-income households so their children can take part, for example with a kindpakket of vouchers for clothing and swimming lessons. Offers and conditions differ per municipality.",
+      "value": null,
+      "whoQualifies": [
+        "Every municipality supports households with a low income. The page says help is possible when your income is below the social minimum and you cannot support your children.",
+        "A kindpakket can include vouchers for clothing and swimming lessons. The offer is different in each municipality.",
+        "Local organisations also give financial help for education, sport, culture, birthdays and outings. Costs may be reimbursed.",
+        "Parents may get a tegemoetkoming for a participation scheme such as a course or a sports club."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your municipality whether you qualify and how to apply for a kindpakket or a participation scheme.",
+        "For help from local organisations, apply through Samenvoorallekinderen.nl."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.rijksoverheid.nl/onderwerpen/armoedebestrijding/vraag-en-antwoord/kan-ik-ondersteuning-voor-mijn-kinderen-krijgen",
+      "sourceURL": "https://www.rijksoverheid.nl/onderwerpen/armoedebestrijding/vraag-en-antwoord/kan-ik-ondersteuning-voor-mijn-kinderen-krijgen",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Run by each municipality, so offers differ.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": true
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "nl-note-childcare",
+        "topEarner": [],
+        "bandIDs": [
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "title": "Childcare allowance falls as income rises",
+        "text": "In 2027 it is 96% of costs up to €71,903 of income (€56,412 in 2026) and a smaller share above that."
+      }
+    ]
+  }
+}

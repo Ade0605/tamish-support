@@ -1,0 +1,263 @@
+{
+  "code": "SE",
+  "name": "Sweden",
+  "currency": "SEK",
+  "tabLabel": "Benefits",
+  "incomeBands": [
+    {
+      "id": "b1",
+      "label": "Under SEK 200,000",
+      "minMinor": 0,
+      "maxMinor": 20000000
+    },
+    {
+      "id": "b2",
+      "label": "SEK 200,000 to SEK 300,000",
+      "minMinor": 20000000,
+      "maxMinor": 30000000
+    },
+    {
+      "id": "b3",
+      "label": "SEK 300,000 to SEK 450,000",
+      "minMinor": 30000000,
+      "maxMinor": 45000000
+    },
+    {
+      "id": "b4",
+      "label": "SEK 450,000 to SEK 600,000",
+      "minMinor": 45000000,
+      "maxMinor": 60000000
+    },
+    {
+      "id": "b5",
+      "label": "SEK 600,000 to SEK 800,000",
+      "minMinor": 60000000,
+      "maxMinor": 80000000
+    },
+    {
+      "id": "b6",
+      "label": "SEK 800,000 to SEK 1,100,000",
+      "minMinor": 80000000,
+      "maxMinor": 110000000
+    },
+    {
+      "id": "b7",
+      "label": "SEK 1,100,000 or more",
+      "minMinor": 110000000,
+      "maxMinor": null
+    }
+  ],
+  "regionNote": "A short guide to some of the main national support, not all of it. Some official pages are in Swedish. Local help is not listed.",
+  "portalURL": "https://www.forsakringskassan.se/english/parents",
+  "verifiedOn": "2026-12-21",
+  "schemes": [
+    {
+      "id": "se-child-allowance",
+      "category": "cashPerChild",
+      "name": "Child allowance",
+      "summary": "A monthly payment for each child under 16 who lives in Sweden. It does not depend on income.",
+      "value": {
+        "text": "SEK 1,250 a month for one child, SEK 2,650 in total for two, SEK 4,480 for three and SEK 6,740 for four, including the large family supplement"
+      },
+      "whoQualifies": [
+        "You are the legal custodian of a child younger than 16 who lives in Sweden.",
+        "With two or more children you can also get the large family supplement.",
+        "If you move to Sweden from 1 January 2027 you must first qualify, by living there for 5 of the past 15 years (EU/EEA time counts) or by having enough income in Sweden. People already living there before that date are not affected. Some exceptions apply. Only one parent needs to qualify."
+      ],
+      "rules": [],
+      "howToApply": [
+        "It is usually paid automatically. Some families must apply for the large family supplement."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.forsakringskassan.se/english/parents/child-allowance",
+      "sourceURL": "https://www.forsakringskassan.se/privatperson/e-tjanster-blanketter-och-informationsmaterial/aktuella-belopp",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "se-parental-benefit",
+      "category": "parentalLeave",
+      "name": "Parental benefit",
+      "summary": "Paid days off to be with your child. Most days are paid according to your income.",
+      "value": {
+        "text": "480 days for one child: 390 days based on your income and 90 days at SEK 180 a day"
+      },
+      "whoQualifies": [
+        "You are a parent who is insured in Sweden.",
+        "Parents can share the days.",
+        "If you move to Sweden from 1 January 2027 you must first qualify for the basic and minimum level days, by living there for 5 of the past 15 years (EU/EEA time counts) or by having enough income in Sweden. People already living there before that date are not affected. Some exceptions apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Försäkringskassan."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.forsakringskassan.se/english/parents/when-the-child-is-born/parental-benefit",
+      "sourceURL": "https://www.forsakringskassan.se/english/qualification-requirements-for-social-insurance",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "se-sick-child",
+      "category": "parentalLeave",
+      "name": "Care of a sick child (vab)",
+      "summary": "Compensation if you stay home from work to look after a sick child.",
+      "value": null,
+      "whoQualifies": [
+        "Your child is aged from 8 months up to the day before they turn 12.",
+        "You stay home from work, or the usual carer is ill."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Försäkringskassan."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.forsakringskassan.se/english/parents/care-of-a-sick-child-vab",
+      "sourceURL": "https://www.forsakringskassan.se/english/parents/care-of-a-sick-child-vab",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "se-housing-allowance",
+      "category": "housingHardship",
+      "name": "Housing allowance for families with children",
+      "summary": "Help with housing costs for families with children, depending on income and what your home costs.",
+      "value": null,
+      "whoQualifies": [
+        "You have a child or children living with you.",
+        "You pay more than SEK 1,400 a month for housing.",
+        "The amount depends on your income and housing costs.",
+        "If you move to Sweden from 1 January 2027 you must first qualify, by living there for 5 of the past 15 years (EU/EEA time counts) or by having enough income in Sweden. People already living there before that date are not affected. Some exceptions apply. Both parents must qualify if they live together."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Försäkringskassan with documents about your home and income."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.forsakringskassan.se/english/parents/housing-allowance-for-families-with-children",
+      "sourceURL": "https://www.forsakringskassan.se/english/qualification-requirements-for-social-insurance",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ]
+    },
+    {
+      "id": "se-pregnancy-benefit",
+      "category": "parentalLeave",
+      "name": "Pregnancy benefit",
+      "summary": "Money while pregnant if your job is physically demanding or risky and your employer cannot move you.",
+      "value": {
+        "text": "Paid at 25, 50, 75 or 100 percent"
+      },
+      "whoQualifies": [
+        "You are pregnant and cannot work because of the demands or risks of your job.",
+        "Your employer cannot give you easier or safer work.",
+        "You lose income as a result."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Försäkringskassan."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.forsakringskassan.se/english/parents/if-you-are-expecting-a-child/pregnancy-benefit",
+      "sourceURL": "https://www.forsakringskassan.se/english/parents/if-you-are-expecting-a-child/pregnancy-benefit",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "se-childcare-allowance-disability",
+      "category": "housingHardship",
+      "name": "Care allowance for children with disabilities",
+      "summary": "An allowance for the extra care and supervision a child with a disability needs.",
+      "value": null,
+      "whoQualifies": [
+        "Your child has a disability.",
+        "You give extra care and supervision for at least six months.",
+        "If you move to Sweden from 1 January 2027 you must first qualify, by living there for 5 of the past 15 years (EU/EEA time counts) or by having enough income in Sweden. People already living there before that date are not affected. Some exceptions apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Försäkringskassan."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.forsakringskassan.se/english/parents/if-your-child-has-a-disability/care-allowance-for-children-with-disabilities",
+      "sourceURL": "https://www.forsakringskassan.se/english/qualification-requirements-for-social-insurance",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "se-additional-cost-allowance",
+      "category": "housingHardship",
+      "name": "Additional cost allowance for a disabled child",
+      "summary": "Help with extra costs caused by a child's disability.",
+      "value": {
+        "text": "SEK 1,470 to SEK 3,430 a month for a child, depending on the extra costs"
+      },
+      "whoQualifies": [
+        "The disability is likely to last at least six months.",
+        "Your extra costs reach the yearly minimum set by Försäkringskassan.",
+        "If you move to Sweden from 1 January 2027 you must first qualify, by living there for 5 of the past 15 years (EU/EEA time counts) or by having enough income in Sweden. People already living there before that date are not affected. Some exceptions apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Försäkringskassan."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.forsakringskassan.se/english/parents/if-your-child-has-a-disability/additional-cost-allowance-for-children",
+      "sourceURL": "https://www.forsakringskassan.se/english/qualification-requirements-for-social-insurance",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": []
+  }
+}

@@ -1,0 +1,765 @@
+{
+  "code": "IE",
+  "name": "Ireland",
+  "currency": "EUR",
+  "tabLabel": "Payments",
+  "incomeBands": [
+    { "id": "b1", "label": "Under €30,000", "minMinor": 0, "maxMinor": 3000000 },
+    { "id": "b2", "label": "€30,000 to €40,000", "minMinor": 3000000, "maxMinor": 4000000 },
+    { "id": "b3", "label": "€40,000 to €60,000", "minMinor": 4000000, "maxMinor": 6000000 },
+    { "id": "b4", "label": "€60,000 to €80,000", "minMinor": 6000000, "maxMinor": 8000000 },
+    { "id": "b5", "label": "€80,000 to €100,000", "minMinor": 8000000, "maxMinor": 10000000 },
+    { "id": "b6", "label": "€100,000 to €150,000", "minMinor": 10000000, "maxMinor": 15000000 },
+    { "id": "b7", "label": "€150,000 or more", "minMinor": 15000000, "maxMinor": null }
+  ],
+  "regionNote": "These schemes are for the Republic of Ireland. Northern Ireland is part of the UK and has different schemes.",
+  "portalURL": "https://www.gov.ie/en/department-of-social-protection/",
+  "verifiedOn": "2026-12-21",
+  "schemes": [
+    {
+      "id": "ie-child-benefit",
+      "category": "cashPerChild",
+      "name": "Child Benefit",
+      "summary": "A monthly payment for each child to support parents and guardians. It is paid on the first Tuesday of every month. A Newborn Baby Grant is paid with the first month for babies born on or after 1 December 2024.",
+      "value": {
+        "text": "€140 a month for each child (€1,680 a year). Twins get €210 a month each and other multiple births €280 each. The Newborn Baby Grant is €280.",
+        "annualMinorUnitsLow": 168000,
+        "annualMinorUnitsHigh": 168000
+      },
+      "whoQualifies": [
+        "The child normally lives with you and you fully support them.",
+        "The child is under 16, or under 19 if in full-time education, full-time training, or has a disability and cannot support themselves.",
+        "You meet the Habitual Residence Condition. This applies to everyone, whatever their nationality.",
+        "It is normally paid to the child's mother or step-mother. If the child lives with their father or step-father, it can be paid to them. If the child isn't living with a parent, the person caring for them may get it.",
+        "It is not paid for children 19 or older."
+      ],
+      "rules": [],
+      "howToApply": [
+        "If your baby is born in Ireland and you don't already claim Child Benefit, a claim form is sent to you when you register the birth.",
+        "If you already get Child Benefit, your new baby is added when you register the birth, and payment starts the month after.",
+        "If your child wasn't born in Ireland, or the birth wasn't registered within 3 months, fill in form CB1 and send it to the Child Benefit Section.",
+        "A CB2 form is also needed for each child aged 16, 17 or 18.",
+        "You can only apply online at MyWelfare.ie if the Department invites you to."
+      ],
+      "documents": [
+        "Your PPSN and your child's PPSN",
+        "A verified MyGovID, to use MyWelfare.ie"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 0,
+          "daysBefore": 0,
+          "title": "Child Benefit for your baby",
+          "message": "Child Benefit usually starts the month after your baby is born. Register the birth. If you don't get a claim form, use form CB1."
+        }
+      ],
+      "officialURL": "https://www.gov.ie/en/department-of-social-protection/services/child-benefit/",
+      "sourceURL": "https://www.gov.ie/en/department-of-social-protection/services/child-benefit/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ie-back-to-school-clothing-and-footwear-allowance",
+      "category": "cashPerChild",
+      "name": "Back to School Clothing and Footwear Allowance",
+      "summary": "A once-a-year, means-tested payment to help families with clothing and footwear costs when children start school each autumn. The scheme is open from 1 June to 30 September.",
+      "value": {
+        "text": "€160 for each child aged 2 to 11, and €285 for each child aged 12 to 22.",
+        "annualMinorUnitsLow": 16000,
+        "annualMinorUnitsHigh": 28500
+      },
+      "whoQualifies": [
+        "You get a qualifying social protection payment, or take part in an approved employment, education or training support scheme.",
+        "You get a Child Support Payment for each child you claim for, except in certain circumstances.",
+        "Each child is aged 2 to 17, or 18 to 22 and returning to second-level education in the autumn.",
+        "Your household's assessable income is within a set limit.",
+        "You and each child you claim for live in the State."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Many people get it automatically through a matching process. Award notifications go to your MyWelfare account or by post in June.",
+        "If you haven't had a notice by the end of June and you meet the rules, apply, even if you got it automatically in earlier years.",
+        "Apply online at MyWelfare.ie between June and September. A paper form is also available from June."
+      ],
+      "documents": [
+        "A verified MyGovID, to use MyWelfare.ie"
+      ],
+      "keyDates": [
+        {
+          "label": "Applications for the 2027 allowance close (the scheme opens in June 2027)",
+          "date": "2027-09-30"
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.ie/en/department-of-social-protection/services/back-to-school-clothing-and-footwear-allowance/",
+      "sourceURL": "https://www.gov.ie/en/department-of-social-protection/services/back-to-school-clothing-and-footwear-allowance/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "ie-working-family-payment",
+      "category": "cashPerChild",
+      "name": "Working Family Payment",
+      "summary": "A weekly tax-free payment for employees with children on low pay. It was called Family Income Supplement. You get 60% of the gap between your weekly family income and the limit for your family size.",
+      "value": {
+        "text": "60% of the difference between your assessable weekly income and the limit for your family size. From January 2027 the limit for 1 child is €795 a week (it was €765 in 2026). Every limit rose by €30 a week."
+      },
+      "whoQualifies": [
+        "You are an employee. You can't get it if you are only self-employed.",
+        "You work at least 38 hours a fortnight. You can combine your hours with your spouse's, civil partner's or cohabitant's hours. Self-employment, Community Employment, Tús and the Rural Social Scheme don't count toward the hours.",
+        "Your job is likely to last at least 3 months, and you pay tax and PRSI in Ireland.",
+        "You have at least one child who normally lives with you or who you support. The child is under 18, or 18 to 22 in full-time day education.",
+        "Weekly family income limits from January 2027: €795 (1 child), €896 (2), €997 (3), €1,088 (4), €1,214 (5), €1,330 (6), €1,466 (7), €1,562 (8 or more)."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online at MyWelfare.ie (Citizens Information says you need a verified MyGovID account), or fill in the WFP1 form. You can get a form at an Intreo Centre or Social Welfare Branch Office.",
+        "You need your bank details and your employer's registration number (it is on your payslip).",
+        "It is paid for 52 weeks. You must make a renewal application within 4 weeks of the end of your claim."
+      ],
+      "documents": [
+        "Your bank details",
+        "Your employer's registration number"
+      ],
+      "keyDates": [
+        {
+          "label": "Payment lasts 52 weeks. Renew within 4 weeks of the end of your claim",
+          "date": null,
+          "repeatEveryMonths": 12
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.ie/en/service/08bb21-working-family-payment/",
+      "sourceURL": "https://www.citizensinformation.ie/en/money-and-tax/budgets/social-welfare-rates-announced-in-budget-2027/",
+      "lastChecked": "2026-12-02",
+      "regionNote": null,
+      "interactionNote": "Working Family Payment is not counted in the means test for a medical card. From January 2027 each weekly income limit is €30 higher than in 2026.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "ie-early-childhood-care-and-education",
+      "category": "childcare",
+      "name": "Early Childhood Care and Education (ECCE) programme",
+      "summary": "Free pre-school for children before they start primary school. It gives 15 free hours a week, term time. Extra hours are charged by the pre-school.",
+      "value": {
+        "text": "15 free hours a week: 3 hours a day, 5 days a week, for 38 weeks a year."
+      },
+      "whoQualifies": [
+        "Your child has turned 2 years and 8 months by 31 August, and is not older than 5 years and 6 months on or before 30 June of the programme year.",
+        "There are no exemptions to the lower age limit. Children with special educational needs may get an exemption from the upper age limit.",
+        "Your child can't be in ECCE and the Early Start Programme at the same time.",
+        "The Access and Inclusion Model gives extra supports to help children with disabilities take part. It does not need a diagnosis.",
+        "A child may lose their place if absent for 4 weeks in a row, with some exceptions."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to a participating pre-school provider. Get a list from your local City or County Childcare Committee, or from the National Childcare Scheme website.",
+        "You may be asked for a booking deposit, which must be refunded once registration is approved. It can't be more than 4 weeks of ECCE payments."
+      ],
+      "documents": [
+        "A copy of your child's birth certificate or passport",
+        "Your child's PPS number"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 30,
+          "daysBefore": 60,
+          "title": "Free pre-school (ECCE) is coming up",
+          "message": "A child who has turned 2 years and 8 months by 31 August can start ECCE that September. Ask local pre-schools about places."
+        }
+      ],
+      "officialURL": "https://www.citizensinformation.ie/en/education/pre-school-education-and-childcare/early-childhood-care-and-education-scheme/",
+      "sourceURL": "https://www.citizensinformation.ie/en/education/pre-school-education-and-childcare/early-childhood-care-and-education-scheme/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ie-national-childcare-scheme",
+      "category": "childcare",
+      "name": "National Childcare Scheme",
+      "summary": "Help with childcare costs for children from 24 weeks old up to under 15. There is a universal subsidy for everyone, and a means-tested one that can pay more.",
+      "value": {
+        "text": "Universal subsidy: €2.14 an hour for up to 45 hours a week, not means tested. Income-assessed subsidy: up to €5.10 an hour for families with income under €68,000. The rate depends on your family income, your child's age and school stage, and the number of children."
+      },
+      "whoQualifies": [
+        "Your child is aged between 24 weeks (6 months) and under 15 years. Children aged 15 do not qualify.",
+        "Use a childcare provider that is registered with Tusla and has a contract with the Department of Children, Disability and Equality (including registered childminders who take part).",
+        "Apply for whichever subsidy helps your family most. A subsidy calculator on the National Childcare Scheme website estimates what you may get."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "between",
+          "label": "You have a child from about 24 weeks (6 months) old up to under 15",
+          "number": 6,
+          "upper": 179
+        }
+      ],
+      "howToApply": [
+        "Apply online with a verified MyGovID. You will need your children's PPS numbers and your income and work details.",
+        "Or call the Parent Support Centre on 01 906 8530 to ask for a postal application. It is open Monday to Friday, 9am to 5pm. Postal applications take longer."
+      ],
+      "documents": [
+        "A verified MyGovID, to apply online"
+      ],
+      "keyDates": [
+        {
+          "label": "Budget 2027 changes start: the top income-assessed rate is paid at income up to €38,500 (now €34,000), and the universal subsidy rises to €2.50 an hour for early years to senior infants",
+          "date": "2027-09-01"
+        }
+      ],
+      "ageTriggers": [
+        {
+          "months": 6,
+          "daysBefore": 14,
+          "title": "Childcare subsidy from 24 weeks",
+          "message": "The National Childcare Scheme supports children from 24 weeks old. Use the subsidy calculator on the scheme website to estimate what you may get."
+        }
+      ],
+      "officialURL": "https://www.ncs.gov.ie/en/",
+      "sourceURL": "https://www.citizensinformation.ie/en/education/pre-school-education-and-childcare/national-childcare-scheme/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4",
+        "b5",
+        "b6",
+        "b7"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "ie-maternity-benefit",
+      "category": "parentalLeave",
+      "name": "Maternity Benefit",
+      "summary": "A payment for employed and self-employed people on maternity leave who are covered by PRSI (social insurance). You must start your leave before your baby is due.",
+      "value": {
+        "text": "€299 a week (€309 from January 2027) for 26 weeks (156 days) at the full rate. You may get half-rate if you are on certain other social welfare payments, or a higher rate if you have dependants.",
+        "annualMinorUnitsLow": 777400,
+        "annualMinorUnitsHigh": 777400
+      },
+      "whoQualifies": [
+        "You are on maternity leave and covered by PRSI.",
+        "You have at least 39 weeks PRSI paid in the 12 months before your leave starts. Other PRSI routes are listed on the gov.ie page.",
+        "You must start leave at least two weeks before the end of the week your baby is due, and not earlier than sixteen weeks before.",
+        "After paid leave ends you can take 16 weeks of unpaid maternity leave. You may get a PRSI credit for each week."
+      ],
+      "rules": [
+        {
+          "attribute": "expecting",
+          "comparison": "isTrue",
+          "label": "You are expecting a baby (maternity leave must start before the due date)"
+        }
+      ],
+      "howToApply": [
+        "Apply online at MyWelfare.ie with a verified MyGovID.",
+        "Employees should apply at least six weeks before the leave starts. Self-employed people should apply at least 12 weeks before.",
+        "Employees: ask your doctor for a certificate of your due date and give it to your employer. Your employer fills in the MB2 form for you to include.",
+        "Self-employed: your doctor fills in the MB3 form."
+      ],
+      "documents": [
+        "MB2 employer certificate (employees)",
+        "MB3 medical certificate (self-employed)",
+        "A verified MyGovID"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.ie/en/department-of-social-protection/services/maternity-benefit/",
+      "sourceURL": "https://www.gov.ie/en/department-of-social-protection/press-releases/minister-calleary-welcomes-publication-of-the-social-welfare-bill-2026/",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ie-paternity-benefit",
+      "category": "parentalLeave",
+      "name": "Paternity Benefit",
+      "summary": "A payment for employed and self-employed people on paternity leave who are covered by PRSI. It is for two weeks taken together and is open to same-sex couples.",
+      "value": {
+        "text": "€299 a week (€309 from January 2027) for two weeks. Half-rate may apply if you are on certain other payments, and a higher rate if you have dependants.",
+        "annualMinorUnitsLow": 59800,
+        "annualMinorUnitsHigh": 59800
+      },
+      "whoQualifies": [
+        "You are on paternity leave and pay PRSI at Class A, E, H or S (self-employed).",
+        "The two weeks must be taken together. They can start on or after the birth date or estimated due date.",
+        "You must start paternity leave within the first 26 weeks after the birth or adoption.",
+        "If you pay tax, you pay tax on Paternity Benefit, but not USC or PRSI."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online at MyWelfare.ie with a verified MyGovID, or use form PB1.",
+        "You also need a PB2 or PB3 certificate that confirms when your baby is due or was born.",
+        "Apply within 26 weeks of the start of your paternity leave."
+      ],
+      "documents": [
+        "PB2 or PB3 certificate confirming the baby's due date or birth",
+        "A verified MyGovID"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.ie/en/department-of-social-protection/services/paternity-benefit/",
+      "sourceURL": "https://www.gov.ie/en/department-of-social-protection/press-releases/minister-calleary-welcomes-publication-of-the-social-welfare-bill-2026/",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ie-parents-benefit",
+      "category": "parentalLeave",
+      "name": "Parent's Benefit",
+      "summary": "A payment for each parent who takes Parent's Leave from work to care for a child under two years old, or for two years after an adoption. It is in addition to Maternity and Paternity Benefit.",
+      "value": {
+        "text": "€299 a week (€309 from January 2027) for 9 weeks for each parent. Half-rate may apply if you are on certain other payments, and a higher rate if you have dependants.",
+        "annualMinorUnitsLow": 269100,
+        "annualMinorUnitsHigh": 269100
+      },
+      "whoQualifies": [
+        "Your child is under two years old, or you are within two years of an adoption placement. The child was born or placed from 1 November 2019 and has a PPSN.",
+        "You are on Parent's Leave and covered by PRSI. If you qualified for Maternity, Adoptive or Paternity Benefit for the child, you automatically meet the PRSI conditions.",
+        "Otherwise employees need, for example, at least 39 weeks PRSI paid in the 12 months before the first day of Parent's Benefit.",
+        "The nine weeks can be taken together or as separate weeks within the first two years of the child's life."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "label": "You have a child under two years old",
+          "number": 23
+        }
+      ],
+      "howToApply": [
+        "Apply online at MyWelfare.ie with a verified MyGovID. You need your child's PPS number.",
+        "Apply within six months of taking your Parent's Leave."
+      ],
+      "documents": [
+        "Your child's PPS number",
+        "A verified MyGovID"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 22,
+          "daysBefore": 0,
+          "title": "Parent's Benefit ends at age 2",
+          "message": "Parent's Benefit can be paid in the two years after the birth or adoption. Check if you still have weeks to take."
+        }
+      ],
+      "officialURL": "https://www.gov.ie/en/department-of-social-protection/services/parents-benefit/",
+      "sourceURL": "https://www.gov.ie/en/department-of-social-protection/press-releases/minister-calleary-welcomes-publication-of-the-social-welfare-bill-2026/",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ie-single-person-child-carer-credit",
+      "category": "taxRelief",
+      "name": "Single Person Child Carer Credit",
+      "summary": "A tax credit for people who care for a child on their own. Only one parent or guardian can claim it for a tax year, even if you care for more than one child.",
+      "value": {
+        "text": "A €1,900 tax credit for 2025 and later years. That cuts your tax by €36.54 a week. You may also get an extra €4,000 at the 20% tax rate."
+      },
+      "whoQualifies": [
+        "You care for a child on your own. The child may be your own, an adopted child, or any child you support and maintain at your own expense.",
+        "Only one parent or guardian can claim it in a tax year.",
+        "If you qualify for the credit, you automatically get the increased rate band of €4,000."
+      ],
+      "rules": [
+        {
+          "attribute": "singleParent",
+          "comparison": "isTrue",
+          "label": "You care for a child on your own"
+        }
+      ],
+      "howToApply": [
+        "Use form SPCC1 to claim as a primary claimant.",
+        "Revenue explains how to qualify and claim on its Single Person Child Carer Credit pages."
+      ],
+      "documents": [
+        "Form SPCC1"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/children/single-person-child-carer-credit/index.aspx",
+      "sourceURL": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/children/single-person-child-carer-credit/index.aspx",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": true
+    },
+    {
+      "id": "ie-incapacitated-child-tax-credit",
+      "category": "taxRelief",
+      "name": "Incapacitated Child Tax Credit",
+      "summary": "A tax credit for parents or guardians of a child who is permanently incapacitated, physically or mentally.",
+      "value": {
+        "text": "A tax credit of €3,800 for 2026."
+      },
+      "whoQualifies": [
+        "You are the parent or guardian of a child who is permanently incapacitated, physically or mentally.",
+        "There is a reasonable expectation that the child will be unable to maintain themselves when over 18.",
+        "If you have more than one such child, you can claim a credit for each. If more than one person maintains the child, the credit is divided between them."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Claim with Incapacitated Child Tax Credit Claim Form 1, or Form 2 if certified by a medical practitioner."
+      ],
+      "documents": [
+        "Incapacitated Child Tax Credit Claim Form 1 or Form 2"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/children/incapacitated-child-credit/index.aspx",
+      "sourceURL": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/children/incapacitated-child-credit/index.aspx",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ie-gp-visit-card-under-8",
+      "category": "healthFood",
+      "name": "GP visit card for children under 8",
+      "summary": "Free visits to a participating GP for children under 8, plus free checks at ages 2 and 5 and free asthma care. It does not cover medicines or hospital care.",
+      "value": {
+        "text": "Free GP visits, out-of-hours urgent GP visits, free assessments at ages 2 and 5, and free asthma checks."
+      },
+      "whoQualifies": [
+        "Your child is under 8 and ordinarily resident in Ireland (they live here now and plan to stay at least one year).",
+        "The card lasts until the end of the month of the child's 8th birthday.",
+        "If your child already has a medical card, they don't need a GP visit card.",
+        "It does not cover medicines or hospital care. All in-patient hospital services are free for children under 16 in public hospitals."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "label": "You have a child under 8",
+          "number": 95
+        }
+      ],
+      "howToApply": [
+        "Choose a participating GP who is accepting new patients, and register your child with them.",
+        "If the GP doesn't take online registrations, download the registration form, take it to the GP to sign, and post or email it.",
+        "If you have questions before you register, call Lo-call 0818 22 44 78."
+      ],
+      "documents": [
+        "Your PPS number and your child's PPS number (a baby under 4 months can be registered without it)"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 0,
+          "daysBefore": 0,
+          "title": "Free GP visits for your baby",
+          "message": "Children under 8 can get a GP visit card. Register your child with a participating GP. You'll need both your PPS number and your child's."
+        }
+      ],
+      "officialURL": "https://www.citizensinformation.ie/en/health/medical-cards-and-gp-visit-cards/gp-visit-cards-for-under-8s/",
+      "sourceURL": "https://www.citizensinformation.ie/en/health/medical-cards-and-gp-visit-cards/gp-visit-cards-for-under-8s/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": true
+    },
+    {
+      "id": "ie-drugs-payment-scheme",
+      "category": "healthFood",
+      "name": "Drugs Payment Scheme",
+      "summary": "Caps what you and your family pay each month for approved prescribed medicines and certain appliances. Medical card holders can't use it.",
+      "value": {
+        "text": "You and your family pay at most €80 a month for approved prescribed drugs, medicines and certain appliances."
+      },
+      "whoQualifies": [
+        "You live in Ireland and plan to live here for at least a year.",
+        "You don't have a medical card.",
+        "The €80 limit covers you, your spouse or partner, your children under 18 (or under 23 if in full-time education), and a family member with a physical or intellectual disability or mental illness who can't fully maintain themselves. That person needs a medical report.",
+        "Each person on the registration gets a card to show at the pharmacy."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online at mydps.ie, or apply by post with the application form. You can ask for a form on 0818 22 44 78.",
+        "Try to use one pharmacy in a month. If you use two or more you can apply for a refund of the amount above €80.",
+        "To add a new baby or another person to your card, email nmcu.cod@hse.ie or call 0818 224 478."
+      ],
+      "documents": [
+        "A medical report for a family member who can't fully maintain themselves, if you include them"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.citizensinformation.ie/en/health/drugs-and-medicines/drugs-payment-scheme/",
+      "sourceURL": "https://www.citizensinformation.ie/en/health/drugs-and-medicines/drugs-payment-scheme/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": true
+    },
+    {
+      "id": "ie-school-meals-scheme",
+      "category": "healthFood",
+      "name": "School Meals Scheme (including Hot School Meals)",
+      "summary": "Free food at school if your child's school takes part. All primary schools can get hot meals. Schools sign up each year. You don't apply.",
+      "value": {
+        "text": "Free school meals when your child's school takes part."
+      },
+      "whoQualifies": [
+        "Your child's school is signed up to the School Meals Scheme. Schools must re-apply for funding every year.",
+        "All primary schools are eligible for hot meals. Secondary schools can't apply for hot meals but can get other food options.",
+        "Schools provide food that meets nutrition standards. Depending on funding it can be breakfast, lunch, dinner, snacks and drinks.",
+        "You can opt out at any time by telling the school."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You don't need to apply. If your child's school is part of the scheme, your child can get meals.",
+        "Ask your child's school whether it takes part."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.ie/en/department-of-social-protection/services/school-meals-scheme/",
+      "sourceURL": "https://www.citizensinformation.ie/en/education/the-irish-education-system/school-meals-scheme/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ie-one-parent-family-payment",
+      "category": "housingHardship",
+      "name": "One-Parent Family Payment",
+      "summary": "A weekly payment for parents under 66 who are not living with a partner and whose youngest child is under 7. It is means tested.",
+      "value": {
+        "text": "Up to €254 a week (€264 from January 2027), plus a Child Support Payment for each qualified child."
+      },
+      "whoQualifies": [
+        "You are under 66.",
+        "You are the parent, step-parent, adoptive parent or legal guardian, and the main carer of a child under the age limit who lives with you. You can't get it with joint equal custody.",
+        "You pass a means test, and are not living with a spouse, civil partner or cohabitant.",
+        "If you are separated, divorced or your civil partnership is dissolved, you must live apart for at least three months before you apply.",
+        "You stop getting it when your youngest child turns 7. Some exceptions apply, for example Domiciliary Care Allowance, Blind Pension, Carer's Allowance or recent bereavement."
+      ],
+      "rules": [
+        {
+          "attribute": "singleParent",
+          "comparison": "isTrue",
+          "label": "You are not living with a spouse, civil partner or cohabitant"
+        },
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "label": "Your youngest child is under 7",
+          "number": 83
+        }
+      ],
+      "howToApply": [
+        "Widowed or a surviving civil partner: apply within three months of the death.",
+        "Single: apply within three months of your child's birth.",
+        "Separated, divorced or no longer in a civil partnership: apply within three to six months of separating, after living apart for three months.",
+        "Fill in the application form and return it with supporting documents to your local Intreo Centre or Social Welfare Branch Office."
+      ],
+      "documents": [
+        "The application form and supporting documents"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.ie/en/department-of-social-protection/services/one-parent-family-payment/",
+      "sourceURL": "https://www.citizensinformation.ie/en/money-and-tax/budgets/social-welfare-rates-announced-in-budget-2027/",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "ie-domiciliary-care-allowance",
+      "category": "housingHardship",
+      "name": "Domiciliary Care Allowance",
+      "summary": "A monthly payment for a child under 16 with a severe disability. It is based on how much the disability affects the child, not the type of disability. It is not means tested.",
+      "value": {
+        "text": "€380 a month at the full rate (you care for your child five to seven days a week), or €190 at the half rate (two to four days a week). Recipients also get a Carer's Support Grant of €2,000 a year.",
+        "annualMinorUnitsLow": 228000,
+        "annualMinorUnitsHigh": 456000
+      },
+      "whoQualifies": [
+        "The child is under 16 and has a disability, and you provide for their care.",
+        "The child meets the medical criteria, and the level of care is likely to be needed for at least 12 months.",
+        "You and the child are ordinarily resident in the State, and the child normally lives at home with you at least 5 days a week.",
+        "The child is not in a children's detention school, residential care or another placement. If they are in residential care but home two or more days a week, you may get the half rate.",
+        "Payment stops after the month of the child's 16th birthday."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "label": "You have a child under 16",
+          "number": 191
+        },
+        {
+          "attribute": "disabilityInFamily",
+          "comparison": "isTrue",
+          "label": "Your child has a disability"
+        }
+      ],
+      "howToApply": [
+        "Apply on MyWelfare.ie with a verified MyGovID, or print and complete the application form (Dom Care 1) with the medical report.",
+        "Apply as soon as you believe your child meets the medical criteria. Payment starts the month after your form is received.",
+        "A medical assessor reviews your information, then a Deciding Officer makes the final decision."
+      ],
+      "documents": [
+        "Medical report from your GP",
+        "Reports from relevant specialists",
+        "Description of the care and attention your child needs"
+      ],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 189,
+          "daysBefore": 0,
+          "title": "Domiciliary Care Allowance ends at 16",
+          "message": "The payment stops after the month of the child's 16th birthday. The department writes 3 months before. Your child can apply for Disability Allowance in their own right. The conditions are different."
+        }
+      ],
+      "officialURL": "https://www.gov.ie/en/department-of-social-protection/services/domiciliary-care-allowance/",
+      "sourceURL": "https://www.gov.ie/en/department-of-social-protection/services/domiciliary-care-allowance/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "ie-carers-allowance",
+      "category": "housingHardship",
+      "name": "Carer's Allowance",
+      "summary": "A weekly payment for people who care full-time for someone because of age, disability or illness. For a child under 16 you must get Domiciliary Care Allowance for them. It is means tested.",
+      "value": {
+        "text": "Up to €270 a week for a carer under 66 caring for one person (€280 from January 2027), or €405 for two or more people. Carers get a Carer's Support Grant each June. A Child Support Payment is paid for children."
+      },
+      "whoQualifies": [
+        "You care full-time for someone aged 16 or over who needs full-time care and attention for at least 12 months, or for someone under 16 for whom you get Domiciliary Care Allowance.",
+        "You are aged 18 or over, habitually resident in Ireland, and pass a means test.",
+        "You are not employed, self-employed, doing voluntary work, training or doing education courses for more than 18.5 hours a week, and you don't live in a hospital or similar institution.",
+        "If you get another social welfare payment, you may get half-rate Carer's Allowance."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online at MyWelfare.ie with a verified MyGovID, or by post with application form CR1.",
+        "Online, you also provide the medical form (CARMed1) completed by the doctor of the person you care for. You don't need a medical report if you care for a child who gets Domiciliary Care Allowance.",
+        "Provide an Employer Certificate (CA-ER1) for any job you have, and an Education Certificate (CAR-ED1) if you are in training or education.",
+        "Submit those forms within 21 days of your online application."
+      ],
+      "documents": [
+        "Medical form CARMed1 (not needed for a child on Domiciliary Care Allowance)",
+        "Employer Certificate CA-ER1, if you work",
+        "Education Certificate CAR-ED1, if you study or train"
+      ],
+      "keyDates": [
+        {
+          "label": "The maximum Carer's Allowance rate rises by €10 (Budget 2027)",
+          "date": "2027-01-01"
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.citizensinformation.ie/en/social-welfare/carers/carers-allowance/",
+      "sourceURL": "https://www.citizensinformation.ie/en/money-and-tax/budgets/social-welfare-rates-announced-in-budget-2027/",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": "Carers who get Carer's Allowance can also get a GP visit card and Free Travel. The Child Support Payment weekly rate will rise to €64 for children under 12 and €84 for children 12 and over from January 2027.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3",
+        "b4"
+      ],
+      "oftenMissed": true
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1"
+    ],
+    "middleBandIDs": [
+      "b2",
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "ie-note-wfp",
+        "topEarner": [],
+        "bandIDs": [
+          "b2",
+          "b3",
+          "b4"
+        ],
+        "title": "Working Family Payment limits rise",
+        "text": "From January 2027 each weekly income limit is €30 higher, for example €795 a week with one child. The limit depends on how many children you have."
+      },
+      {
+        "id": "ie-note-ncs",
+        "topEarner": [],
+        "bandIDs": [
+          "b3",
+          "b4"
+        ],
+        "title": "Childcare subsidy by income",
+        "text": "The income-assessed childcare subsidy is for reckonable income under €68,000, with the most at €34,000 or less (€38,500 from September 2027). Everyone can get the universal subsidy."
+      }
+    ]
+  }
+}

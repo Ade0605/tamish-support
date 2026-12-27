@@ -1,0 +1,277 @@
+{
+  "code": "IT",
+  "name": "Italy",
+  "currency": "EUR",
+  "tabLabel": "Benefits",
+  "incomeBands": [
+    {
+      "id": "b1",
+      "label": "Under €12,000",
+      "minMinor": 0,
+      "maxMinor": 1200000
+    },
+    {
+      "id": "b2",
+      "label": "€12,000 to €20,000",
+      "minMinor": 1200000,
+      "maxMinor": 2000000
+    },
+    {
+      "id": "b3",
+      "label": "€20,000 to €30,000",
+      "minMinor": 2000000,
+      "maxMinor": 3000000
+    },
+    {
+      "id": "b4",
+      "label": "€30,000 to €40,000",
+      "minMinor": 3000000,
+      "maxMinor": 4000000
+    },
+    {
+      "id": "b5",
+      "label": "€40,000 to €60,000",
+      "minMinor": 4000000,
+      "maxMinor": 6000000
+    },
+    {
+      "id": "b6",
+      "label": "€60,000 to €90,000",
+      "minMinor": 6000000,
+      "maxMinor": 9000000
+    },
+    {
+      "id": "b7",
+      "label": "€90,000 or more",
+      "minMinor": 9000000,
+      "maxMinor": null
+    }
+  ],
+  "regionNote": "A short guide to some of the main national support, not all of it. Official pages are mostly in Italian. Local help is not listed.",
+  "portalURL": "https://www.inps.it/it/en.html",
+  "verifiedOn": "2026-11-29",
+  "schemes": [
+    {
+      "id": "it-universal-child-allowance",
+      "category": "cashPerChild",
+      "name": "Single and universal allowance (Assegno unico)",
+      "summary": "A monthly payment for dependent children. Every family gets at least the minimum, and lower ISEE gets more.",
+      "value": {
+        "text": "In 2026: about €58.30 to €203.80 a month for each child under 18, plus extra amounts in some cases"
+      },
+      "whoQualifies": [
+        "You have a dependent child under 21, or a disabled child of any age.",
+        "The amount depends on your ISEE, a measure of income and assets.",
+        "The highest rate is for ISEE up to about €17,468; the minimum is at €46,582.71 or above, or with no ISEE."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to INPS. Send a current ISEE to get more than the minimum."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-unico-e-universale-per-i-figli-a-carico-55984.assegno-unico-e-universale-per-i-figli-a-carico.html",
+      "sourceURL": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-unico-e-universale-per-i-figli-a-carico-55984.assegno-unico-e-universale-per-i-figli-a-carico.html",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4",
+        "b5",
+        "b6",
+        "b7"
+      ]
+    },
+    {
+      "id": "it-nursery-bonus",
+      "category": "childcare",
+      "name": "Nursery bonus (bonus asilo nido)",
+      "summary": "Money back on nursery fees, or help at home, for young children.",
+      "value": {
+        "text": "The yearly maximum depends on the child's birth date and your ISEE. Check INPS for the current figure"
+      },
+      "whoQualifies": [
+        "Your child is under 3 and attends an authorised service, or needs support at home."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to INPS each year, by 31 December, and send proof of payment."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.bonus-asilo-nido-2026-attivo-il-servizio-per-la-domanda.html",
+      "sourceURL": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.bonus-asilo-nido-2026-attivo-il-servizio-per-la-domanda.html",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "it-maternity-leave",
+      "category": "parentalLeave",
+      "name": "Compulsory maternity leave",
+      "summary": "Five months of paid leave around the birth for employed mothers.",
+      "value": {
+        "text": "Five months at 80% of pay"
+      },
+      "whoQualifies": [
+        "You are an employee covered by INPS."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to INPS and tell your employer."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50586.indennit-per-congedo-di-maternit-e-di-paternit-alternativo-per-lavoratrici-e-lavoratori-dipendenti.html",
+      "sourceURL": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50586.indennit-per-congedo-di-maternit-e-di-paternit-alternativo-per-lavoratrici-e-lavoratori-dipendenti.html",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "it-paternity-leave",
+      "category": "parentalLeave",
+      "name": "Compulsory paternity leave",
+      "summary": "Paid days off for employed fathers around the birth.",
+      "value": {
+        "text": "10 working days at 100% of pay"
+      },
+      "whoQualifies": [
+        "You are an employed father. Take it from two months before the due date to five months after birth."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.congedo-di-paternit-obbligatorio-58988.congedo-di-paternit-obbligatorio.html",
+      "sourceURL": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.congedo-di-paternit-obbligatorio-58988.congedo-di-paternit-obbligatorio.html",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "it-parental-leave",
+      "category": "parentalLeave",
+      "name": "Parental leave (congedo parentale)",
+      "summary": "Optional leave to care for a child, which employees can now use up to age 14.",
+      "value": null,
+      "whoQualifies": [
+        "You are an employee. Pay and total months depend on the rules for your case."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to INPS and tell your employer."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.01.congedo-parentale-lavoratori-dipendenti-esteso-fino-ai-14-anni.html",
+      "sourceURL": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.01.congedo-parentale-lavoratori-dipendenti-esteso-fino-ai-14-anni.html",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "it-new-baby-bonus",
+      "category": "cashPerChild",
+      "name": "New baby bonus (bonus nuovi nati)",
+      "summary": "A one-off payment for a child born or adopted in 2026, under an income limit.",
+      "value": {
+        "text": "€1,000 for each child"
+      },
+      "whoQualifies": [
+        "The child was born, adopted or placed with you in 2026.",
+        "The ISEE for family benefits is no more than €40,000, not counting the universal allowance."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to INPS within 120 days of the birth or placement."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.bonus-nuovi-nati.html",
+      "sourceURL": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.bonus-nuovi-nati.html",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ],
+      "maybeBands": [
+        "b5"
+      ]
+    },
+    {
+      "id": "it-municipal-maternity-allowance",
+      "category": "cashPerChild",
+      "name": "Municipal maternity allowance",
+      "summary": "A means-tested allowance for mothers on a low ISEE, paid for births in 2026.",
+      "value": {
+        "text": "€413.10 a month for five months"
+      },
+      "whoQualifies": [
+        "Your ISEE is no more than €20,668.26.",
+        "Other conditions apply, including about other maternity pay."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to your municipality, usually within six months of the birth."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.assegno-di-maternit-e-soglia-isee-aggiornamenti-per-il-2026.html",
+      "sourceURL": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.assegno-di-maternit-e-soglia-isee-aggiornamenti-per-il-2026.html",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ]
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": []
+  }
+}

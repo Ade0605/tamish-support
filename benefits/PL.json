@@ -1,0 +1,237 @@
+{
+  "code": "PL",
+  "name": "Poland",
+  "currency": "PLN",
+  "tabLabel": "Benefits",
+  "incomeBands": [
+    {
+      "id": "b1",
+      "label": "Under PLN 30,000",
+      "minMinor": 0,
+      "maxMinor": 3000000
+    },
+    {
+      "id": "b2",
+      "label": "PLN 30,000 to PLN 50,000",
+      "minMinor": 3000000,
+      "maxMinor": 5000000
+    },
+    {
+      "id": "b3",
+      "label": "PLN 50,000 to PLN 80,000",
+      "minMinor": 5000000,
+      "maxMinor": 8000000
+    },
+    {
+      "id": "b4",
+      "label": "PLN 80,000 to PLN 120,000",
+      "minMinor": 8000000,
+      "maxMinor": 12000000
+    },
+    {
+      "id": "b5",
+      "label": "PLN 120,000 to PLN 180,000",
+      "minMinor": 12000000,
+      "maxMinor": 18000000
+    },
+    {
+      "id": "b6",
+      "label": "PLN 180,000 to PLN 300,000",
+      "minMinor": 18000000,
+      "maxMinor": 30000000
+    },
+    {
+      "id": "b7",
+      "label": "PLN 300,000 or more",
+      "minMinor": 30000000,
+      "maxMinor": null
+    }
+  ],
+  "regionNote": "A short guide to some of the main national support, not all of it. Official pages are mostly in Polish. Local help is not listed.",
+  "portalURL": "https://powroty.gov.pl/ulgi-i-programy-wsparcia/",
+  "verifiedOn": "2026-11-29",
+  "schemes": [
+    {
+      "id": "pl-800-plus",
+      "category": "cashPerChild",
+      "name": "Rodzina 800+",
+      "summary": "A monthly payment for each child under 18, whatever the family income.",
+      "value": {
+        "text": "PLN 800 a month for each child"
+      },
+      "whoQualifies": [
+        "You have a child under 18. Extra conditions apply to many foreign nationals."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to ZUS online."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://powroty.gov.pl/ulgi-i-programy-wsparcia/",
+      "sourceURL": "https://powroty.gov.pl/ulgi-i-programy-wsparcia/",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "pl-good-start",
+      "category": "cashPerChild",
+      "name": "Good Start (Dobry Start) school payment",
+      "summary": "A once-a-year payment towards school supplies, whatever the family income.",
+      "value": {
+        "text": "PLN 300 for each school child"
+      },
+      "whoQualifies": [
+        "Your child is at school and under 20, or under 24 with a disability certificate.",
+        "Pre-school year children and students are not included."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online between 1 July and 30 November."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.pl/web/rodzina/wyjasniamy-krok-po-kroku-dobry-start",
+      "sourceURL": "https://www.gov.pl/web/rodzina/wyjasniamy-krok-po-kroku-dobry-start",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "pl-active-parent",
+      "category": "childcare",
+      "name": "Active Parent childcare benefits",
+      "summary": "Three benefits for children under 3: for working parents, for children in a nursery, or for care at home.",
+      "value": {
+        "text": "Working parents: PLN 1,500 a month (PLN 1,900 for a child with a disability) from 12 to 35 months. Nursery: up to the same amounts"
+      },
+      "whoQualifies": [
+        "You have a child under 3.",
+        "Each of the three benefits has its own conditions."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to ZUS."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.pl/web/family/active-parent",
+      "sourceURL": "https://www.gov.pl/web/family/active-parent",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "pl-family-allowance",
+      "category": "cashPerChild",
+      "name": "Family allowance (zasiłek rodzinny)",
+      "summary": "A means-tested allowance with supplements for families on a low income.",
+      "value": null,
+      "whoQualifies": [
+        "Net income per person is no more than PLN 674 a month, or PLN 764 with a disabled child.",
+        "A little over the limit, you may still get a reduced amount."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to your municipality, in person or online."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.pl/web/gov/uzyskaj-zasilek-rodzinny-wraz-z-dodatkami",
+      "sourceURL": "https://www.gov.pl/web/gov/uzyskaj-zasilek-rodzinny-wraz-z-dodatkami",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [
+        "b2"
+      ]
+    },
+    {
+      "id": "pl-becikowe",
+      "category": "cashPerChild",
+      "name": "One-off birth grant (becikowe)",
+      "summary": "A one-off payment for a new baby, for families under an income limit.",
+      "value": {
+        "text": "PLN 1,000 for each child"
+      },
+      "whoQualifies": [
+        "Your family income per person is under the limit. Check the current limit, as sources differ.",
+        "You apply within 12 months of the birth."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to your municipality."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.pl/web/gov/uzyskaj-becikowe",
+      "sourceURL": "https://www.gov.pl/web/gov/uzyskaj-becikowe",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ]
+    },
+    {
+      "id": "pl-maternity-benefit",
+      "category": "parentalLeave",
+      "name": "Maternity benefit (zasiłek macierzyński)",
+      "summary": "Pay during maternity leave for insured parents.",
+      "value": {
+        "text": "100% of the assessment basis for maternity leave, or an averaged 81.5% option if chosen soon after birth"
+      },
+      "whoQualifies": [
+        "You are covered by sickness insurance."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply through your employer or ZUS."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.pl/web/rodzina/wysokosc-zasilku-macierzynskiego",
+      "sourceURL": "https://www.gov.pl/web/rodzina/wysokosc-zasilku-macierzynskiego",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": []
+  }
+}

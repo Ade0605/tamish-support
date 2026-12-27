@@ -1,0 +1,2154 @@
+{
+  "code": "GB",
+  "name": "United Kingdom",
+  "currency": "GBP",
+  "tabLabel": "Benefits",
+  "incomeBands": [
+    { "id": "b1", "label": "Under £16,000", "minMinor": 0, "maxMinor": 1600000 },
+    { "id": "b2", "label": "£16,000 to £25,000", "minMinor": 1600000, "maxMinor": 2500000 },
+    { "id": "b3", "label": "£25,000 to £40,000", "minMinor": 2500000, "maxMinor": 4000000 },
+    { "id": "b4", "label": "£40,000 to £60,000", "minMinor": 4000000, "maxMinor": 6000000 },
+    { "id": "b5", "label": "£60,000 to £80,000", "minMinor": 6000000, "maxMinor": 8000000 },
+    { "id": "b6", "label": "£80,000 to £100,000", "minMinor": 8000000, "maxMinor": 10000000 },
+    { "id": "b7", "label": "Over £100,000", "minMinor": 10000000, "maxMinor": null }
+  ],
+  "regionNote": "Scotland, Wales and Northern Ireland have their own versions of some schemes. Each scheme below says which nation it covers. Where nothing is said, it is UK-wide.",
+  "portalURL": "https://www.gov.uk/browse/benefits/families",
+  "verifiedOn": "2026-12-27",
+  "schemes": [
+    {
+      "id": "gb-child-benefit",
+      "requires": ["publicFunds"],
+      "category": "cashPerChild",
+      "name": "Child Benefit",
+      "summary": "A regular payment for anyone responsible for a child under 16, or under 20 if the young person stays in approved education or training. Income does not affect who can claim, but a tax charge can apply to higher earners.",
+      "value": {
+        "text": "£27.05 a week for the eldest or only child and £17.90 a week for each additional child",
+        "annualMinorUnitsLow": 140660,
+        "annualMinorUnitsHigh": 233740
+      },
+      "whoQualifies": [
+        "You normally qualify if you are responsible for a child under 16 and live in the UK.",
+        "You are usually responsible if you live with the child, or if you pay at least the same amount as the Child Benefit rate towards their upkeep.",
+        "You will normally still qualify if the child is under 20 and stays in approved education or training.",
+        "Only one person can get Child Benefit for a child.",
+        "There is no income limit to claim, but a High Income Child Benefit Charge can apply."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "between",
+          "number": 0,
+          "upper": 191,
+          "text": null,
+          "label": "You are responsible for a child under 16"
+        }
+      ],
+      "howToApply": [
+        "Claim online on GOV.UK. If you cannot apply online you can claim by post or by phone.",
+        "You can claim 48 hours after registering the birth, or once the child comes to live with you.",
+        "Child Benefit can be backdated for up to 3 months from the date you make the claim."
+      ],
+      "documents": [
+        "Your child's birth or adoption certificate, if you have it",
+        "Your bank or building society details",
+        "Your National Insurance number, if you have one",
+        "Your partner's National Insurance number, if you have a partner"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/child-benefit",
+      "sourceURL": "https://www.gov.uk/child-benefit-rates",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "If you or your partner have adjusted net income over £60,000 you may have to pay the High Income Child Benefit Charge. You can opt out of the payments and still be registered.",
+      "incomeTest": "none",
+      "nations": null,
+      "limitedFor": [
+        "from60to100",
+        "over100"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-high-income-child-benefit-charge",
+      "requires": ["publicFunds"],
+      "category": "taxRelief",
+      "name": "High Income Child Benefit Charge",
+      "summary": "A tax charge, not a payment. If you or your partner have income over £60,000 and someone gets Child Benefit, the higher earner repays part of it. Over £80,000, all of it is repaid.",
+      "value": {
+        "text": "You repay 1% of your Child Benefit for every £200 of income over £60,000, and all of it if income is over £80,000"
+      },
+      "whoQualifies": [
+        "The charge applies to tax years from 2024 to 2025 onward if adjusted net income is over £60,000.",
+        "If income is over £80,000 you pay back all of the Child Benefit.",
+        "If both you and your partner are over the threshold, whoever has the higher income is responsible for paying the tax charge."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Use the GOV.UK page to work out the charge.",
+        "You can opt out of receiving Child Benefit payments so you do not owe the charge. You stay registered for Child Benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/child-benefit-tax-charge",
+      "sourceURL": "https://www.gov.uk/child-benefit-tax-charge",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "If you opt out of payments you still get National Insurance credits, which count towards your State Pension.",
+      "incomeTest": "household",
+      "checkBands": [],
+      "maybeBands": ["b5", "b6", "b7"],
+      "nations": null,
+      "limitedFor": [
+        "from60to100",
+        "over100"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-universal-credit-child-element",
+      "requires": ["publicFunds"],
+      "category": "cashPerChild",
+      "name": "Universal Credit (child element)",
+      "summary": "Universal Credit helps with living costs if you are on a low income or out of work. It adds an amount for each child who lives with you.",
+      "value": {
+        "text": "£303.94 a month for each child, plus £47.94 a month for a first child born before 6 April 2017. Disabled children get £164.79 or £514.71 a month.",
+        "annualMinorUnitsLow": 364728,
+        "annualMinorUnitsHigh": 422256
+      },
+      "whoQualifies": [
+        "You are aged 18 or over (with some exceptions for 16 to 17) and under State Pension age.",
+        "You have £16,000 or less in money, savings and investments.",
+        "You live in the UK.",
+        "The two-child limit ended on 6 April 2026. Universal Credit now pays the child amount for every child, however many you have."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Create an online account on GOV.UK and complete your claim within 28 days. If you cannot apply online you can claim by phone.",
+        "Partners each need their own account and link them during the claim.",
+        "Attend the meeting to agree your claimant commitment before you can get your first payment."
+      ],
+      "documents": [
+        "Bank, building society or credit union account details",
+        "An email address and access to a phone",
+        "Proof of identity, such as a driving licence, passport, debit or credit card, or a payslip or P60",
+        "Details of your housing, including how much rent you pay",
+        "How much you pay for childcare, if you want help with it"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/universal-credit",
+      "sourceURL": "https://www.gov.uk/universal-credit/what-youll-get",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You cannot get Tax-Free Childcare at the same time as claiming Universal Credit.",
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-scottish-child-payment",
+      "requires": ["publicFunds"],
+      "category": "cashPerChild",
+      "name": "Scottish Child Payment",
+      "summary": "A weekly payment from Social Security Scotland for each child under 16 for families in Scotland who get certain benefits.",
+      "value": {
+        "text": "£28.20 a week for each child under 16, paid every 4 weeks",
+        "annualMinorUnitsLow": 146640,
+        "annualMinorUnitsHigh": 146640
+      },
+      "whoQualifies": [
+        "You live in Scotland.",
+        "You or your partner get one of these: Universal Credit, Income Support, Pension Credit, income-based Jobseeker's Allowance or income-related Employment and Support Allowance.",
+        "You can apply before the benefit is approved, but it must be awarded within 14 days of your application.",
+        "You can claim for each child under 16 in your care. Only one person can get it for a given child."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online on mygov.scot, or call Social Security Scotland free on 0800 182 2222 and ask for a paper form.",
+        "You must finish the online form in one go, because it cannot be saved and finished later."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.mygov.scot/scottish-child-payment",
+      "sourceURL": "https://www.mygov.scot/scottish-child-payment",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Scotland",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": [
+        "SCT"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-best-start-grant",
+      "category": "cashPerChild",
+      "name": "Best Start Grant",
+      "summary": "Three one-off payments from Social Security Scotland at key stages: before and after birth, at nursery age, and at school age. Families need to get certain benefits.",
+      "value": {
+        "text": "Pregnancy and Baby Payment £796.65 for a first child and £398.35 for later children. Early Learning Payment £331.95. School Age Payment £331.95."
+      },
+      "whoQualifies": [
+        "You or your partner normally get Universal Credit, Housing Benefit, Income Support, Pension Credit, income-based Jobseeker's Allowance or income-related Employment and Support Allowance.",
+        "Child Benefit on its own does not qualify.",
+        "If you are under 18, you do not need to be on any payments or benefits.",
+        "Pregnancy and Baby Payment: apply from the end of the 24th week of pregnancy until the baby is 6 months old.",
+        "Early Learning Payment: apply when your child is aged between 2 years and 3 years 6 months.",
+        "School Age Payment: apply in the year your child is first old enough to start primary school. For children born 1 March 2021 to 28 February 2022, apply between 1 June 2026 and 28 February 2027."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online on mygov.scot, or call Social Security Scotland free on 0800 182 2222 (8am to 5pm, Monday to Friday), or fill in a paper form.",
+        "You are paid the School Age Payment automatically if you already get Scottish Child Payment for a child of the right age.",
+        "Do not apply again for the same child if you have already applied and are waiting to hear back."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "School Age Payment window closes for children born 1 March 2021 to 28 February 2022",
+          "date": "2027-02-28",
+          "repeatEveryMonths": null
+        }
+      ],
+      "ageTriggers": [
+        {
+          "months": 24,
+          "daysBefore": 0,
+          "title": "Best Start Grant Early Learning Payment",
+          "message": "In Scotland, you can apply for the Early Learning Payment when your child is between 2 years and 3 years 6 months old."
+        }
+      ],
+      "officialURL": "https://www.mygov.scot/best-start-grant-best-start-foods",
+      "sourceURL": "https://www.mygov.scot/best-start-grant-best-start-foods",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Scotland",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": [
+        "SCT"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-sure-start-maternity-grant",
+      "requires": ["publicFunds"],
+      "babyWithinMonths": 6,
+      "category": "cashPerChild",
+      "name": "Sure Start Maternity Grant",
+      "summary": "A one-off payment towards the costs of having a child, for families on certain benefits. It usually covers a first child, or a multiple birth if you already have children. You do not repay it.",
+      "value": {
+        "text": "A one-off £500",
+        "annualMinorUnitsLow": 50000,
+        "annualMinorUnitsHigh": 50000
+      },
+      "whoQualifies": [
+        "You or your partner usually get income-related Employment and Support Allowance, Pension Credit or Universal Credit, or a Support for Mortgage Interest loan.",
+        "Usually you must have no other children under 16.",
+        "With other children under 16 you may still qualify if you are expecting a multiple birth, such as twins.",
+        "You may also qualify if you care for someone else's child who was over 12 months old when the arrangement started, or if you have refugee status, humanitarian protection or have come to the UK from Afghanistan or Ukraine.",
+        "If you live in Scotland you cannot get this grant. Use the Best Start Grant's Pregnancy and Baby Payment instead."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You can claim from 11 weeks before the week your baby is due. The latest you can claim is 6 months after the birth.",
+        "Print out and fill in the Sure Start Maternity Grant claim form (SF100) from GOV.UK and post it to the address on the page. You do not need a stamp.",
+        "If you live in Northern Ireland there is a different form and postal address. The GOV.UK page links to them.",
+        "If you are near the deadline, you can send the form without the evidence and send that later when asked."
+      ],
+      "documents": [
+        "Proof of pregnancy or of the birth, such as a MAT B1 form or a statement from a doctor or midwife"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/sure-start-maternity-grant",
+      "sourceURL": "https://www.gov.uk/sure-start-maternity-grant/eligibility",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Not available in Scotland. Northern Ireland has a different form and postal address.",
+      "interactionNote": "You do not repay the grant and it does not affect your other benefits.",
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": [
+        "ENG",
+        "WLS",
+        "NIR"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-tax-free-childcare",
+      "requires": ["work", "publicFunds"],
+      "category": "childcare",
+      "name": "Tax-Free Childcare",
+      "summary": "The government tops up what working parents pay into a childcare account. For every £8 you pay in, the government adds £2. It can pay approved childcare providers.",
+      "value": {
+        "text": "The government adds £2 for every £8 you pay in, up to £500 every 3 months for each child, or £1,000 if the child is disabled"
+      },
+      "whoQualifies": [
+        "You, and your partner if you have one, are usually working or returning to work. Leave such as sick, annual, maternity or paternity leave can count.",
+        "Your child is eligible until the September after they turn 11, or the September after they turn 16 if they are disabled.",
+        "Each of you expects to earn at least £2,643.68 over the next 3 months if aged 21 or over, £2,256.80 if aged 18 to 20, or £1,664 if under 18 or an apprentice.",
+        "Neither you nor your partner has expected adjusted net income over £100,000 for the current tax year.",
+        "You must sign in to your childcare account every 3 months to confirm your details are up to date."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Set up a childcare account on GOV.UK. Your childcare provider must be signed up to the scheme, so check with them first.",
+        "Pay into the account by Direct Debit, standing order or bank transfer."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Sign in to your childcare account to confirm you are still eligible",
+          "date": null,
+          "repeatEveryMonths": 3
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/tax-free-childcare",
+      "sourceURL": "https://www.gov.uk/tax-free-childcare/check-if-youre-eligible",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "If you claim Universal Credit or childcare vouchers, you cannot get Tax-Free Childcare at the same time.",
+      "incomeTest": "individual",
+      "singleCheckBands": ["b2", "b3", "b4", "b5", "b6"],
+      "singleMaybeBands": ["b1"],
+      "endsAtLimit": true,
+      "notWithUniversalCredit": true,
+      "nations": null,
+      "limitedFor": [
+        "over100"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-universal-credit-childcare",
+      "requires": ["work", "publicFunds"],
+      "category": "childcare",
+      "name": "Universal Credit childcare costs",
+      "summary": "If you get Universal Credit and are in paid work, you can claim back part of your childcare costs each month. You pay the provider first, then report the cost.",
+      "value": {
+        "text": "Up to 85% of your childcare costs, to a maximum of £1,071.09 a month for one child or £1,836.16 a month for two or more children"
+      },
+      "whoQualifies": [
+        "You get Universal Credit.",
+        "You and your partner, if you have one, are in work or starting a job within the next month.",
+        "If one of you cannot work, you can still claim if the other works and the non-working partner has limited capability for work, is eligible for Carer's Allowance, or must be away from home temporarily, such as in hospital.",
+        "Childcare usually needs to be registered with Ofsted, the Care Inspectorate in Scotland, or Care Inspectorate Wales.",
+        "You can claim for each child until 31 August after their 16th birthday."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Pay your childcare provider first, unless you apply for help with upfront costs.",
+        "Report your costs through your Universal Credit online account. Universal Credit then repays part of the cost with your regular payment."
+      ],
+      "documents": [
+        "How much you pay for childcare"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/help-with-childcare-costs/universal-credit",
+      "sourceURL": "https://www.gov.uk/help-with-childcare-costs/universal-credit",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You cannot get Tax-Free Childcare at the same time as claiming Universal Credit.",
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-funded-childcare-working-parents-england",
+      "requires": ["work", "publicFunds"],
+      "category": "childcare",
+      "name": "Free Childcare for Working Parents",
+      "summary": "Working parents in England can get 30 hours a week of funded childcare for a child aged 9 months to 4 years. You must confirm your details every 3 months.",
+      "value": {
+        "text": "30 hours of free childcare a week for 38 weeks of the year"
+      },
+      "whoQualifies": [
+        "Your child is aged 9 months to 4 years and you live in England.",
+        "You, and your partner if you have one, are working or about to start a job. Sick leave, annual leave, maternity, paternity, shared parental and adoption leave can also count.",
+        "If you are not working you may still qualify if your partner works and you are on carer's leave or are eligible for certain benefits, such as Carer's Allowance.",
+        "Each of you expects to earn at least £2,643.68 in the next 3 months if aged 21 or over, £2,256.80 if aged 18 to 20, or £1,664 if under 18 or an apprentice.",
+        "Neither you nor your partner has expected adjusted net income over £100,000 for the current tax year.",
+        "You must sign in to your childcare account every 3 months to confirm your details are up to date."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "between",
+          "number": 9,
+          "upper": 59,
+          "text": null,
+          "label": "You have a child aged 9 months to 4 years"
+        }
+      ],
+      "howToApply": [
+        "You can apply from when your child is 23 weeks old.",
+        "Set up a childcare account on GOV.UK. HMRC also checks your eligibility for Tax-Free Childcare when you apply.",
+        "If approved, you get an 11-digit code that proves you are eligible. Give it to your childcare provider.",
+        "The deadline depends on when your child turns 9 months old. See the key dates for this scheme."
+      ],
+      "documents": [
+        "National Insurance number"
+      ],
+      "keyDates": [
+        {
+          "label": "Reconfirm your details in your childcare account",
+          "date": null,
+          "repeatEveryMonths": 3
+        },
+        {
+          "label": "Deadline to apply for hours from 1 January, if your child turns 9 months between 1 September and 31 December",
+          "date": "2026-12-31",
+          "repeatEveryMonths": null
+        },
+        {
+          "label": "Deadline to apply for hours from 1 April, if your child turns 9 months between 1 January and 31 March",
+          "date": "2027-03-31",
+          "repeatEveryMonths": null
+        },
+        {
+          "label": "Deadline to apply for hours from 1 September, if your child turns 9 months between 1 April and 31 August",
+          "date": "2027-08-31",
+          "repeatEveryMonths": null
+        }
+      ],
+      "ageTriggers": [
+        {
+          "months": 6,
+          "daysBefore": 0,
+          "title": "Funded childcare hours",
+          "message": "In England, you can apply for funded childcare from when your child is 23 weeks old. The hours start from 1 January, 1 April or 1 September after they turn 9 months."
+        }
+      ],
+      "officialURL": "https://www.gov.uk/free-childcare-if-working",
+      "sourceURL": "https://www.gov.uk/free-childcare-if-working/check-youre-eligible",
+      "lastChecked": "2026-11-06",
+      "regionNote": "England. Scotland, Wales and Northern Ireland have different schemes.",
+      "interactionNote": "You cannot receive both Tax-Free Childcare and Universal Credit childcare at the same time.",
+      "incomeTest": "individual",
+      "singleCheckBands": ["b2", "b3", "b4", "b5", "b6"],
+      "singleMaybeBands": ["b1"],
+      "endsAtLimit": true,
+      "nations": [
+        "ENG"
+      ],
+      "limitedFor": [
+        "over100"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-funded-childcare-2-year-olds-england",
+      "category": "childcare",
+      "name": "15 hours free childcare (Early Learning for 2 year olds)",
+      "summary": "In England, some 2-year-olds can get 15 hours of free childcare a week if the family gets certain benefits or support. Apply through your local council.",
+      "value": {
+        "text": "15 hours of free childcare a week for 38 weeks of the year"
+      },
+      "whoQualifies": [
+        "Your child lives in England.",
+        "You get Universal Credit and your household income is £15,400 a year or less after tax, not including benefit payments.",
+        "Or you get Income Support, income-based Jobseeker's Allowance or income-related Employment and Support Allowance.",
+        "Or you get the guaranteed element of Pension Credit.",
+        "Or your child has an education, health and care (EHC) plan, gets Disability Living Allowance, or is in local authority care.",
+        "Or your child left care under an adoption order, special guardianship order or child arrangements order.",
+        "People who cannot claim benefits because of their immigration status may qualify on household income after tax and must have no more than £16,000 in savings or investments."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Contact your local council's early years team or Family Information Service.",
+        "Use a registered childcare provider."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 24,
+          "daysBefore": 0,
+          "title": "Free childcare for 2 year olds",
+          "message": "In England, your child may be able to get 15 hours of free childcare a week if you get certain benefits. Ask your local council's early years team."
+        }
+      ],
+      "officialURL": "https://www.gov.uk/help-with-childcare-costs/15-hours-free-childcare-early-learning-2-year-olds",
+      "sourceURL": "https://www.gov.uk/help-with-childcare-costs/15-hours-free-childcare-early-learning-2-year-olds",
+      "lastChecked": "2026-11-06",
+      "regionNote": "England",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": ["b1"],
+      "maybeBands": ["b2"],
+      "ruledOutBySavings": true,
+      "openWithDisability": true,
+      "nations": [
+        "ENG"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-funded-childcare-3-4-year-olds-england",
+      "category": "childcare",
+      "name": "Free childcare for 3 to 4-year-olds",
+      "summary": "All 3 and 4-year-olds in England get 570 free hours a year with an approved provider, usually 15 hours a week over 38 weeks. It starts the term after the third birthday.",
+      "value": {
+        "text": "570 free hours a year, usually 15 hours a week over 38 weeks"
+      },
+      "whoQualifies": [
+        "Your child is aged 3 or 4 and lives in England.",
+        "It starts from the term after your child's 3rd birthday, on 1 January, 1 April or 1 September.",
+        "It stops when your child starts reception, or at compulsory school age if that is later.",
+        "The hours must be with an approved childcare provider."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "between",
+          "number": 36,
+          "upper": 59,
+          "text": null,
+          "label": "You have a child aged 3 or 4"
+        }
+      ],
+      "howToApply": [
+        "Contact your childcare provider or your local council to find out more.",
+        "You may have to pay for meals, nappies, extra hours or activities such as trips."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 36,
+          "daysBefore": 90,
+          "title": "Free childcare for 3 year olds",
+          "message": "In England, free childcare hours start from the term after your child's 3rd birthday. Contact your provider or council to set them up."
+        }
+      ],
+      "officialURL": "https://www.gov.uk/help-with-childcare-costs/free-childcare-and-education-for-3-to-4-year-olds",
+      "sourceURL": "https://www.gov.uk/help-with-childcare-costs/free-childcare-and-education-for-3-to-4-year-olds",
+      "lastChecked": "2026-11-06",
+      "regionNote": "England. Scotland, Wales and Northern Ireland have different schemes.",
+      "interactionNote": "Working parents may be able to get more hours through Free Childcare for Working Parents.",
+      "incomeTest": "none",
+      "nations": [
+        "ENG"
+      ],
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-scotland-funded-early-learning",
+      "category": "childcare",
+      "name": "Funded early learning and childcare (Scotland)",
+      "summary": "Local councils in Scotland offer funded early learning and childcare for 3 to 5 year olds, and for some 2 year olds.",
+      "value": {
+        "text": "Up to 1,140 hours a year, about 22 hours a week across the whole year or 30 hours a week in term time"
+      },
+      "whoQualifies": [
+        "3 to 5 year olds can get up to 1,140 hours of funded early learning and childcare a year.",
+        "Some 2 year olds can get funded early learning and childcare. Check the mygov.scot page for the criteria.",
+        "The start date depends on your child's birthday and your council. A child who turns 3 between 1 March and 31 August can start in August. Between 1 September and 31 December, in January. Between 1 January and the end of February, in March or April."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Choose your council on the mygov.scot page to find how to apply.",
+        "Contact your council if you are unsure when your child can start."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 36,
+          "daysBefore": 90,
+          "title": "Funded early learning in Scotland",
+          "message": "In Scotland, funded early learning and childcare starts after your child turns 3. Check how to apply with your council."
+        }
+      ],
+      "officialURL": "https://www.mygov.scot/childcare-costs-help/funded-early-learning-and-childcare",
+      "sourceURL": "https://www.mygov.scot/childcare-costs-help/funded-early-learning-and-childcare",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Scotland",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "SCT"
+      ],
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-wales-childcare-offer",
+      "requires": ["workOrStudy"],
+      "category": "childcare",
+      "name": "Childcare Offer for Wales",
+      "summary": "Working parents in Wales of 3 and 4 year olds can get up to 30 hours a week of early education and childcare, for up to 48 weeks of the year.",
+      "value": {
+        "text": "Up to 30 hours a week: at least 10 hours of nursery education and up to 20 hours of childcare, for up to 48 weeks of the year"
+      },
+      "whoQualifies": [
+        "You live in Wales.",
+        "Each parent's gross income is £100,000 or less per year.",
+        "Each parent is employed and earning, on average, at least the equivalent of 16 hours a week at the National Minimum Wage or Living Wage.",
+        "Or each parent is on Statutory Pay and Leave, such as sick, maternity or adoption leave.",
+        "Or each parent is enrolled on a further or higher education course that is at least 10 weeks long.",
+        "A partner living with you must also meet one of these.",
+        "At age 3, your child must be eligible for nursery education under your local authority's admissions policy. At age 4, your child must not be eligible for a full-time education place."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply through the Childcare Offer for Wales on gov.wales.",
+        "Nursery education hours are applied for separately through your local authority.",
+        "For help, call the National Helpline on 03000 628 628."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 36,
+          "daysBefore": 90,
+          "title": "Childcare Offer for Wales",
+          "message": "In Wales, working parents may be able to get up to 30 hours a week of early education and childcare for a 3 or 4 year old. Check the Childcare Offer for Wales page."
+        }
+      ],
+      "officialURL": "https://www.gov.wales/childcare-3-and-4-year-olds",
+      "sourceURL": "https://www.gov.wales/get-30-hours-childcare-3-and-4-year-olds/eligibility",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Wales",
+      "interactionNote": null,
+      "incomeTest": "individual",
+      "singleCheckBands": ["b2", "b3", "b4", "b5", "b6"],
+      "singleMaybeBands": ["b1"],
+      "endsAtLimit": true,
+      "nations": [
+        "WLS"
+      ],
+      "limitedFor": [
+        "over100"
+      ],
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-wales-flying-start",
+      "category": "childcare",
+      "name": "Flying Start",
+      "summary": "A Welsh Government programme for families with children under 4 in some of the most disadvantaged areas. It includes part-time childcare for 2-year-olds, extra health visiting and parenting support.",
+      "value": {
+        "text": "Up to 12.5 hours of childcare a week for 2-year-olds, plus health visiting and parenting support"
+      },
+      "whoQualifies": [
+        "You live in Wales with a child under 4 in a disadvantaged area.",
+        "Funded childcare is already available for 2-year-olds in most areas of Wales and will be extended to all 2-year-olds by April 2027.",
+        "Contact your Family Information Service to check if you can get it."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Contact your local Family Information Service. The gov.wales page links to a directory."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [
+        {
+          "months": 24,
+          "daysBefore": 60,
+          "title": "Flying Start in Wales",
+          "message": "In Wales, your child may be able to get Flying Start childcare as a 2-year-old. Ask your Family Information Service."
+        }
+      ],
+      "officialURL": "https://www.gov.wales/get-help-flying-start",
+      "sourceURL": "https://www.gov.wales/get-help-flying-start",
+      "lastChecked": "2026-12-21",
+      "regionNote": "Wales",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-statutory-maternity-pay",
+      "babyWithinMonths": 12,
+      "category": "parentalLeave",
+      "name": "Statutory Maternity Pay",
+      "summary": "Pay from your employer for up to 39 weeks when you take maternity leave. It is higher for the first 6 weeks.",
+      "value": {
+        "text": "90% of your average weekly earnings for the first 6 weeks, then £194.32 a week or 90% of your average weekly earnings, whichever is lower, for 33 weeks"
+      },
+      "whoQualifies": [
+        "You have worked for your employer continuously for at least 26 weeks, up to the 15th week before the expected week of childbirth.",
+        "You earn on average at least £129 a week.",
+        "You give the correct notice and proof that you are pregnant."
+      ],
+      "rules": [],
+      "howToApply": [
+        "At least 15 weeks before your due date, tell your employer when the baby is due.",
+        "Give your employer at least 28 days' notice of the day you want pay to start.",
+        "Give proof of pregnancy within 21 days of your pay start date, or as soon as possible if the baby is born early."
+      ],
+      "documents": [
+        "A letter from your doctor or midwife, or your MATB1 certificate"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/maternity-pay-leave",
+      "sourceURL": "https://www.gov.uk/maternity-pay-leave/pay",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "If you cannot get Statutory Maternity Pay you may be able to get Maternity Allowance instead.",
+      "incomeTest": "none",
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-maternity-allowance",
+      "babyWithinMonths": 12,
+      "category": "parentalLeave",
+      "name": "Maternity Allowance",
+      "summary": "Weekly pay for up to 39 weeks for mothers who cannot get Statutory Maternity Pay, such as the self-employed or people who recently stopped working.",
+      "value": {
+        "text": "£194.32 a week or 90% of your average weekly earnings, whichever is less. Self-employed people get between £27 and £194.32 a week."
+      },
+      "whoQualifies": [
+        "You have worked or been self-employed for 26 weeks in the 66 weeks before your baby is due.",
+        "If employed, you earned at least £30 a week in at least 13 of those weeks. The weeks do not need to be in a row.",
+        "You could qualify if you are employed but cannot get Statutory Maternity Pay, are self-employed, have recently stopped working, or did unpaid work for your spouse's or civil partner's business.",
+        "Unpaid work for a spouse's or civil partner's business pays £27 a week for up to 14 weeks."
+      ],
+      "rules": [],
+      "howToApply": [
+        "You can apply once you have been pregnant for 26 weeks. Print and fill in the Maternity Allowance claim form (MA1) from GOV.UK.",
+        "Payments can start any time between the 11th week before your baby is due and the day after the baby is born.",
+        "Claim within 3 months of your start date to get the full amount."
+      ],
+      "documents": [
+        "Original payslips as proof of income",
+        "Proof of your due date, such as a letter from your doctor or midwife or your MATB1 certificate",
+        "A form SMP1, if your employer refused you Statutory Maternity Pay"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/maternity-allowance",
+      "sourceURL": "https://www.gov.uk/maternity-allowance/what-youll-get",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Any money you receive can affect your other benefits.",
+      "incomeTest": "none",
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-statutory-paternity-pay",
+      "babyWithinMonths": 12,
+      "category": "parentalLeave",
+      "name": "Statutory Paternity Pay and Leave",
+      "summary": "Up to 2 weeks of leave for a partner, or the intended parent in surrogacy, after a child is born or adopted, with pay while you are on leave if you qualify.",
+      "value": {
+        "text": "£194.32 a week or 90% of your average weekly earnings, whichever is lower, while you are on leave"
+      },
+      "whoQualifies": [
+        "You are the father, or the husband or partner of the mother or adopter. This includes same-sex partners. You can also be the adopter or the intended parent in a surrogacy arrangement.",
+        "You are an employee. You are eligible for Paternity Leave from the first day of employment.",
+        "For pay, you have been continuously employed for at least 26 weeks up to the qualifying week, the 15th week before the baby is due.",
+        "For pay, you earn on average at least £129 a week before tax.",
+        "You can take up to 2 weeks' leave, together or as two separate weeks. Leave cannot start before the birth and must end within 52 weeks of the birth (or of the due date if the baby is early)."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer the due date at least 15 weeks before the baby is due. Fill in the online form on GOV.UK and send it to your employer, or use your employer's own form.",
+        "Give your employer at least 28 days' notice before you want leave to start, saying your start date and whether you want 1 or 2 weeks."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/paternity-pay-leave",
+      "sourceURL": "https://www.gov.uk/paternity-pay-leave/eligibility",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "You may not get both leave and pay, so check the rules on how to claim.",
+      "incomeTest": "none",
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-shared-parental-leave-and-pay",
+      "babyWithinMonths": 12,
+      "category": "parentalLeave",
+      "name": "Shared Parental Leave and Statutory Shared Parental Pay",
+      "summary": "Two parents can share up to 50 weeks of leave and 37 weeks of pay in the first year after a child is born or placed with them.",
+      "value": {
+        "text": "£194.32 a week or 90% of your average weekly earnings, whichever is lower"
+      },
+      "whoQualifies": [
+        "You and your partner are having a baby, using a surrogate, adopting, or fostering with a plan to adopt.",
+        "You both must meet the criteria. They differ for birth parents and for adopters or parents using a surrogate.",
+        "To qualify, you must take less than the 52 weeks of maternity or adoption leave and less than the 39 weeks of maternity or adoption pay (or Maternity Allowance), and use the rest as shared leave and pay.",
+        "You must share the leave and pay in the first year after your child is born or placed with your family."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Give notice to your employers. See the Applying for leave and pay section on GOV.UK for the notice period."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/shared-parental-leave-and-pay",
+      "sourceURL": "https://www.gov.uk/shared-parental-leave-and-pay/what-youll-get",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Shared leave and pay come out of the mother's or main adopter's maternity or adoption leave and pay.",
+      "incomeTest": "none",
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-statutory-adoption-pay",
+      "category": "parentalLeave",
+      "name": "Statutory Adoption Pay and Leave",
+      "summary": "Pay from your employer for up to 39 weeks when you take time off to adopt a child or have a child through surrogacy.",
+      "value": {
+        "text": "90% of your average weekly earnings for the first 6 weeks, then £194.32 a week or 90% of your average weekly earnings, whichever is lower, for 33 weeks"
+      },
+      "whoQualifies": [
+        "You are an employee and give the correct notice.",
+        "For pay, you have been continuously employed for at least 26 weeks by the week you were matched with a child.",
+        "For pay, you earn on average at least £129 a week before tax.",
+        "You provide proof of the adoption or surrogacy if your employer asks.",
+        "You are not eligible if you arrange a private adoption, become a special guardian or kinship carer, adopt a stepchild, or adopt a family member."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer within 7 days of being matched with a child to claim leave. Give at least 28 days' notice before you want pay to start.",
+        "Your employer must give you form SAP1 within 7 days if they decide you are not eligible for pay.",
+        "You must give your employer proof of the adoption to get pay."
+      ],
+      "documents": [
+        "Proof of the adoption or surrogacy"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/adoption-pay-leave",
+      "sourceURL": "https://www.gov.uk/adoption-pay-leave/eligibility",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-healthy-start",
+      "babyWithinMonths": 48,
+      "category": "healthFood",
+      "name": "Healthy Start",
+      "summary": "Money on a prepaid card every 4 weeks to buy milk, fruit, vegetables and some other foods, if you are more than 10 weeks pregnant or have a child under 4 and get certain benefits. Free vitamins too.",
+      "value": {
+        "text": "£4.65 a week in pregnancy, £9.30 a week for a child under 1, £4.65 a week for a child aged 1 to 4, paid every 4 weeks",
+        "annualMinorUnitsLow": 24180,
+        "annualMinorUnitsHigh": 48360
+      },
+      "whoQualifies": [
+        "You are more than 10 weeks pregnant or have a child under 4.",
+        "You get Universal Credit and your family's take-home pay from employment is £408 or less a month.",
+        "Or you get Pension Credit that includes the child addition.",
+        "If you are under 18 and more than 10 weeks pregnant, you can claim without getting benefits. After the birth you only carry on if you get a qualifying benefit.",
+        "A British child under 4 may also qualify if the family earns £408 or less a month after tax and cannot claim public funds because of immigration status."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online on the Healthy Start website if you get Universal Credit. The details you use must match your Universal Credit claim.",
+        "If you get Pension Credit, or are under 18 and pregnant, apply by email or phone (0300 330 7010, 8am to 6pm, Monday to Friday, not public holidays). You cannot apply online."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.healthystart.nhs.uk/how-to-apply/",
+      "sourceURL": "https://www.healthystart.nhs.uk/what-youll-get-and-how-to-shop/",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Not in Scotland. Scotland has Best Start Foods instead.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": ["b1"],
+      "maybeBands": [],
+      "ruledOutBySavings": true,
+      "nations": [
+        "ENG",
+        "WLS",
+        "NIR"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-best-start-foods",
+      "babyWithinMonths": 36,
+      "category": "healthFood",
+      "name": "Best Start Foods",
+      "summary": "Scotland's help to buy healthy food and milk for pregnant women and children under 3, paid every 4 weeks on a prepaid card, for families getting certain benefits.",
+      "value": {
+        "text": "£22.40 every 4 weeks in pregnancy, £44.80 every 4 weeks for each child from birth to age 1, £22.40 every 4 weeks for each child aged 1 to 3"
+      },
+      "whoQualifies": [
+        "You or your partner normally get Universal Credit, Housing Benefit, Income Support, Pension Credit, income-based Jobseeker's Allowance or income-related Employment and Support Allowance.",
+        "You are pregnant or have a child under 3.",
+        "Child Benefit on its own does not qualify.",
+        "If you are under 18, you do not need to be on any payments or benefits."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online on mygov.scot, or call Social Security Scotland free on 0800 182 2222 (8am to 5pm, Monday to Friday), or fill in a paper form.",
+        "You can apply from when you know you are pregnant until your child turns 3."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.mygov.scot/best-start-grant-best-start-foods",
+      "sourceURL": "https://www.mygov.scot/best-start-grant-best-start-foods/best-start-apply",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Scotland",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": [
+        "SCT"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-free-school-meals-england",
+      "category": "healthFood",
+      "name": "Free school meals",
+      "summary": "Children in England can get free school meals if their family gets certain benefits. From the 2026 to 2027 school year, children of families on Universal Credit qualify whatever their household income.",
+      "value": null,
+      "whoQualifies": [
+        "From the start of the 2026 to 2027 academic year, your child qualifies if you get Universal Credit, regardless of household income.",
+        "Your child may also qualify if you get income-related Employment and Support Allowance, support under Part VI of the Immigration and Asylum Act 1999, or the guaranteed element of Pension Credit.",
+        "Children who get these benefits directly, rather than through a parent or guardian, can also qualify.",
+        "Some children under compulsory school age who are in full-time education may qualify if a parent gets certain benefits."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Check eligibility and apply through your local authority's website. Enter your postcode on GOV.UK to find your council."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/apply-free-school-meals",
+      "sourceURL": "https://www.gov.uk/apply-free-school-meals",
+      "lastChecked": "2026-11-06",
+      "regionNote": "England. Scotland, Wales and Northern Ireland have separate application processes.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": [
+        "ENG"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-universal-infant-free-school-meals",
+      "category": "healthFood",
+      "name": "Universal infant free school meals",
+      "summary": "Children in reception, year 1 and year 2 at a government-funded school in England can get free school meals.",
+      "value": null,
+      "whoQualifies": [
+        "Your child is in reception, year 1 or year 2 at a government-funded school in England.",
+        "GOV.UK sets no benefit test for these year groups."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Check with your child's school how meals are arranged.",
+        "Tell your local authority if you also get any of the qualifying benefits for free school meals. Your child's school could get extra funding if you do."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/apply-free-school-meals",
+      "sourceURL": "https://www.gov.uk/apply-free-school-meals",
+      "lastChecked": "2026-11-06",
+      "regionNote": "England",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "ENG"
+      ],
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-free-nhs-dental-under-18",
+      "category": "healthFood",
+      "name": "Free NHS dental treatment for children and pregnancy",
+      "summary": "NHS dental treatment is free in England for children and young people, and for people who are pregnant or had a baby in the last 12 months.",
+      "value": {
+        "text": "Free NHS dental treatment"
+      },
+      "whoQualifies": [
+        "You are aged under 18, or under 19 and in full-time education.",
+        "You are pregnant or have had a baby in the last 12 months."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your NHS dentist that you are entitled to free treatment. They may ask for proof.",
+        "If you are pregnant or had a baby in the last 12 months, proof can be a valid maternity exemption certificate, a MatB1 certificate or a birth certificate."
+      ],
+      "documents": [
+        "A valid maternity exemption certificate, MatB1 certificate or birth certificate, if you are pregnant or had a baby in the last 12 months"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nhs.uk/nhs-services/dentists/who-is-entitled-to-free-nhs-dental-treatment-in-england/",
+      "sourceURL": "https://www.nhs.uk/nhs-services/dentists/who-is-entitled-to-free-nhs-dental-treatment-in-england/",
+      "lastChecked": "2026-11-06",
+      "regionNote": "England",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "ENG"
+      ],
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-free-nhs-prescriptions",
+      "category": "healthFood",
+      "name": "Free NHS prescriptions for children and pregnancy",
+      "summary": "In England, NHS prescriptions are free for children under 16, for 16 to 18 year olds in full-time education, and for pregnant women and new mothers who hold a maternity exemption certificate.",
+      "value": {
+        "text": "Free prescriptions. The usual charge is £9.90 per item."
+      },
+      "whoQualifies": [
+        "You are under 16.",
+        "You are aged 16, 17 or 18 and in full-time education. You may need to show proof.",
+        "You are pregnant or gave birth in the last 12 months and have a valid maternity exemption certificate."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell the pharmacy you are entitled to free prescriptions. Under-16s need no proof if their date of birth is printed on the prescription.",
+        "For the pregnancy route, ask your midwife, doctor or health visitor to apply for a maternity exemption certificate."
+      ],
+      "documents": [
+        "A valid maternity exemption certificate, if you are pregnant or gave birth in the last 12 months",
+        "Proof you are in full-time education, if you are 16 to 18"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/free-nhs-prescriptions",
+      "sourceURL": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/free-nhs-prescriptions",
+      "lastChecked": "2026-11-06",
+      "regionNote": "England. Scotland, Wales and Northern Ireland have their own rules.",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "ENG"
+      ],
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-maternity-exemption-certificate",
+      "babyWithinMonths": 12,
+      "category": "healthFood",
+      "name": "Maternity Exemption Certificate",
+      "summary": "A certificate that gives free NHS prescriptions during pregnancy and for 12 months after the due date or birth. It also proves you can get free NHS dental treatment while pregnant.",
+      "value": {
+        "text": "Free NHS prescriptions and free NHS dental treatment"
+      },
+      "whoQualifies": [
+        "When you apply, you are pregnant or have given birth in the last 12 months.",
+        "You cannot apply for the certificate yourself."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Speak to your midwife, doctor or health visitor. They complete the application for you.",
+        "A digital certificate arrives by email. A paper certificate arrives by post within 10 working days of NHSBSA receiving the application."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nhsbsa.nhs.uk/exemption-certificates/maternity-exemption-certificates",
+      "sourceURL": "https://www.nhsbsa.nhs.uk/exemption-certificates/maternity-exemption-certificates",
+      "lastChecked": "2026-11-06",
+      "regionNote": "England",
+      "interactionNote": "The certificate starts one month before NHSBSA receives your application and expires 12 months after your due date or your baby's birth.",
+      "incomeTest": "none",
+      "nations": [
+        "ENG"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-carers-allowance",
+      "requires": ["caring", "publicFunds"],
+      "category": "housingHardship",
+      "name": "Carer's Allowance",
+      "summary": "A weekly payment for people who care for someone at least 35 hours a week when that person gets certain disability benefits.",
+      "value": {
+        "text": "£86.45 a week",
+        "annualMinorUnitsLow": 449540,
+        "annualMinorUnitsHigh": 449540
+      },
+      "whoQualifies": [
+        "You are 16 or over.",
+        "You spend at least 35 hours a week caring for someone.",
+        "Your earnings are £204 or less a week after tax, National Insurance and expenses.",
+        "The person you care for already gets a qualifying benefit, such as Personal Independence Payment (daily living component), Disability Living Allowance (middle or highest care rate) or Attendance Allowance.",
+        "You are not in full-time education or studying 21 hours a week or more.",
+        "You have lived in England, Scotland or Wales for at least 2 of the last 3 years, unless an exception applies."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online through the link on the GOV.UK page. If you cannot apply online you can apply by post.",
+        "You can backdate your claim by up to 3 months."
+      ],
+      "documents": [
+        "Your National Insurance number, and your partner's if you have a partner",
+        "Bank or building society details, unless you get the State Pension",
+        "Employment details and your latest payslip, if you work",
+        "The date of birth and address of the person you care for, and their National Insurance number if they are 16 or over, or their Disability Living Allowance reference if they are under 16"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/carers-allowance",
+      "sourceURL": "https://www.gov.uk/carers-allowance/eligibility",
+      "lastChecked": "2026-11-06",
+      "regionNote": "England and Wales. In Scotland you apply for Carer Support Payment instead.",
+      "interactionNote": "If your State Pension is £86.45 a week or more, you will not get a Carer's Allowance payment.",
+      "incomeTest": "individual",
+      "singleCheckBands": [],
+      "singleMaybeBands": ["b1"],
+      "nations": [
+        "ENG",
+        "WLS",
+        "NIR"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-disability-living-allowance-children",
+      "requires": ["childDisability", "publicFunds"],
+      "category": "housingHardship",
+      "name": "Disability Living Allowance for children",
+      "summary": "A tax-free payment to help with extra costs for a child under 16 who has difficulty walking or needs much more looking after than other children of the same age.",
+      "value": {
+        "text": "Between £30.30 and £194.60 a week, depending on how much help the child needs",
+        "annualMinorUnitsLow": 157560,
+        "annualMinorUnitsHigh": 1011920
+      },
+      "whoQualifies": [
+        "Your child is under 16. Anyone over 16 applies for Personal Independence Payment instead.",
+        "They have difficulties walking or need much more looking after than a child of the same age without a disability.",
+        "They have had these difficulties for at least 3 months and are expected to have them for at least 6 months.",
+        "The higher mobility rate needs the child to be 3 or over. The lower mobility rate needs the child to be 5 or over.",
+        "You live in England or Wales when you claim, unless you qualify to claim from abroad.",
+        "You can claim whether you are in or out of work."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "between",
+          "number": 0,
+          "upper": 191,
+          "text": null,
+          "label": "You have a child under 16"
+        },
+        {
+          "attribute": "disabilityInFamily",
+          "comparison": "isTrue",
+          "number": null,
+          "text": null,
+          "label": "Your child has difficulty walking or needs much more looking after than a child of the same age without a disability"
+        }
+      ],
+      "howToApply": [
+        "Print and complete the claim form, or phone the Disability Living Allowance helpline on 0800 121 4600 and ask for a printed form.",
+        "Your claim starts on the date the form is received, or the date you call if you return the claim pack within 6 weeks. Payments cannot be backdated.",
+        "After you apply you get a letter within 3 weeks confirming your application."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/disability-living-allowance-children",
+      "sourceURL": "https://www.gov.uk/disability-living-allowance-children/eligibility",
+      "lastChecked": "2026-11-06",
+      "regionNote": "England and Wales. Scotland has Child Disability Payment. Northern Ireland has a separate service.",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "ENG",
+        "WLS",
+        "NIR"
+      ],
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-council-tax-reduction",
+      "requires": ["publicFunds"],
+      "category": "housingHardship",
+      "name": "Council Tax Reduction",
+      "summary": "Help with your Council Tax bill if you are on a low income or claim benefits. Each council runs its own scheme, so the details vary by area.",
+      "value": {
+        "text": "Your bill could be reduced by up to 100%"
+      },
+      "whoQualifies": [
+        "You could be eligible if you are on a low income or claim benefits.",
+        "You can own your home, rent, be unemployed or be working.",
+        "Your household income counts, including savings, pensions and your partner's income.",
+        "The outcome depends on where you live, your circumstances, whether your children live with you, and whether other adults live with you."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to your local council. Enter your postcode on GOV.UK to find it."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/council-tax-reduction",
+      "sourceURL": "https://www.gov.uk/council-tax-reduction",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Run by your local council. Northern Ireland has a different scheme.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": [
+        "ENG",
+        "SCT",
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-universal-credit",
+      "requires": ["publicFunds"],
+      "category": "housingHardship",
+      "name": "Universal Credit",
+      "summary": "A monthly payment if you are on a low income or need help with living costs. You can get it while working, including part time or self-employed.",
+      "value": {
+        "text": "Standard allowance each month: £338.58 single under 25, £424.90 single 25 or over, £528.34 couple both under 25, £666.97 couple with either 25 or over. Extra amounts can be added."
+      },
+      "whoQualifies": [
+        "You can be out of work, working, or unable to work.",
+        "You live in the UK and are 18 or over (some 16 and 17 year olds can claim).",
+        "You are under State Pension age.",
+        "You have £16,000 or less in money, savings and investments."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Check what you could get with a benefits calculator, then apply on GOV.UK."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/universal-credit",
+      "sourceURL": "https://www.gov.uk/universal-credit",
+      "lastChecked": "2026-11-28",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-household-energy-payment",
+      "category": "housingHardship",
+      "name": "Household Energy Payment",
+      "summary": "A one-off £100 towards energy costs for homes in council tax bands A to D in England, paid from January 2027.",
+      "value": {
+        "text": "£100 once for each eligible home"
+      },
+      "whoQualifies": [
+        "Your home is in council tax band A, B, C or D.",
+        "You live there as your sole or main home on 4 January 2027.",
+        "You are liable for the council tax. Some exempt homes can also qualify."
+      ],
+      "rules": [],
+      "howToApply": [
+        "If you pay council tax by Direct Debit, your council can pay you automatically.",
+        "If not, your council will tell you how to give your bank details.",
+        "Only your council should contact you about this payment. Check before sharing details."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "You must live in the home on this day",
+          "date": "2027-01-04"
+        },
+        {
+          "label": "Give your bank details by this day, or it is credited to your council tax",
+          "date": "2027-03-01"
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households",
+      "sourceURL": "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households",
+      "lastChecked": "2026-11-28",
+      "regionNote": "England. Scotland, Wales and Northern Ireland decide their own support.",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "ENG"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-warm-home-discount",
+      "category": "housingHardship",
+      "name": "Warm Home Discount",
+      "summary": "A one-off £150 discount on your electricity bill for people who get certain means-tested benefits.",
+      "value": {
+        "text": "£150 off your electricity bill"
+      },
+      "whoQualifies": [
+        "On 23 August 2026 you or your partner got a qualifying benefit, such as Universal Credit or Pension Credit.",
+        "Your name or your partner's name was on the electricity bill that day.",
+        "Your energy supplier takes part in the scheme."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Most people in England and Wales get it automatically and receive a letter.",
+        "In Scotland some people must apply to their energy supplier."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "Call the helpline by this day if your letter asks you to",
+          "date": "2027-02-26"
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/the-warm-home-discount-scheme",
+      "sourceURL": "https://www.gov.uk/the-warm-home-discount-scheme",
+      "lastChecked": "2026-11-28",
+      "regionNote": "England, Wales and Scotland. Northern Ireland has the Affordable Warmth scheme instead.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": [
+        "ENG",
+        "SCT",
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-cold-weather-payment",
+      "requires": ["publicFunds"],
+      "category": "housingHardship",
+      "name": "Cold Weather Payment",
+      "summary": "£25 for each week of freezing weather in your area between 1 November 2026 and 31 March 2027, for people on certain benefits.",
+      "value": {
+        "text": "£25 for each 7-day cold period"
+      },
+      "whoQualifies": [
+        "You get a qualifying benefit, such as Pension Credit or Universal Credit. Extra conditions apply.",
+        "Your area is recorded or forecast at zero degrees or below for 7 days in a row."
+      ],
+      "rules": [],
+      "howToApply": [
+        "It is paid automatically. Tell the benefits office if you have a baby or a child under 5 joins your home."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/cold-weather-payment",
+      "sourceURL": "https://www.gov.uk/cold-weather-payment",
+      "lastChecked": "2026-11-28",
+      "regionNote": "England, Wales and Northern Ireland. Scotland has the Winter Heating Payment instead.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": [
+        "ENG",
+        "WLS",
+        "NIR"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-electricity-vat",
+      "category": "housingHardship",
+      "name": "No VAT on home electricity",
+      "summary": "VAT on household electricity is 0% in Great Britain from 1 October 2026. At Budget 2026 the government extended this from 31 March to 30 June 2027. Gas stays at 5%.",
+      "value": {
+        "text": "VAT on home electricity is 0% instead of 5% for this period"
+      },
+      "whoQualifies": [
+        "You use electricity at home in England, Scotland or Wales."
+      ],
+      "rules": [],
+      "howToApply": [
+        "There is nothing to claim. Check your bill shows 0% VAT on electricity.",
+        "Check GOV.UK for any change to the end date."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/government/publications/temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain",
+      "sourceURL": "https://www.gov.uk/guidance/vat-on-fuel-and-power-notice-70119",
+      "lastChecked": "2026-12-02",
+      "regionNote": "Great Britain only. Northern Ireland stays at 5%.",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "ENG",
+        "SCT",
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "gb-watersure",
+      "category": "housingHardship",
+      "name": "WaterSure water bill cap",
+      "summary": "Caps the water bill of households on a water meter who get certain benefits and need to use a lot of water.",
+      "value": {
+        "text": "Your water bill is capped"
+      },
+      "whoQualifies": [
+        "You have a water meter.",
+        "Someone in your home gets Universal Credit, Housing Benefit or Pension Credit.",
+        "You get Child Benefit for three or more children under 19 at home, or someone has a medical condition that needs extra water."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Contact your water company."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.ccw.org.uk/faq/what-is-watersure/",
+      "sourceURL": "https://www.ccw.org.uk/faq/what-is-watersure/",
+      "lastChecked": "2026-11-28",
+      "regionNote": "England. Water companies in Wales offer similar schemes.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": [
+        "ENG",
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-water-social-tariff",
+      "category": "housingHardship",
+      "name": "Water social tariffs",
+      "summary": "Water companies have schemes that lower bills for households on a low income. Who qualifies and how much differs by company.",
+      "value": null,
+      "whoQualifies": [
+        "You are on a low income. Each water company sets its own rules."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your water company about its social tariff."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.ccw.org.uk/save-money-and-water/help-with-bills/",
+      "sourceURL": "https://www.ccw.org.uk/save-money-and-water/help-with-bills/",
+      "lastChecked": "2026-11-28",
+      "regionNote": "England and Wales.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "nations": [
+        "ENG",
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-broadband-social-tariff",
+      "category": "housingHardship",
+      "name": "Broadband social tariffs",
+      "summary": "Cheaper broadband and phone packages for people on Universal Credit, Pension Credit and some other benefits.",
+      "value": {
+        "text": "Broadband from about £10 to £24 a month"
+      },
+      "whoQualifies": [
+        "Someone in your home gets Universal Credit, Pension Credit or another benefit the provider accepts."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Compare the list on Ofcom's website, then ask the provider.",
+        "You can switch to your provider's social tariff free of charge."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs",
+      "sourceURL": "https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs",
+      "lastChecked": "2026-11-28",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-support-mortgage-interest",
+      "requires": ["publicFunds"],
+      "category": "housingHardship",
+      "name": "Support for Mortgage Interest",
+      "summary": "A government loan that helps pay mortgage interest while you get certain benefits. You repay it with interest when you sell or transfer the home.",
+      "value": {
+        "text": "Help with interest, usually on up to £200,000 of your mortgage. It is a loan."
+      },
+      "whoQualifies": [
+        "You have a mortgage or home improvement loan on the home you live in.",
+        "You get Universal Credit, Pension Credit or income-related Employment and Support Allowance.",
+        "On Universal Credit, the loan usually starts after 3 months in a row."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask the benefits office that pays your qualifying benefit."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/support-for-mortgage-interest",
+      "sourceURL": "https://www.gov.uk/support-for-mortgage-interest",
+      "lastChecked": "2026-11-28",
+      "regionNote": null,
+      "interactionNote": "This is a loan, not a grant. Think about the repayment before you take it.",
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "ruledOutBySavings": true,
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-nhs-low-income-scheme",
+      "category": "healthFood",
+      "name": "NHS Low Income Scheme",
+      "summary": "Help with some health costs if your income is low, even if you do not get benefits.",
+      "value": {
+        "text": "Full or part help with NHS costs, depending on your income and needs"
+      },
+      "whoQualifies": [
+        "You and your partner have £16,000 or less in savings, investments or property, not counting your home. Care home limits differ.",
+        "Your weekly income is low compared with your weekly needs."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online or on a paper form. Some people cannot apply online.",
+        "If you already get certain benefits you may not need to apply."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme",
+      "sourceURL": "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme",
+      "lastChecked": "2026-11-28",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "ruledOutBySavings": true,
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-local-crisis-help",
+      "requires": ["publicFunds"],
+      "category": "housingHardship",
+      "name": "Local council help with essentials",
+      "summary": "Councils can help with energy, water, food and essential items. You do not have to be on benefits.",
+      "value": null,
+      "whoQualifies": [
+        "You are struggling to pay for essentials. Each council or nation sets its own rules."
+      ],
+      "rules": [],
+      "howToApply": [
+        "England: ask your council about the Crisis and Resilience Fund.",
+        "Scotland: ask about the Scottish Welfare Fund.",
+        "Wales: ask about the Discretionary Assistance Fund."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/cost-living-help-local-council",
+      "sourceURL": "https://www.gov.uk/cost-living-help-local-council",
+      "lastChecked": "2026-11-28",
+      "regionNote": "England, Scotland and Wales.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "comesWithUniversalCredit": true,
+      "nations": [
+        "ENG",
+        "SCT",
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-holiday-activities-food",
+      "category": "healthFood",
+      "name": "Free holiday clubs and food",
+      "summary": "Free holiday places with activities and food for eligible children in England, mainly at Easter, summer and Christmas.",
+      "value": null,
+      "whoQualifies": [
+        "Your child gets benefits-related free school meals under the targeted rules.",
+        "Not every child who gets free school meals from September 2026 is included. Councils can offer some places to other children."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your council about holiday activities and food places."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/government/publications/holiday-activities-and-food-programme",
+      "sourceURL": "https://www.gov.uk/government/publications/holiday-activities-and-food-programme",
+      "lastChecked": "2026-11-28",
+      "regionNote": "England.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": ["b1"],
+      "maybeBands": ["b2"],
+      "ruledOutBySavings": true,
+      "nations": [
+        "ENG"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-marriage-allowance",
+      "category": "taxRelief",
+      "name": "Marriage Allowance",
+      "summary": "A lower earner can pass part of their tax-free allowance to a husband, wife or civil partner who pays basic rate tax.",
+      "value": {
+        "text": "Reduces your partner's tax by up to £252 a year"
+      },
+      "whoQualifies": [
+        "You are married or in a civil partnership.",
+        "You pay no Income Tax, or your income is below the Personal Allowance, usually £12,570.",
+        "Your partner pays basic rate tax, usually income from £12,571 to £50,270 (£43,662 in Scotland)."
+      ],
+      "rules": [],
+      "howToApply": [
+        "The lower earner applies on GOV.UK. Earlier years can be claimed back to April 2022."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/marriage-allowance",
+      "sourceURL": "https://www.gov.uk/marriage-allowance",
+      "lastChecked": "2026-11-28",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [],
+      "maybeBands": ["b1", "b2", "b3", "b4", "b5"],
+      "requiresMarriage": true,
+      "endsAtLimit": true,
+      "nations": null,
+      "limitedFor": [
+        "from60to100",
+        "over100"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-energy-support-grant",
+      "category": "housingHardship",
+      "name": "Energy debt grant (British Gas Energy Trust)",
+      "summary": "A charity grant that can clear gas or electricity debt, including for customers of some other suppliers.",
+      "value": {
+        "text": "Up to £1,700 to write off energy debt"
+      },
+      "whoQualifies": [
+        "You live in England, Scotland or Wales and have a current energy account in debt.",
+        "Household income is usually below £25,000, with some exceptions.",
+        "You have had independent money advice in the last 6 months.",
+        "Customers of several other suppliers must ask their own supplier's fund first."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Check the criteria on the Trust's website and apply there."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://britishgasenergytrust.org.uk/grants-available/",
+      "sourceURL": "https://britishgasenergytrust.org.uk/grants-available/",
+      "lastChecked": "2026-11-28",
+      "regionNote": "England, Scotland and Wales.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": ["b1", "b2"],
+      "maybeBands": ["b3", "b4"],
+      "nations": [
+        "ENG",
+        "SCT",
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true
+    },
+    {
+      "id": "gb-neonatal-care-leave-and-pay",
+      "category": "parentalLeave",
+      "name": "Neonatal Care Leave and Pay",
+      "summary": "Extra time off, and often pay, for employed parents whose baby needs neonatal care.",
+      "value": {
+        "text": "Up to 12 weeks. Pay is £194.32 a week, or 90% of your earnings if lower"
+      },
+      "whoQualifies": [
+        "You are an employee in England, Scotland or Wales. Leave has no minimum length of service.",
+        "Your baby has spent at least 7 days in a row in neonatal care.",
+        "For pay, you have worked for your employer for at least 26 weeks and meet an earnings test.",
+        "Leave must be taken within 68 weeks of the birth."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer. The GOV.UK page sets out the notice and proof needed."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/neonatal-care-pay-leave",
+      "sourceURL": "https://www.gov.uk/neonatal-care-pay-leave",
+      "lastChecked": "2026-12-26",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "ENG",
+        "SCT",
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true,
+      "requires": [
+        "work"
+      ],
+      "babyWithinMonths": 16
+    },
+    {
+      "id": "gb-unpaid-parental-leave",
+      "category": "parentalLeave",
+      "name": "Unpaid parental leave",
+      "summary": "Unpaid time off to look after a child, with your job protected. It is open at any income.",
+      "value": {
+        "text": "Unpaid. 18 weeks for each child, usually no more than 4 weeks a year"
+      },
+      "whoQualifies": [
+        "You are an employee, not self-employed, an agency worker or a contractor.",
+        "You are named on the child's birth or adoption certificate, or have parental responsibility.",
+        "The child is under 18."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Give your employer 21 days' notice."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/parental-leave",
+      "sourceURL": "https://www.gov.uk/parental-leave",
+      "lastChecked": "2026-12-26",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "ENG",
+        "SCT",
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true,
+      "requires": [
+        "work"
+      ]
+    },
+    {
+      "id": "gb-carers-leave",
+      "category": "housingHardship",
+      "name": "Carer's leave",
+      "summary": "A week of unpaid leave each year for employees who care for someone with a long-term need.",
+      "value": {
+        "text": "Unpaid. Up to 1 week every 12 months"
+      },
+      "whoQualifies": [
+        "You are an employee. There is no minimum length of service.",
+        "You care for a dependant who has a long-term care need."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your employer, giving notice."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/carers-leave",
+      "sourceURL": "https://www.gov.uk/carers-leave",
+      "lastChecked": "2026-12-26",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "ENG",
+        "SCT",
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true,
+      "requires": [
+        "work",
+        "caring"
+      ]
+    },
+    {
+      "id": "gb-personal-independence-payment",
+      "category": "housingHardship",
+      "name": "Personal Independence Payment (PIP)",
+      "summary": "Money for people aged 16 or over who need extra help because of a long-term illness or disability.",
+      "value": {
+        "text": "£30.30 to £194.60 a week. Income and savings do not matter"
+      },
+      "whoQualifies": [
+        "You are 16 or over, and usually under State Pension age when you first claim.",
+        "You have a long-term condition or disability that makes everyday tasks or getting around difficult.",
+        "You expect the difficulties to last at least 12 months from when they started.",
+        "Residence and immigration conditions apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Start a claim through the GOV.UK page."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/pip",
+      "sourceURL": "https://www.gov.uk/pip/eligibility",
+      "lastChecked": "2026-12-26",
+      "regionNote": "England and Wales. Northern Ireland has its own PIP service. In Scotland apply for Adult Disability Payment.",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": true,
+      "requires": [
+        "disability",
+        "publicFunds"
+      ]
+    },
+    {
+      "id": "gb-attendance-allowance",
+      "category": "housingHardship",
+      "name": "Attendance Allowance",
+      "summary": "A weekly payment for people over State Pension age who need help or supervision because of a disability.",
+      "value": {
+        "text": "£76.70 or £114.60 a week. It is not means-tested"
+      },
+      "whoQualifies": [
+        "You have reached State Pension age.",
+        "You have needed help with caring for yourself, or supervision, for at least 6 months.",
+        "You do not get Disability Living Allowance or PIP.",
+        "Residence and immigration conditions apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Claim using the form on the GOV.UK page."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/attendance-allowance",
+      "sourceURL": "https://www.gov.uk/attendance-allowance/eligibility",
+      "lastChecked": "2026-12-26",
+      "regionNote": "In Scotland apply for Pension Age Disability Payment.",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": true,
+      "requires": [
+        "overPensionAge",
+        "disability",
+        "publicFunds"
+      ]
+    },
+    {
+      "id": "gb-bereavement-support-payment",
+      "category": "housingHardship",
+      "name": "Bereavement Support Payment",
+      "summary": "Help after a husband, wife or partner dies. What you earn or save does not affect it.",
+      "value": {
+        "text": "Up to £3,500 once, then up to £350 a month for 18 months"
+      },
+      "whoQualifies": [
+        "Your partner died and you were under State Pension age.",
+        "Your partner paid enough National Insurance, or died because of their work.",
+        "If you were not married, you needed Child Benefit entitlement or a pregnancy at the time.",
+        "Claim within 3 months to get the full amount, and usually within 21 months."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Claim as soon as you can, through the GOV.UK page."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/bereavement-support-payment",
+      "sourceURL": "https://www.gov.uk/bereavement-support-payment/eligibility",
+      "lastChecked": "2026-12-26",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": true,
+      "requires": [
+        "partnerDied"
+      ]
+    },
+    {
+      "id": "gb-guardians-allowance",
+      "category": "cashPerChild",
+      "name": "Guardian's Allowance",
+      "summary": "A weekly tax-free payment for bringing up a child whose parents have died.",
+      "value": {
+        "text": "£22.95 a week for each child"
+      },
+      "whoQualifies": [
+        "You are bringing up someone else's child and you qualify for Child Benefit.",
+        "The child's parents have died, or one has died and the other meets set conditions.",
+        "One parent met the birth or residence condition."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Claim using the form on the GOV.UK page."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/guardians-allowance",
+      "sourceURL": "https://www.gov.uk/guardians-allowance/eligibility",
+      "lastChecked": "2026-12-26",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": true,
+      "requires": [
+        "orphanedChild"
+      ]
+    },
+    {
+      "id": "gb-council-tax-single-person-discount",
+      "category": "housingHardship",
+      "name": "Council Tax single person discount",
+      "summary": "A quarter off the Council Tax bill when only one adult in the home counts towards it.",
+      "value": {
+        "text": "25% off your Council Tax bill"
+      },
+      "whoQualifies": [
+        "You pay Council Tax and live on your own, or everyone else in your home is not counted.",
+        "Children under 18 are not counted."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to your local council."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/council-tax/who-has-to-pay",
+      "sourceURL": "https://www.gov.uk/council-tax/who-has-to-pay",
+      "lastChecked": "2026-12-26",
+      "regionNote": "England, Scotland and Wales. Northern Ireland uses rates instead.",
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": [
+        "ENG",
+        "SCT",
+        "WLS"
+      ],
+      "limitedFor": null,
+      "oftenMissed": true,
+      "requires": [
+        "single"
+      ]
+    },
+    {
+      "id": "gb-specified-adult-childcare-credits",
+      "category": "taxRelief",
+      "name": "Childcare credits for grandparents and relatives",
+      "summary": "National Insurance credits for a relative who cares for a child under 12 while a parent works.",
+      "value": {
+        "text": "National Insurance credits towards the relative's State Pension"
+      },
+      "whoQualifies": [
+        "The relative is a grandparent or other eligible family member, aged 16 to State Pension age.",
+        "They cared for a child under 12.",
+        "The parent claimed Child Benefit and does not need the credits themselves.",
+        "The parent countersigns the application."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Complete form CA9176 after 31 October following the tax year you are claiming for."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.uk/guidance/apply-for-specified-adult-childcare-credits",
+      "sourceURL": "https://www.gov.uk/guidance/apply-for-specified-adult-childcare-credits",
+      "lastChecked": "2026-12-26",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "nations": null,
+      "limitedFor": null,
+      "oftenMissed": true
+    }
+  ],
+  "nations": [
+    {
+      "id": "ENG",
+      "title": "England"
+    },
+    {
+      "id": "SCT",
+      "title": "Scotland"
+    },
+    {
+      "id": "WLS",
+      "title": "Wales"
+    },
+    {
+      "id": "NIR",
+      "title": "Northern Ireland"
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2",
+      "b3"
+    ],
+    "middleBandIDs": [
+      "b4"
+    ],
+    "asksTopEarner": true,
+    "asksUniversalCredit": true,
+    "savingsLimitLabel": "£16,000",
+    "workNote": "Working means expecting to earn at least £2,643.68 before tax every 3 months, aged 21 or over. Count parental, sick or annual leave as working.",
+    "notes": [
+      {
+        "id": "gb-note-child-benefit-charge",
+        "topEarner": [
+          "from60to100",
+          "over100"
+        ],
+        "title": "Child Benefit charge",
+        "text": "If either of you has adjusted net income over £60,000, some Child Benefit is paid back through tax, and all of it over £80,000. You can still claim and opt out of payments, which can protect National Insurance credits."
+      },
+      {
+        "id": "gb-note-childcare-limit",
+        "topEarner": [
+          "over100"
+        ],
+        "title": "Childcare limit at £100,000",
+        "text": "If either parent's adjusted net income is over £100,000, you cannot get Tax-Free Childcare or the working-parent funded hours. In England, the 15 hours for 3 and 4 year olds do not depend on income."
+      },
+      {
+        "id": "gb-note-personal-allowance",
+        "topEarner": [
+          "over100"
+        ],
+        "title": "Tax-free allowance",
+        "text": "Your Personal Allowance goes down by £1 for every £2 of adjusted net income over £100,000, and is zero from £125,140."
+      },
+      {
+        "id": "gb-note-pension-and-the-limit",
+        "topEarner": [
+          "over100"
+        ],
+        "title": "Pension payments and the £100,000 line",
+        "text": "Adjusted net income goes down with pension payments and Gift Aid. Example, outside Scotland: on £110,000, a gross £10,000 pension payment brings it to £100,000, saves about £6,000 of tax and can restore childcare help. The money stays in the pension until retirement age.",
+        "url": "https://www.gov.uk/guidance/adjusted-net-income"
+      },
+      {
+        "id": "gb-note-pension-allowance",
+        "topEarner": [
+          "over100"
+        ],
+        "title": "Pension annual allowance",
+        "text": "£60,000 a year. It can fall to £10,000 if adjusted income is over £260,000 and threshold income over £200,000. Unused allowance from the last 3 years may carry over.",
+        "url": "https://www.gov.uk/tax-on-your-private-pension/annual-allowance"
+      },
+      {
+        "id": "gb-note-isa",
+        "topEarner": [
+          "over100"
+        ],
+        "title": "ISA and Junior ISA",
+        "text": "For 2026 to 2027, each adult can save £20,000 in ISAs and each child £9,000 in a Junior ISA, free of tax on interest and gains.",
+        "url": "https://www.gov.uk/individual-savings-accounts"
+      },
+      {
+        "id": "gb-note-savings-and-dividends",
+        "topEarner": [
+          "over100"
+        ],
+        "title": "Savings interest and dividends",
+        "text": "Additional rate taxpayers get no tax-free allowance for savings interest outside an ISA. The dividend allowance is £500.",
+        "url": "https://www.gov.uk/apply-tax-free-interest-on-savings"
+      }
+    ]
+  }
+}

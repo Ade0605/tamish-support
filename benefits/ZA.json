@@ -1,0 +1,530 @@
+{
+  "code": "ZA",
+  "name": "South Africa",
+  "currency": "ZAR",
+  "tabLabel": "Government support",
+  "incomeBands": [
+    { "id": "b1", "label": "Under R50,000 a year", "minMinor": 0, "maxMinor": 5000000 },
+    { "id": "b2", "label": "R50,000 to R100,000 a year", "minMinor": 5000000, "maxMinor": 10000000 },
+    { "id": "b3", "label": "R100,000 to R200,000 a year", "minMinor": 10000000, "maxMinor": 20000000 },
+    { "id": "b4", "label": "R200,000 to R350,000 a year", "minMinor": 20000000, "maxMinor": 35000000 },
+    { "id": "b5", "label": "R350,000 to R600,000 a year", "minMinor": 35000000, "maxMinor": 60000000 },
+    { "id": "b6", "label": "R600,000 to R1,000,000 a year", "minMinor": 60000000, "maxMinor": 100000000 },
+    { "id": "b7", "label": "R1,000,000 a year or more", "minMinor": 100000000, "maxMinor": null }
+  ],
+  "regionNote": "These schemes apply across South Africa. SASSA grants have a means test (income and assets), and SASSA sets the limits, so ask SASSA for the current figures. The lists of no-fee schools are published each year by the provinces.",
+  "portalURL": "https://www.gov.za/services/child-care-social-benefits",
+  "verifiedOn": "2026-11-28",
+  "schemes": [
+    {
+      "id": "za-child-support-grant",
+      "category": "cashPerChild",
+      "name": "Child Support Grant",
+      "summary": "A monthly SASSA grant for the main caregiver of a child under 18, paid for each child. There is a means test on the income of the applicant and their spouse.",
+      "value": {
+        "text": "R580 a month for each child (from April 2026).",
+        "annualMinorUnitsLow": 696000,
+        "annualMinorUnitsHigh": 696000
+      },
+      "whoQualifies": [
+        "You are a South African citizen or permanent resident, and you and the child live in South Africa.",
+        "You are the child's primary caregiver, for example a parent, a grandparent or a child over 16 who heads a family. If you are not the parent you may need an affidavit or a letter, for example from a school principal.",
+        "The child is under 18.",
+        "You cannot get the grant for more than six children who are not your biological or legally adopted children.",
+        "You pass the SASSA means test on your income (and your spouse's income if you are married). SASSA sets the income limits and changes them, so ask SASSA for the current figures."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 215,
+          "label": "You have a child under 18"
+        }
+      ],
+      "howToApply": [
+        "Go to your nearest SASSA office with your documents.",
+        "Fill in the application form in front of a SASSA official. The form is not available online.",
+        "Keep the receipt you are given as proof that you applied.",
+        "Processing can take up to three months. If approved, payment starts from the date of application.",
+        "If you are refused, you can appeal to the Minister of Social Development within 90 days."
+      ],
+      "documents": [
+        "Your 13-digit barcoded ID and the child's birth certificate (the SASSA page lists other ways to prove identity if you do not have them)",
+        "Proof of your earnings",
+        "Proof of any maintenance you receive for the child",
+        "Marriage certificate, if you are married",
+        "Court custody order, if you are divorced",
+        "Death certificate or proof that a parent is missing, if that applies"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.za/services/child-care-social-benefits/child-support-grant",
+      "sourceURL": "https://www.gov.za/services/child-care-social-benefits/child-support-grant",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "Children who receive social grants are exempt from school fees automatically (see the no-fee schools and school fee exemption scheme).",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "za-foster-child-grant",
+      "category": "cashPerChild",
+      "name": "Foster Child Grant",
+      "summary": "A monthly SASSA grant for a foster parent who has a child placed in their care by a court. The official page lists no income test.",
+      "value": {
+        "text": "R1 290 a month for each foster child (from April 2026, as confirmed by SASSA)."
+      },
+      "whoQualifies": [
+        "You are a South African citizen, permanent resident or refugee, and you and the foster child live in South Africa.",
+        "A court order places the child legally in your care and the child stays in your care.",
+        "The child is younger than 18.",
+        "The official page does not list an income test for this grant."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Go to your nearest SASSA office with your documents.",
+        "Fill in the application form in front of a SASSA official. The form is not available online.",
+        "Keep the receipt you are given as proof that you applied.",
+        "Processing can take up to three months. If approved, payment is backdated to the date the court placed the child in your care."
+      ],
+      "documents": [
+        "Your 13-digit barcoded ID (and your spouse's, if married)",
+        "The foster child's birth certificate",
+        "The court order that placed the child in your care",
+        "Proof of marital status",
+        "If you are a refugee: your status permit and refugee ID"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.za/services/child-care-social-benefits/foster-child-grant",
+      "sourceURL": "https://www.dsd.gov.za/index.php/latest-news/21-latest-news/680-sassa-confirms-2026-2027-social-grant-payment-schedule-and-increases",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "The amount is R1 290 on the SASSA 2026/27 schedule and on the gov.za page. A February 2026 government news report said R1 295, so confirm the amount at SASSA.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "za-care-dependency-grant",
+      "category": "housingHardship",
+      "name": "Care Dependency Grant",
+      "summary": "A monthly SASSA grant for the caregiver of a child under 18 with a severe disability who needs permanent care. A state medical officer assesses the child, and there is a means test.",
+      "value": {
+        "text": "R2 400 a month (from April 2026).",
+        "annualMinorUnitsLow": 2880000,
+        "annualMinorUnitsHigh": 2880000
+      },
+      "whoQualifies": [
+        "You are a South African citizen or permanent resident, and you and the child live in South Africa.",
+        "You are the parent, primary caregiver or court-appointed foster parent of a child under 18 with a severe disability who needs full-time, special care.",
+        "A state medical officer assesses the child before the grant is approved.",
+        "The child is not permanently in a state institution.",
+        "You pass the SASSA means test on your income (and your spouse's if you are married). It does not apply to foster parents. SASSA sets the income limits and changes them, so ask SASSA for the current figures."
+      ],
+      "rules": [
+        {
+          "attribute": "disabilityInFamily",
+          "comparison": "isTrue",
+          "label": "A child in your family has a severe disability and needs permanent care"
+        },
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 215,
+          "label": "You have a child under 18"
+        }
+      ],
+      "howToApply": [
+        "Go to your nearest SASSA office.",
+        "SASSA refers the child for an assessment by a state medical officer.",
+        "Fill in the application form in front of a SASSA officer. The form is not available online.",
+        "Keep the receipt you are given as proof that you applied.",
+        "Processing can take up to three months."
+      ],
+      "documents": [
+        "Your 13-digit barcoded ID and the child's birth certificate (the SASSA page lists other ways to prove identity if you do not have them)",
+        "A medical or assessment report confirming the child's disability",
+        "Proof of marital status",
+        "Proof of income, such as a payslip, three months of bank statements or a pension slip (not needed for refugee foster parents)",
+        "If you are a foster parent: the court order"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.za/services/services-residents/parenting/child-care/care-dependency-grant",
+      "sourceURL": "https://www.dsd.gov.za/index.php/latest-news/21-latest-news/680-sassa-confirms-2026-2027-social-grant-payment-schedule-and-increases",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "za-maternity-leave",
+      "category": "parentalLeave",
+      "name": "Maternity leave",
+      "summary": "Pregnant workers can take at least 4 consecutive months of maternity leave, starting up to 1 month before the due date. Workers on maternity leave may claim benefits from the UIF. Check the 2025 court ruling on parental leave.",
+      "value": {
+        "text": "At least 4 consecutive months of maternity leave."
+      },
+      "whoQualifies": [
+        "Pregnant workers are entitled to at least 4 consecutive months of maternity leave.",
+        "You may take leave from 1 month before the due date. An earlier or later start is allowed if agreed or needed for health reasons.",
+        "You may not go back to work within 6 weeks after the birth unless your doctor or midwife says it is safe."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Talk to your employer about the dates of your leave.",
+        "Claim UIF maternity benefits if you are a UIF contributor (see the UIF Maternity Benefits scheme)."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Maternity-Leave.aspx",
+      "sourceURL": "https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Maternity-Leave.aspx",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "In October 2025 the Constitutional Court (Van Wyk v Minister of Employment and Labour) ruled that the old maternity, parental and adoption leave rules were unfair and ordered interim changes while Parliament makes new law. Law firm summaries say that a single parent, or the only working parent, now gets at least 4 months of leave, and that two working parents share 4 months and 10 days. The employer does not have to pay for this leave. We could not read the court order itself, so ask your employer or the Department of Employment and Labour what applies to you.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "za-uif-maternity-benefits",
+      "category": "parentalLeave",
+      "name": "UIF Maternity Benefits",
+      "summary": "Money from the Unemployment Insurance Fund for women on maternity leave who earn less than their normal pay while away. It pays a flat rate of 66% for up to 121 days.",
+      "value": {
+        "text": "A flat rate of 66% of earnings, for up to 121 days. The benefit is the difference between what your employer pays and the UIF rate."
+      },
+      "whoQualifies": [
+        "You are a woman who contributes to the UIF and has been employed for at least 13 weeks before you apply.",
+        "You are receiving less than your normal pay while on maternity leave.",
+        "Apply before the birth or within twelve months of the birth."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online at ufiling.labour.gov.za or at your nearest labour centre."
+      ],
+      "documents": [
+        "13-digit barcoded ID, passport or other valid ID",
+        "Banking details form UI-2.8",
+        "Declaration of pay received while on maternity leave (form UI-2.7)",
+        "Application form UI-2.3",
+        "Doctor's certificate with the expected date of birth, or the birth certificate after the birth"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.labour.gov.za/DocumentCenter/Publications/Unemployment%20Insurance%20Fund/KNOW%20YOUR%20UIF%20RIGHTS%202022.pdf",
+      "sourceURL": "https://www.labour.gov.za/DocumentCenter/Publications/Unemployment%20Insurance%20Fund/KNOW%20YOUR%20UIF%20RIGHTS%202022.pdf",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "This guide is dated 2022. The rate, the 121-day limit and the deadlines are as printed there. After the October 2025 Constitutional Court ruling the Court declared parts of the UIF Act unfair, so ask the UIF whether the rules have changed.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "za-uif-parental-benefits",
+      "category": "parentalLeave",
+      "name": "UIF Parental Benefits",
+      "summary": "Money from the Unemployment Insurance Fund for the parent who did not give birth, to cover the 10 days of parental leave. It pays at a flat 66% rate.",
+      "value": {
+        "text": "10 days of parental leave, paid at a flat 66% rate, depending on the credit days you have built up."
+      },
+      "whoQualifies": [
+        "You are a UIF contributor who was employed and contributing during the 13 weeks before you apply.",
+        "You applied for parental leave with your employer first, and you will not be paid a full salary during the 10 days.",
+        "Male and female employees can qualify. A mother who gave birth cannot, because she is entitled to maternity leave."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply for parental leave from your employer.",
+        "Apply at the nearest labour centre. Parental benefit applications are made at a labour centre."
+      ],
+      "documents": [
+        "13-digit barcoded ID, passport or other valid ID",
+        "Banking details form UI-2.8",
+        "Full birth certificate of the child with details of both parents",
+        "Employer's UI-19 form",
+        "Declaration of pay received while on leave (form UI-2.7)",
+        "Form UI-2.9"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.labour.gov.za/DocumentCenter/Publications/Unemployment%20Insurance%20Fund/KNOW%20YOUR%20UIF%20RIGHTS%202022.pdf",
+      "sourceURL": "https://www.labour.gov.za/DocumentCenter/Publications/Unemployment%20Insurance%20Fund/KNOW%20YOUR%20UIF%20RIGHTS%202022.pdf",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "This guide is dated 2022. After the October 2025 Constitutional Court ruling on parental leave, the Court declared parts of the UIF Act unfair, so ask the UIF whether the 10-day rule has changed.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "za-uif-adoption-benefits",
+      "category": "parentalLeave",
+      "name": "UIF Adoption Benefits",
+      "summary": "Money from the Unemployment Insurance Fund for one adopting parent when a court makes an adoption order for a child younger than two. Payment can last up to 365 days, depending on your credits.",
+      "value": {
+        "text": "Benefits for a maximum of 365 days, depending on your UIF credits. The benefit is the difference between what your employer pays and the UIF rate."
+      },
+      "whoQualifies": [
+        "The adopted child is younger than two years.",
+        "Only one contributor of the adopting parents can apply.",
+        "Apply within 12 months after the adoption order was issued by a competent court.",
+        "Benefits are payable from the date the court grants the adoption order."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online at ufiling.labour.gov.za or at your nearest labour centre."
+      ],
+      "documents": [
+        "13-digit barcoded ID, passport or other valid ID",
+        "Banking details form UI-2.8",
+        "Application form UI-2.4",
+        "Declaration of pay received while on adoption leave (form UI-2.7)",
+        "Certified copy of the adopted child's birth certificate",
+        "Certified copy of the adoption order"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.labour.gov.za/DocumentCenter/Publications/Unemployment%20Insurance%20Fund/KNOW%20YOUR%20UIF%20RIGHTS%202022.pdf",
+      "sourceURL": "https://www.labour.gov.za/DocumentCenter/Publications/Unemployment%20Insurance%20Fund/KNOW%20YOUR%20UIF%20RIGHTS%202022.pdf",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "This guide is dated 2022. After the October 2025 Constitutional Court ruling, the Court declared parts of the UIF Act unfair, so ask the UIF whether the rules have changed.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "za-no-fee-schools",
+      "category": "childcare",
+      "name": "No-fee schools and school fee exemption",
+      "summary": "Public schools in poorer areas (quintiles 1 to 3) can be declared no-fee schools by the province. At fee-charging public schools, families who cannot pay can apply for full, partial or conditional exemption.",
+      "value": {
+        "text": "No school fees at no-fee schools. Exemption from fees at fee-charging public schools: full exemption when fees are above 10% of family income, partial between 3.5% and 10%."
+      },
+      "whoQualifies": [
+        "No-fee schools are public schools serving disadvantaged communities (quintiles 1 to 3). Provinces publish the lists each year.",
+        "At a fee-charging public school, households unable to pay the full fees can apply for full, partial or conditional exemption.",
+        "Children in orphanages, foster or youth care, or child-headed households are exempt automatically.",
+        "Children who receive social grants are exempt automatically."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply through the school's governing body (SGB) using the official forms.",
+        "The school must tell you the outcome within 7 days of your application.",
+        "If you are refused, you can appeal to the Provincial Head of Department within 30 days."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.za/faq/education/where-can-i-get-information-about-school-fees-and-no-fee-schools",
+      "sourceURL": "https://www.gov.za/faq/education/where-can-i-get-information-about-school-fees-and-no-fee-schools",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4",
+        "b5"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "za-national-school-nutrition-programme",
+      "category": "healthFood",
+      "name": "National School Nutrition Programme",
+      "summary": "A Department of Basic Education programme that gives meals during school hours to learners at quintile 1 to 3 public primary and secondary schools, and at identified special schools.",
+      "value": {
+        "text": "Meals during school hours, with no charge to the family."
+      },
+      "whoQualifies": [
+        "Learners at quintile 1 to 3 public primary and secondary schools, and identified special schools.",
+        "Nothing to apply for. The school serves the meals."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your child's school whether it is part of the programme."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.vukuzenzele.gov.za/feeding-south-africas-learners",
+      "sourceURL": "https://www.vukuzenzele.gov.za/feeding-south-africas-learners",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "The only official page found for this scheme is a 2016 government article, so check the details with your school or provincial education department.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "za-early-childhood-development-subsidy",
+      "category": "childcare",
+      "name": "Early childhood development (ECD) subsidy",
+      "summary": "The Government pays a daily subsidy for each child at registered early childhood development programmes that are approved at Silver or Gold level. The subsidy goes to the programme, not to the parent.",
+      "value": {
+        "text": "R24 per child per day paid to the programme (up from R17)."
+      },
+      "whoQualifies": [
+        "Your child attends an ECD programme registered at Silver or Gold level.",
+        "The Minister's speech does not mention any income test for families."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your ECD programme whether it is registered, and at what level. Registration is done by the programme through the eCares system."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.za/news/speeches/conferences-summits-seminars-and-workshops/minister-siviwe-gwarube-bana-pele-ecd",
+      "sourceURL": "https://www.gov.za/news/speeches/conferences-summits-seminars-and-workshops/minister-siviwe-gwarube-bana-pele-ecd",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "za-free-health-services",
+      "category": "healthFood",
+      "name": "Free health services for pregnant women and children under six",
+      "summary": "Under the National Health Act, the State and State-funded clinics must give pregnant and lactating women and children under six free health services. This is for people who are not on a medical aid scheme.",
+      "value": {
+        "text": "Free health services at public clinics and community health centres."
+      },
+      "whoQualifies": [
+        "Pregnant and lactating women, and children below the age of six, who are not members or beneficiaries of medical aid schemes.",
+        "The Act says this is subject to any condition the Minister of Health prescribes."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 71,
+          "label": "You have a child below the age of six (and are not on a medical aid scheme)"
+        }
+      ],
+      "howToApply": [
+        "Go to a public clinic or community health centre. Prenatal care is provided free at public health clinics.",
+        "For more information, call the Department of Health on 012 395 8000."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.gov.za/services/birth/prenatal-care",
+      "sourceURL": "https://www.parliament.gov.za/storage/app/media/Acts/2003/Act_61_of_2003_National_Health_Act.pdf",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "za-medical-scheme-fees-tax-credit",
+      "category": "taxRelief",
+      "name": "Medical scheme fees tax credit",
+      "summary": "A monthly SARS tax credit for people who pay medical scheme fees for themselves and their dependants. It lowers the tax you pay.",
+      "value": {
+        "text": "For 2026/27: R376 a month for you, R376 for your first dependant and R254 for each additional dependant."
+      },
+      "whoQualifies": [
+        "You pay medical scheme fees for yourself and your dependants.",
+        "A child who is covered on your medical scheme counts as a dependant."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your employer or SARS how the credit is applied to your tax."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/",
+      "sourceURL": "https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "za-social-relief-of-distress",
+      "category": "housingHardship",
+      "name": "Social Relief of Distress (SRD) grant",
+      "summary": "A temporary SASSA payment for people aged 18 to 60 with insufficient means to meet their basic needs. The Government has extended payments to 31 March 2027.",
+      "value": {
+        "text": "R370 a month. The 2026 Budget keeps it at R370 and funds payments until 31 March 2027."
+      },
+      "whoQualifies": [
+        "You are aged 18 to 60 and live in South Africa.",
+        "You are a citizen, permanent resident, refugee, or hold a listed special permit or a valid section 22 asylum permit or visa.",
+        "You are registered on the Department of Home Affairs database or SASSA's social grant database.",
+        "You have insufficient means. SASSA does not publish the income limit on the page we read, so check the SRD site.",
+        "You do not live in a government-funded or subsidised institution and do not unreasonably refuse employment or education."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply online through the SASSA SRD portal (srd.sassa.gov.za).",
+        "You may need to complete a biometric identity check. SASSA offices can help if you have no smartphone or computer."
+      ],
+      "documents": [],
+      "keyDates": [
+        {
+          "label": "SRD payments are funded until this date. Check what happens next",
+          "date": "2027-03-31",
+          "repeatEveryMonths": null
+        }
+      ],
+      "ageTriggers": [],
+      "officialURL": "https://srd.sassa.gov.za/",
+      "sourceURL": "https://www.sanews.gov.za/south-africa/social-grants-increase",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1"
+      ],
+      "maybeBands": [],
+      "oftenMissed": false
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "za-note-means",
+        "topEarner": [],
+        "bandIDs": [
+          "b3"
+        ],
+        "title": "Grants have a means test",
+        "text": "SASSA checks income before paying most grants. Check the current limit with SASSA, because published figures differ."
+      }
+    ]
+  }
+}

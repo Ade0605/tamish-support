@@ -1,0 +1,204 @@
+{
+  "code": "DK",
+  "name": "Denmark",
+  "currency": "DKK",
+  "tabLabel": "Benefits",
+  "incomeBands": [
+    {
+      "id": "b1",
+      "label": "Under DKK 250,000",
+      "minMinor": 0,
+      "maxMinor": 25000000
+    },
+    {
+      "id": "b2",
+      "label": "DKK 250,000 to DKK 400,000",
+      "minMinor": 25000000,
+      "maxMinor": 40000000
+    },
+    {
+      "id": "b3",
+      "label": "DKK 400,000 to DKK 550,000",
+      "minMinor": 40000000,
+      "maxMinor": 55000000
+    },
+    {
+      "id": "b4",
+      "label": "DKK 550,000 to DKK 750,000",
+      "minMinor": 55000000,
+      "maxMinor": 75000000
+    },
+    {
+      "id": "b5",
+      "label": "DKK 750,000 to DKK 1,000,000",
+      "minMinor": 75000000,
+      "maxMinor": 100000000
+    },
+    {
+      "id": "b6",
+      "label": "DKK 1,000,000 to DKK 1,900,000",
+      "minMinor": 100000000,
+      "maxMinor": 190000000
+    },
+    {
+      "id": "b7",
+      "label": "DKK 1,900,000 or more",
+      "minMinor": 190000000,
+      "maxMinor": null
+    }
+  ],
+  "regionNote": "A short guide to some of the main national support, not all of it. Some official pages are in Danish. Local help is not listed.",
+  "portalURL": "https://lifeindenmark.borger.dk/family-and-children/family-benefits",
+  "verifiedOn": "2026-12-21",
+  "schemes": [
+    {
+      "id": "dk-child-youth-benefit",
+      "category": "cashPerChild",
+      "name": "Child and youth benefit",
+      "summary": "A tax-free payment for each child until 18. It is reduced for parents with high incomes.",
+      "value": {
+        "text": "2027, each quarter: DKK 5,478 (age 0 to 2), DKK 4,332 (3 to 6), DKK 3,408 (7 to 14). Then DKK 1,136 a month (15 to 17)"
+      },
+      "whoQualifies": [
+        "You have a child under 18. The full amount builds up with years of living or working in Denmark.",
+        "It is reduced when a parent earns more than about DKK 989,100 in 2027 (DKK 961,100 in 2026)."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Check with Udbetaling Danmark. Newcomers usually need to apply."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits",
+      "sourceURL": "https://www.borger.dk/familie-og-boern/Familieydelser-oversigt/Boerne-ungeydelse",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "maybeBands": [
+        "b6",
+        "b7"
+      ]
+    },
+    {
+      "id": "dk-child-allowance",
+      "category": "cashPerChild",
+      "name": "Child allowance",
+      "summary": "Extra allowances, for example for single parents, families with twins and some pensioners.",
+      "value": {
+        "text": "For single parents in 2027: DKK 1,786 a quarter per child plus an extra DKK 1,820 a quarter"
+      },
+      "whoQualifies": [
+        "You and the child live in Denmark and the child is unmarried.",
+        "You are a single parent, or in another listed situation."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to Udbetaling Danmark."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-allowance",
+      "sourceURL": "https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-allowance",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "none"
+    },
+    {
+      "id": "dk-parental-leave",
+      "category": "parentalLeave",
+      "name": "Maternity, paternity and parental leave benefit",
+      "summary": "Paid leave around a birth, with weeks for each parent and weeks that can be shared.",
+      "value": {
+        "text": "Generally 24 weeks after birth for each parent who live together, plus 4 weeks before birth for the mother. At most DKK 5,195 a week before tax in 2027"
+      },
+      "whoQualifies": [
+        "Conditions about work and residence apply."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Tell your employer, and apply through Udbetaling Danmark where needed."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://lifeindenmark.borger.dk/family-and-children/family-benefits/maternity-paternity-benefits",
+      "sourceURL": "https://lifeindenmark.borger.dk/family-and-children/family-benefits/maternity-paternity-benefits",
+      "lastChecked": "2026-12-21",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": false,
+      "incomeTest": "none"
+    },
+    {
+      "id": "dk-daycare-income-subsidy",
+      "category": "childcare",
+      "name": "Income-based daycare subsidy",
+      "summary": "Reduces what you pay for daycare, by household income.",
+      "value": {
+        "text": "In 2026: full subsidy of the eligible fee up to DKK 218,101 of income, part subsidy up to DKK 677,500"
+      },
+      "whoQualifies": [
+        "Your child has a daycare place.",
+        "Household income is under DKK 677,500 in 2026. The limits are higher with more children or for single parents."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Apply to your municipality."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://lifeindenmark.borger.dk/family-and-children/childcare/income-based-daycare-subsidy--sibling-subsidy-and-other-subsidies",
+      "sourceURL": "https://lifeindenmark.borger.dk/family-and-children/childcare/income-based-daycare-subsidy--sibling-subsidy-and-other-subsidies",
+      "lastChecked": "2026-11-29",
+      "regionNote": null,
+      "interactionNote": null,
+      "oftenMissed": true,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "maybeBands": [
+        "b4",
+        "b5"
+      ]
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "dk-note-reduction",
+        "topEarner": [],
+        "bandIDs": [
+          "b6",
+          "b7"
+        ],
+        "title": "Child benefit is reduced for high earners",
+        "text": "In 2027 it is reduced when a parent earns more than about DKK 989,100 a year (DKK 961,100 in 2026)."
+      }
+    ]
+  }
+}

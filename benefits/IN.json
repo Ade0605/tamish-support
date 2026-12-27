@@ -1,0 +1,369 @@
+{
+  "code": "IN",
+  "name": "India",
+  "currency": "INR",
+  "tabLabel": "Government support",
+  "incomeBands": [
+    { "id": "b1", "label": "Under ₹1,00,000 a year", "minMinor": 0, "maxMinor": 10000000 },
+    { "id": "b2", "label": "₹1,00,000 to ₹2,50,000 a year", "minMinor": 10000000, "maxMinor": 25000000 },
+    { "id": "b3", "label": "₹2,50,000 to ₹4,00,000 a year", "minMinor": 25000000, "maxMinor": 40000000 },
+    { "id": "b4", "label": "₹4,00,000 to ₹8,00,000 a year", "minMinor": 40000000, "maxMinor": 80000000 },
+    { "id": "b5", "label": "₹8,00,000 to ₹15,00,000 a year", "minMinor": 80000000, "maxMinor": 150000000 },
+    { "id": "b6", "label": "₹15,00,000 to ₹30,00,000 a year", "minMinor": 150000000, "maxMinor": 300000000 },
+    { "id": "b7", "label": "₹30,00,000 a year or more", "minMinor": 300000000, "maxMinor": null }
+  ],
+  "regionNote": "These are national schemes. Health, school meals, school admission and child protection are largely run by state governments, so how they work, and sometimes the amounts, can differ by state. Ask your Anganwadi centre, ASHA worker or local office.",
+  "portalURL": "https://www.india.gov.in",
+  "verifiedOn": "2026-11-28",
+  "schemes": [
+    {
+      "id": "in-maternity-benefit",
+      "category": "parentalLeave",
+      "name": "Maternity benefit (Code on Social Security, 2020)",
+      "summary": "Paid maternity leave from your employer for women who worked at least 80 days in the 12 months before the expected delivery. It is up to 26 weeks, or 12 weeks with two or more surviving children.",
+      "value": {
+        "text": "Paid leave at your average daily wage: up to 26 weeks (no more than 8 weeks before the expected delivery), or 12 weeks (no more than 6 before) if you already have two or more surviving children."
+      },
+      "whoQualifies": [
+        "You are a woman who has actually worked in the employer's establishment for not less than 80 days in the 12 months before the expected delivery date.",
+        "A woman who legally adopts a child below three months old, or a commissioning mother, gets 12 weeks from the date the child is handed over.",
+        "If the work can be done from home, the employer may allow it after the leave, on terms you both agree.",
+        "You get a medical bonus of ₹3,500, or the amount the Government notifies, if your employer does not provide free pre-natal and post-natal care."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Give your employer written notice saying that you will not work while you get the benefit, and from which date. The date cannot be earlier than eight weeks before the expected delivery.",
+        "If you did not give notice while pregnant, give it as soon as possible after delivery. Missing the notice does not cancel your right."
+      ],
+      "documents": [
+        "Proof of pregnancy or of delivery, as the Government prescribes. The Code lets a registered medical practitioner, an ASHA worker, a qualified auxiliary nurse or a midwife give the certificate."
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192795&reg=48&lang=2",
+      "sourceURL": "https://www.labour.gov.in/static/uploads/2025/07/b0620548445580767b5c0d18c95c26f7.pdf",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "The Ministry of Labour says the four Labour Codes, including this one, came into force on 21 November 2025. If you are covered by the Employees' State Insurance scheme, the Code says you keep getting maternity benefit from your employer until you qualify to claim it under the ESI part of the Code (section 32). Ask your employer which applies to you.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "in-pmmvy",
+      "category": "cashPerChild",
+      "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "summary": "A cash payment into the bank or post office account of a pregnant or nursing mother, for the first child, and for a second child if she is a girl. It is paid in instalments when health steps are done.",
+      "value": {
+        "text": "₹5,000 for the first living child, paid in two instalments (₹3,000 and ₹2,000). ₹6,000 in one instalment for a second child who is a girl."
+      },
+      "whoQualifies": [
+        "Pregnant women and lactating mothers aged between 18 years 7 months and 55 years, who belong to socially and economically disadvantaged sections.",
+        "That means any one of: SC or ST women; women who are partially (40%) or fully disabled; BPL ration card holders; PMJAY beneficiaries; e-Shram card holders; women farmers under Kisan Samman Nidhi; MGNREGA job card holders; women whose net family income is less than ₹8 lakh a year; pregnant and lactating AWWs, AWHs and ASHAs; or women with an NFSA ration card.",
+        "The benefit is for the first two living children, provided the second child is a girl.",
+        "The first instalment needs registration of the pregnancy and at least one ante-natal check-up within 6 months of the last menstrual period. The second needs the birth registered and the child's first cycle of vaccines.",
+        "For a second girl child, register during pregnancy and have at least two ante-natal check-ups. Payment follows the birth, birth registration and the vaccines due up to 14 weeks.",
+        "Apply at any point, but not later than 270 days after the birth. For the second (girl) child you must register during the pregnancy."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your nearest Anganwadi worker or ASHA worker to fill in the form online for you. The website is pmmvy.wcd.gov.in.",
+        "The money goes straight into your bank or post office account."
+      ],
+      "documents": [
+        "Aadhaar number",
+        "Papers from the Anganwadi or health centre that show your pregnancy and the check-ups done, as they ask",
+        "One document that proves you are in an eligible category (for example a caste certificate, BPL ration card or an income proof under ₹8 lakh)"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://pmmvy.wcd.gov.in",
+      "sourceURL": "https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana",
+      "lastChecked": "2026-11-06",
+      "regionNote": "The official page says the scheme is not being run in Telangana.",
+      "interactionNote": "Any extra money under other schemes such as Janani Suraksha Yojana can still be received.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ],
+      "maybeBands": [
+        "b5",
+        "b6",
+        "b7"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "in-jsy",
+      "category": "healthFood",
+      "name": "Janani Suraksha Yojana (JSY)",
+      "summary": "Cash help for poor pregnant women who give birth in a government health centre or an accredited private institution. The amount depends on whether the state is a Low Performing State and on rural or urban area.",
+      "value": {
+        "text": "Mother's package for an institutional delivery: ₹1,400 rural or ₹1,000 urban in Low Performing States, and ₹700 rural or ₹600 urban in other states. ASHA workers get a separate package."
+      },
+      "whoQualifies": [
+        "Low Performing States (Uttar Pradesh, Uttarakhand, Bihar, Jharkhand, Madhya Pradesh, Chhattisgarh, Assam, Rajasthan, Orissa, and Jammu and Kashmir): all pregnant women who deliver in government health centres.",
+        "Other states: BPL, Scheduled Caste and Scheduled Tribe women who deliver in a government health centre.",
+        "In all states: BPL, SC and ST women who deliver in accredited private institutions."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Contact your ASHA worker, who links pregnant women with the health system, or your nearest government health centre."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://nhm.gov.in/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+      "sourceURL": "https://nhm.gov.in/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": null,
+      "oftenMissed": false
+    },
+    {
+      "id": "in-jssk",
+      "category": "healthFood",
+      "name": "Janani Shishu Suraksha Karyakram (JSSK)",
+      "summary": "Free care and no expense for pregnant women who deliver in public health institutions, and for sick newborns and infants up to one year old who get treatment there.",
+      "value": {
+        "text": "Free delivery, including caesarean section, with free drugs, tests, blood, diet (3 days for a normal delivery, 7 days for a C-section) and transport."
+      },
+      "whoQualifies": [
+        "All pregnant women delivering in public health institutions.",
+        "Since 2014 the same entitlements cover all pregnancy and post-natal complications, and all sick newborns and infants up to one year old who get treatment in public health institutions."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Go to a public health institution. Your ASHA worker can help you."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=842&lid=308",
+      "sourceURL": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=842&lid=308",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "in-anganwadi-poshan-2",
+      "category": "healthFood",
+      "name": "Anganwadi Services under Mission Saksham Anganwadi and Poshan 2.0",
+      "summary": "Anganwadi centres give supplementary nutrition, pre-school education, health and nutrition education, immunization, health check-ups and referrals. They support children below 6 years and pregnant and lactating women. This is the former ICDS.",
+      "value": {
+        "text": "Six services at your local Anganwadi centre, including supplementary nutrition and pre-school education."
+      },
+      "whoQualifies": [
+        "Children below 6 years of age, and pregnant women and lactating mothers.",
+        "Adolescent girls aged 14 to 18 are covered in aspirational districts and in all districts of the north east region.",
+        "The services are: supplementary nutrition, pre-school non-formal education, nutrition and health education, immunization, health check-up, and referral services."
+      ],
+      "rules": [
+        {
+          "attribute": "anyChildAgeMonths",
+          "comparison": "atMost",
+          "number": 71,
+          "label": "You have a child below 6 years of age"
+        }
+      ],
+      "howToApply": [
+        "Visit your nearest Anganwadi centre and ask the Anganwadi worker to register you or your child."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://wcd.gov.in/offerings/nutrition-mission-saksham-anganwadi-and-poshan-2-0-mission-saksham-anganwadi-poshan-2-0",
+      "sourceURL": "https://wcd.gov.in/offerings/nutrition-mission-saksham-anganwadi-and-poshan-2-0-mission-saksham-anganwadi-poshan-2-0",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "in-pm-poshan",
+      "category": "healthFood",
+      "name": "PM POSHAN (school meals)",
+      "summary": "One hot cooked meal on every school working day for children in Bal Vatika (just before class 1) and classes I to VIII of government and government-aided schools.",
+      "value": {
+        "text": "One free hot cooked meal each school day. Norms per child per day: primary 450 calories and 12 g protein; upper primary 700 calories and 20 g protein."
+      },
+      "whoQualifies": [
+        "Children studying in Bal Vatika and classes I to VIII of government and government-aided schools.",
+        "States and UTs decide menus to suit local conditions, within the national nutrition norms."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Nothing to apply for. Enrol your child in a government or government-aided school and ask the school about the meal."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&reg=48&lang=1",
+      "sourceURL": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&reg=48&lang=1",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": null,
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "in-sukanya-samriddhi",
+      "category": "taxRelief",
+      "name": "Sukanya Samriddhi Yojana (SSY)",
+      "summary": "A government small savings account for a girl child, opened by a parent or guardian from her birth until she turns 10. Deposits earn interest set by the Government, and they qualify for Section 80C tax benefits.",
+      "value": {
+        "text": "Interest rate of 8.2% a year as of January 2026. The Government sets it every quarter. Deposit at least ₹250 and up to ₹1,50,000 in a financial year."
+      },
+      "whoQualifies": [
+        "Parents or legal guardians of an Indian girl child. The account can be opened from birth until she is 10 years old.",
+        "Only one account per girl child. A family can open accounts for a maximum of two girl children, with more allowed for twins or triplets with an affidavit.",
+        "Deposits can be made for up to fifteen years from opening. The account matures after twenty-one years."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Open the account at any India Post office, or at a Public Sector Bank or authorised private bank (HDFC Bank, Axis Bank, ICICI Bank, IDBI Bank).",
+        "The parent or guardian manages it until the girl turns eighteen."
+      ],
+      "documents": [
+        "Sukanya Samriddhi account opening form",
+        "Birth certificate of the girl child",
+        "Aadhaar number",
+        "Permanent Account Number or Form 60"
+      ],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026121762801.pdf",
+      "sourceURL": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026121762801.pdf",
+      "lastChecked": "2026-11-06",
+      "regionNote": null,
+      "interactionNote": "The interest rate is set by the Ministry of Finance and changes from time to time. Check the current rate with the post office or bank.",
+      "incomeTest": "none",
+      "oftenMissed": false
+    },
+    {
+      "id": "in-ayushman-bharat-pmjay",
+      "category": "healthFood",
+      "name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)",
+      "summary": "Free hospital treatment for economically vulnerable families, up to ₹5 lakh per family each year. Families are identified using the Socio-Economic Caste Census 2011.",
+      "value": {
+        "text": "Cashless hospitalisation cover of up to ₹5 lakh per family per year."
+      },
+      "whoQualifies": [
+        "Families identified from the Socio-Economic Caste Census (SECC) 2011 using deprivation and occupational criteria.",
+        "Rural families are assessed on the SECC deprivation criteria.",
+        "Since 11 September 2024 the scheme also covers all senior citizens aged 70 years and above."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Check with your state health department or an empanelled hospital whether your family is covered and how to get an Ayushman card."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2313393&reg=48&lang=1",
+      "sourceURL": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2313393&reg=48&lang=1",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Some states run their own versions or add more people. Check with your state health department.",
+      "interactionNote": null,
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "in-rte-25-percent",
+      "category": "childcare",
+      "name": "Right to Education: 25% seats for weaker sections",
+      "summary": "Under the Right of Children to Free and Compulsory Education Act, unaided and specified-category schools must admit at least 25% of Class 1 from weaker sections and disadvantaged groups in the neighbourhood, and teach them free until elementary school ends.",
+      "value": {
+        "text": "Free education until the end of elementary education in a private unaided school."
+      },
+      "whoQualifies": [
+        "Children belonging to weaker sections or disadvantaged groups from the neighbourhood of the school.",
+        "Where a school admits children at pre-primary level, these admissions are made at that level.",
+        "Seats are filled by random selection from the applications, with no tests or interviews. Ask your state education department how to apply and who counts as a weaker section."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Ask your state education department or the local school how to apply for these seats."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=67597&reg=3&lang=2",
+      "sourceURL": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=67597&reg=3&lang=2",
+      "lastChecked": "2026-11-06",
+      "regionNote": "Ask your state education department about the application process.",
+      "interactionNote": "The source is a 2010 Ministry release that quotes section 12(1)(c) of the Act. Check the current rules with your state.",
+      "incomeTest": "household",
+      "checkBands": [
+        "b1",
+        "b2"
+      ],
+      "maybeBands": [
+        "b3"
+      ],
+      "oftenMissed": true
+    },
+    {
+      "id": "in-mission-vatsalya",
+      "category": "housingHardship",
+      "name": "Mission Vatsalya",
+      "summary": "A scheme for the care, protection and rehabilitation of children in need of care and protection. It includes family-based care such as sponsorship, foster care, adoption and after care. States and UTs run the services.",
+      "value": null,
+      "whoQualifies": [
+        "Children who are in need of care and protection, and children in conflict with law, as defined in the Juvenile Justice (Care and Protection of Children) Act, 2015.",
+        "A child is anyone under eighteen.",
+        "Sponsorship is supplementary support, financial or otherwise, to families to meet a child's medical, educational and developmental needs."
+      ],
+      "rules": [],
+      "howToApply": [
+        "Contact your Child Welfare Committee or the state child protection office."
+      ],
+      "documents": [],
+      "keyDates": [],
+      "ageTriggers": [],
+      "officialURL": "https://wcd.gov.in/child/mission_vatsalya",
+      "sourceURL": "https://wcd.gov.in/child/mission_vatsalya",
+      "lastChecked": "2026-11-06",
+      "regionNote": "The States and UTs are responsible for running the services.",
+      "interactionNote": null,
+      "incomeTest": null,
+      "oftenMissed": false
+    }
+  ],
+  "incomeGuide": {
+    "lowerBandIDs": [
+      "b1",
+      "b2"
+    ],
+    "middleBandIDs": [
+      "b3"
+    ],
+    "asksTopEarner": false,
+    "notes": [
+      {
+        "id": "in-note-routes",
+        "topEarner": [],
+        "bandIDs": [
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "title": "Some support has other routes",
+        "text": "Several schemes qualify people by category or card as well as by income, so check the conditions."
+      }
+    ]
+  }
+}
